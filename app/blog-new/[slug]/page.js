@@ -414,9 +414,14 @@ export default function ArticleDetail({ params }) {
                       </h4>
                     )}
                     {article.content?.subParagraph4 && (
+                     <>
                       <p className="paratop1">
-                        {article.content.subParagraph4}
+                        {article.content.subParagraph4[0]}
                       </p>
+                      <p className="paratop1">
+                        {article.content.subParagraph4[1]}
+                      </p>
+                     </>
                     )}
 
                     {article.content?.smallHeading9 && (
