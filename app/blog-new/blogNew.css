@@ -113,6 +113,20 @@
   font-size: 2rem;
   font-weight: 700;
   margin: 0 0 15px;
+  display: inline; 
+  position: relative;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+
+  background-image: linear-gradient(to right, black 100%, transparent 0);
+  background-repeat: no-repeat;
+  background-position: 0 100%; 
+  background-size: 0% 4px;     
+  transition: background-size 0.6s ease;
+}
+
+.blog-content h2:hover {
+  background-size: 100% 4px; 
 }
 
 .blog-content p {
