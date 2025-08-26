@@ -330,7 +330,7 @@ export default function Article({ title }) {
                 <div className="article-desc">{article.desc.split(" ").slice(0, 20).join(" ")}...</div>
               </div>
               <div className="blogClockTime2">
-                <Link href={``}>
+                <Link href={`/blog-new/${slugify(article.title)}`}>
                   <p className="cardBlogStpaarw">Read More</p>
                 </Link>
                 <span className="bimageloDiPargaph1">

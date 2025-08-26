@@ -2,14 +2,11 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { FcClock } from 'react-icons/fc';
-import "./blogNew.css";
-import pageData from './pageData';
 import Article from './Article/Article';
+import "./blogNew.css";
 
 export default function BlogNew({ parentfunct }) {
     const [activeTag, setActiveTag] = useState('all');
-
-
     const articles = [
         //Latest
         {
@@ -100,16 +97,18 @@ export default function BlogNew({ parentfunct }) {
                                         alt="Blog Post"
                                         //   layout="fill"
                                         objectFit="cover" />
-                                </Link>
+                                </Link >
 
                                 <div className="blog-content">
                                     <p className="date">{article.date}</p>
+                                    <Link  href={`/blog-new/${slugify(article.title)}`}>
                                     <h2>{article.title}</h2>
+                                    </Link>
                                     <p>
                                         {article.desc}
                                     </p>
                                     <div className="blogClockTime1">
-                                        <Link href={``}>
+                                        <Link href={`/blog-new/${slugify(article.title)}`}>
                                             <p className="cardBlogStpaarw">Read More</p>
                                         </Link>
                                         <span className="bimageloDiPargaph1">

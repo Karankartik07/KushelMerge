@@ -40,35 +40,35 @@ const AllArticleBottom = [
     id: 5,
     title: "How to Optimize Your Shopify Product Pages for More Conversions",
     desc: "Whenever you are thinking of operating a successful Shopify store then your product pages will be a game changer in turning visitors into customers. You shall have to look for a well optimized product page that not only enhances user experience but also increases sales by a considerable margin. Whether you are creating your first store or giving an existing one a makeover, investing in best eCommerce development services and Shopify development services can assist you in unlocking your store's full potential.",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1747114509/blog_images/yb0t2nge01fdkgkdy5lc.png",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204514/15_kdu4ia.jpg",
     route: "How to Optimize Your Shopify Product Pages for More Conversions",
     alt: "More Tech",
   },
   {
     id: 6,
     title: "How to Start Your First Shopify Store: A Beginner's Tutorial",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1747054094/blog_images/b0dnupevctc22hrldn27.png",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204538/3_wbqpbf.jpg",
     route: "How to Start Your First Shopify Store: A Beginner's Tutorial",
     alt: "More Tech",
   },
   {
     id: 7,
     title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1746696654/blog_images/evde5mbgy9mjcpeeyqh7.png",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204538/5_s5t1gn.jpg",
     route: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
     alt: "More Tech",
   },
   {
     id: 8,
     title: "What Are the Benefits of Using BigCommerce for Your Online Store?",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1741248659/blog_images/pfzoy4su1lgq7cgjwtsb.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204514/12_fuoihx.jpg",
     route: "What Are the Benefits of Using BigCommerce for Your Online Store?",
     alt: "More Tech",
   },
   {
     id: 9,
     title: "Why BigCommerce Is the Best eCommerce Platform for Small Businesses",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1740747789/blog_images/nfvge5ndqqy2hbfvq37c.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204515/11_hfoplj.jpg",
     route: "Why BigCommerce Is the Best eCommerce Platform for Small Businesses",
     desc: "There are many small businesses which are searching for the right eCommerce platform to build a strong portfolio in the digital media.",
     alt: "More Tech",
@@ -113,21 +113,21 @@ const AllArticleBottom = [
   {
     id: 15,
     title: "Introduction to BigCommerce: Features, Benefits, and Why It Stands Out",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1740810929/blog_images/j4rfpmonemesw2jkpk85.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204538/9_h3wqf8.jpg",
     route: "",
     alt: "More Tech",
   },
   {
     id: 16,
     title: "REASONS WHY YOUR BUSINESS STILL NEEDS A WEBSITE IN 2024",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1741181198/blog_images/y3epxu1pcvz8vvnspliz.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204514/16_jjaklw.jpg",
     route: "",
     alt: "More Tech",
   },
   {
     id: 17,
     title: "Exploring the Benefits of Custom Software Development Services",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1748507387/blog_images/pmb61bbuwa788d3swp06.png",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204514/17_xhkbfe.jpg",
     route: "",
     desc: "Custom software development is the process of designing software applications that meet the specific needs of an individual or a company. Like commercial off-the-shelf (COTS) software, custom options are usually targeting specific problems. They are meant for the use of in-house and not for resale. ",
     alt: "More Tech",
@@ -142,7 +142,7 @@ const AllArticleBottom = [
   {
     id: 19,
     title: "USING FACEBOOK CUSTOM AUDIENCE AND LOOKALIKE AUDIENCES TO IMPROVE AD TARGETING: UNLOCKING THE POWER OF PRECISION",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1750758444/blog_images/ksgucphotx0gcc0ehbrp.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204451/19_uhqhiz.jpg",
     route: "",
     alt: "More Tech",
   },
@@ -191,7 +191,7 @@ const AllArticleBottom = [
   {
     id: 26,
     title: "HOW TO OUTSOURCE YOUR SEO PROJECTS",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1741181476/blog_images/hxgvxayvajlzdd5jp9ko.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204381/26_cgdcve.jpg",
     route: "",
     alt: "More Tech",
   },
@@ -247,7 +247,7 @@ const AllArticleBottom = [
   {
     id: 34,
     title: "IMPORTANCE OF SOCIAL MEDIA",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1732857503/blog_images/oxwhzvkllyoaj6djqajz.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756204381/33_zfmnkk.jpg",
     route: "",
     alt: "More Tech",
   },
@@ -435,7 +435,7 @@ export default function SectionAll() {
                     {article.desc}
                   </p>
                   <div className="blogClockTime1">
-                    <Link href={``}>
+                    <Link  href={`/blog-new/${slugify(article.title)}`}>
                       <p className="cardBlogStpaarw">Read More</p>
                     </Link>
                     <span className="bimageloDiPargaph1">

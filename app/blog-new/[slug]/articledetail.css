@@ -20,7 +20,12 @@
   background-color: #d3d5d8;
   padding: 10px;
   border-radius: 50px;
+  display: flex;
+  cursor: pointer;
+  transition: width 0.4s ease, transform 0.3s ease;
 }
+.icon-f:hover { transform: scale(1.05); }
+.icon-f.popped { background-color: #000;color: #fff; } 
 .article-detail h1 {
   margin-top: 160px;
   line-height: 60px;

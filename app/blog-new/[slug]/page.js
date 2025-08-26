@@ -6,7 +6,8 @@ import "./articledetail.css";
 import Article from "../Article/Article";
 import { FaFacebookF, FaLinkedinIn, FaTwitter } from "react-icons/fa";
 import Link from "next/link";
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
+import { MdCelebration } from "react-icons/md";
 
 export default function ArticleDetail({ params }) {
   const { slug } = React.use(params);
@@ -15,6 +16,36 @@ export default function ArticleDetail({ params }) {
     setActiveIndex(activeIndex === index ? null : index);
   };
 
+  const [confetti, setConfetti] = useState(null);
+
+  useEffect(() => {
+    import("canvas-confetti").then((module) =>
+      setConfetti(() => module.default)
+    );
+  }, []);
+
+  const popAniRef = useRef(null);
+  const [showThanks, setShowThanks] = useState(false);
+
+  const handleClick1 = () => {
+    setShowThanks(true);
+    if (popAniRef.current) {
+      popAniRef.current.style.width = "112px";
+    }
+
+    confetti({
+      particleCount: 100,
+      spread: 70,
+      origin: { y: 0.6 },
+    });
+
+    setTimeout(() => {
+      setShowThanks(false);
+      if (popAniRef.current) {
+        popAniRef.current.style.width = "100px";
+      }
+    }, 2000);
+  };
   // Find the article by slug
   const article = pageData.find(
     (item) =>
@@ -159,8 +190,12 @@ export default function ArticleDetail({ params }) {
                 )}
                 {/* Render para0 */}
                 {article.content?.para0 && (
-                  <p className="paratop1">{article.content.para0}</p>
+                  <p
+                    className="paratop1"
+                    dangerouslySetInnerHTML={{ __html: article.content.para0 }}
+                  />
                 )}
+
                 {/* Render paragraph1 */}
                 {article.content?.paragraph1 && (
                   <p className="paratop1">{article.content.paragraph1}</p>
@@ -179,12 +214,14 @@ export default function ArticleDetail({ params }) {
                 {article.content?.subHeading1 && (
                   <h4 className="small-head3">{article.content.subHeading1}</h4>
                 )}
-                {article.content?.subParagraph1 && (
-                  <p className="paratop1">{article.content.subParagraph1[0]}</p>
-                )}
-                {article.content?.subParagraph1 && (
-                  <p className="paratop1">{article.content.subParagraph1[1]}</p>
-                )}
+                {article.content?.subParagraph1?.map((para, index) => (
+                  <p
+                    key={index}
+                    className="paratop1"
+                    dangerouslySetInnerHTML={{ __html: para }}
+                  />
+                ))}
+
                 {/* Render smallHeading3 and bulletPoints3 */}
                 {article.content?.smallHeading3 && (
                   <h3 className="small-head2">
@@ -267,12 +304,14 @@ export default function ArticleDetail({ params }) {
                   {article.content?.bulletPoints4 && (
                     <ul className="ul-4">
                       {article.content.bulletPoints4.map((bp, i) => (
-                        <>
-                          <li key={"bp2" + i}>{bp}</li>
-                        </>
+                        <li
+                          key={"bp4-" + i}
+                          dangerouslySetInnerHTML={{ __html: bp }}
+                        />
                       ))}
                     </ul>
                   )}
+
                   {article.content?.smallHeading5 && (
                     <h3 className="small-head2">
                       {article.content.smallHeading5}
@@ -281,10 +320,14 @@ export default function ArticleDetail({ params }) {
                   {article.content?.bulletPoints5 && (
                     <ul className="ul-4">
                       {article.content.bulletPoints5.map((bp, i) => (
-                        <li key={"bp2" + i}>{bp}</li>
+                        <li
+                          key={"bp5-" + i}
+                          dangerouslySetInnerHTML={{ __html: bp }}
+                        />
                       ))}
                     </ul>
                   )}
+
                   {article.content?.smallHeading6 && (
                     <h3 className="small-head2">
                       {article.content.smallHeading6}
@@ -414,14 +457,14 @@ export default function ArticleDetail({ params }) {
                       </h4>
                     )}
                     {article.content?.subParagraph4 && (
-                     <>
-                      <p className="paratop1">
-                        {article.content.subParagraph4[0]}
-                      </p>
-                      <p className="paratop1">
-                        {article.content.subParagraph4[1]}
-                      </p>
-                     </>
+                      <>
+                        <p className="paratop1">
+                          {article.content.subParagraph4[0]}
+                        </p>
+                        <p className="paratop1">
+                          {article.content.subParagraph4[1]}
+                        </p>
+                      </>
                     )}
 
                     {article.content?.smallHeading9 && (
@@ -471,12 +514,14 @@ export default function ArticleDetail({ params }) {
                     {article.content?.bulletPoints9d3_2 && (
                       <ul className="ul-4">
                         {article.content.bulletPoints9d3_2.map((bp, i) => (
-                          <li key={"bp2" + i}>
-                            {" "}
-                            <strong className="pr-1">
-                              {article.content.strongbulld3_2?.[i]}
-                            </strong>
-                            {bp}
+                          <li key={"bp2-" + i}>
+                            <strong
+                              className="pr-1"
+                              dangerouslySetInnerHTML={{
+                                __html: article.content.strongbulld3_2?.[i],
+                              }}
+                            />
+                            <span dangerouslySetInnerHTML={{ __html: bp }} />
                           </li>
                         ))}
                       </ul>
@@ -555,10 +600,14 @@ export default function ArticleDetail({ params }) {
                       </h4>
                     )}
                     {article.content?.subParagraph5 && (
-                      <p className="paratop1">
-                        {article.content.subParagraph5}
-                      </p>
+                      <p
+                        className="paratop1"
+                        dangerouslySetInnerHTML={{
+                          __html: article.content.subParagraph5,
+                        }}
+                      />
                     )}
+
                     {article.content?.smallHeading10 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading10}
@@ -567,20 +616,28 @@ export default function ArticleDetail({ params }) {
                     {article.content?.bulletPoints10 && (
                       <ul className="ul-4">
                         {article.content.bulletPoints10.map((bp, i) => (
-                          <li key={"bp2" + i}>{bp}</li>
+                          <li
+                            key={"bp10-" + i}
+                            dangerouslySetInnerHTML={{ __html: bp }}
+                          />
                         ))}
                       </ul>
                     )}
+
                     {article.content?.subHeading6 && (
                       <h4 className="small-head3">
                         {article.content.subHeading6}
                       </h4>
                     )}
                     {article.content?.subParagraph6 && (
-                      <p className="paratop1">
-                        {article.content.subParagraph6}
-                      </p>
+                      <p
+                        className="paratop1"
+                        dangerouslySetInnerHTML={{
+                          __html: article.content.subParagraph6,
+                        }}
+                      />
                     )}
+
                     {article.content?.smallHeading11 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading11}
@@ -601,10 +658,14 @@ export default function ArticleDetail({ params }) {
                     {article.content?.bulletPoints12 && (
                       <ul className="ul-4">
                         {article.content.bulletPoints12.map((bp, i) => (
-                          <li key={"bp2" + i}>{bp}</li>
+                          <li
+                            key={"bp2" + i}
+                            dangerouslySetInnerHTML={{ __html: bp }}
+                          />
                         ))}
                       </ul>
                     )}
+
                     {article.content?.smallHeading13 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading13}
@@ -643,10 +704,14 @@ export default function ArticleDetail({ params }) {
                       </h4>
                     )}
                     {article.content?.subParagraph7 && (
-                      <p className="paratop1">
-                        {article.content.subParagraph7}
-                      </p>
+                      <p
+                        className="paratop1"
+                        dangerouslySetInnerHTML={{
+                          __html: article.content.subParagraph7,
+                        }}
+                      />
                     )}
+
                     {article.content?.smallHeading15 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading15}
@@ -655,20 +720,28 @@ export default function ArticleDetail({ params }) {
                     {article.content?.bulletPoints15 && (
                       <ul className="ul-4">
                         {article.content.bulletPoints15.map((bp, i) => (
-                          <li key={"bp2" + i}>{bp}</li>
+                          <li
+                            key={"bp15-" + i}
+                            dangerouslySetInnerHTML={{ __html: bp }}
+                          />
                         ))}
                       </ul>
                     )}
+
                     {article.content?.subHeading71 && (
                       <h4 className="small-head3">
                         {article.content.subHeading71}
                       </h4>
                     )}
                     {article.content?.subParagraph71 && (
-                      <p className="paratop1">
-                        {article.content.subParagraph71}
-                      </p>
+                      <p
+                        className="paratop1"
+                        dangerouslySetInnerHTML={{
+                          __html: article.content.subParagraph71,
+                        }}
+                      />
                     )}
+
                     {article.content?.smallHeading161 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading161}
@@ -687,13 +760,14 @@ export default function ArticleDetail({ params }) {
                         {article.content.subHeading8}
                       </h4>
                     )}
-                    {article.content?.subParagraph8 && (
-                      <>
-                        <p className="paratop1">
-                          {article.content.subParagraph8[0]}
-                        </p>
-                      </>
-                    )}
+                    {article.content?.subParagraph8?.map((para, index) => (
+                      <p
+                        key={index}
+                        className="paratop1"
+                        dangerouslySetInnerHTML={{ __html: para }}
+                      />
+                    ))}
+
                     {article.content?.bulletPoints16 && (
                       <ul className="ul-4">
                         {article.content.bulletPoints16.map((bp, i) => (
@@ -717,77 +791,25 @@ export default function ArticleDetail({ params }) {
                     )}
                     {article.content?.subParagraphNew && (
                       <>
-                        {article.content.subParagraphNew?.[0] && (
-                          <p className="paratop1">
-                            {article.content.subParagraphNew[0]}
-                          </p>
-                        )}
-
-                        {(article.content.strongbullnew?.[0] ||
-                          article.content.subParagraphNew?.[1]) && (
-                          <p className="paratop1">
-                            {article.content.strongbullnew?.[0] && (
-                              <strong className="pr-1">
-                                {article.content.strongbullnew[0]}
-                              </strong>
-                            )}
-                            {article.content.subParagraphNew?.[1]}
-                          </p>
-                        )}
-
-                        {(article.content.strongbullnew?.[1] ||
-                          article.content.subParagraphNew?.[2]) && (
-                          <p className="paratop1">
-                            {article.content.strongbullnew?.[1] && (
-                              <strong className="pr-1">
-                                {article.content.strongbullnew[1]}
-                              </strong>
-                            )}
-                            {article.content.subParagraphNew?.[2]}
-                          </p>
-                        )}
-
-                        {(article.content.strongbullnew?.[2] ||
-                          article.content.subParagraphNew?.[3]) && (
-                          <p className="paratop1">
-                            {article.content.strongbullnew?.[2] && (
-                              <strong className="pr-1">
-                                {article.content.strongbullnew[2]}
-                              </strong>
-                            )}
-                            {article.content.subParagraphNew?.[3]}
-                          </p>
-                        )}
-
-                        {(article.content.strongbullnew?.[3] ||
-                          article.content.subParagraphNew?.[4]) && (
-                          <p className="paratop1">
-                            {article.content.strongbullnew?.[3] && (
-                              <strong className="pr-1">
-                                {article.content.strongbullnew[3]}
-                              </strong>
-                            )}
-                            {article.content.subParagraphNew?.[4]}
-                          </p>
-                        )}
-
-                        {(article.content.strongbullnew?.[4] ||
-                          article.content.subParagraphNew?.[5]) && (
-                          <p className="paratop1">
-                            {article.content.strongbullnew?.[4] && (
-                              <strong className="pr-1">
-                                {article.content.strongbullnew[4]}
-                              </strong>
-                            )}
-                            {article.content.subParagraphNew?.[5]}
-                          </p>
-                        )}
-
-                        {article.content.subParagraphNew?.[6] && (
-                          <p className="paratop1">
-                            {article.content.subParagraphNew[6]}
-                          </p>
-                        )}
+                        {article.content.subParagraphNew.map((para, i) => {
+                          const strongPart =
+                            article.content.strongbullnew?.[i] || "";
+                          return (
+                            <p className="paratop1" key={"spn-" + i}>
+                              {strongPart && (
+                                <strong
+                                  className="pr-1"
+                                  dangerouslySetInnerHTML={{
+                                    __html: strongPart,
+                                  }}
+                                />
+                              )}
+                              <span
+                                dangerouslySetInnerHTML={{ __html: para }}
+                              />
+                            </p>
+                          );
+                        })}
                       </>
                     )}
 
@@ -881,10 +903,18 @@ export default function ArticleDetail({ params }) {
                           {" "}
                           <strong>{article.author.name}</strong>{" "}
                         </h6>
-                        <div style={{ display: "flex", gap: "10px" }}>
+                        <div
+                          style={{
+                            width: "100%",
+                            display: "flex",
+                            gap: "10px",
+                            justifyContent: "center",
+                            alignItems: "center",
+                          }}
+                        >
                           <Link
                             className="icon-f"
-                            href="https://facebook.com"
+                            href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings"
                             target="_blank"
                             rel="noopener noreferrer"
                           >
@@ -892,7 +922,7 @@ export default function ArticleDetail({ params }) {
                           </Link>
                           <Link
                             className="icon-f"
-                            href="https://linkedin.com"
+                            href="https://www.linkedin.com/feed/?linkOrigin=LI_BADGE&shareActive=true&shareUrl=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings"
                             target="_blank"
                             rel="noopener noreferrer"
                           >
@@ -900,12 +930,26 @@ export default function ArticleDetail({ params }) {
                           </Link>
                           <Link
                             className="icon-f"
-                            href="https://twitter.com"
-                            target="_blank"
+                            href="https://x.com/intent/post?url=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings&text=Check%20out%20this%20blog!"
                             rel="noopener noreferrer"
                           >
                             <FaTwitter size={20} />
                           </Link>
+                          <div
+                            onClick={handleClick1}
+                            className={`icon-f ${showThanks ? "popped" : ""}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <span
+                              className={`thanksTxt ${
+                                showThanks ? "displayBlock" : "displayNone"
+                              }`}
+                            >
+                              Thanks
+                            </span>
+                            <MdCelebration size={20} />
+                          </div>
                         </div>
                       </div>
                     }
@@ -913,7 +957,62 @@ export default function ArticleDetail({ params }) {
                 </div>
               </div>
               <div className="cta-Banner">
-                <img src={article.banner} alt="" />
+                {article.banner ? (
+                  <img src={article.banner} alt="" />
+                ) : (
+                  <div className="bott-icon">
+                    <div
+                      style={{
+                        width: "100%",
+                        display: "flex",
+                        gap: "10px",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignItems: "center",
+                      }}
+                    >
+                      <Link
+                        className="icon-f"
+                        href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <FaFacebookF size={20} />
+                      </Link>
+                      <Link
+                        className="icon-f"
+                        href="https://www.linkedin.com/feed/?linkOrigin=LI_BADGE&shareActive=true&shareUrl=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <FaLinkedinIn size={20} />
+                      </Link>
+                      <Link
+                        className="icon-f"
+                        href="https://x.com/intent/post?url=https%3A%2F%2Fwww.kusheldigi.com%2Fblog%2Fcomprehensive-seo-techniques-to-boost-keyword-rankings&text=Check%20out%20this%20blog!"
+                        rel="noopener noreferrer"
+                      >
+                        <FaTwitter size={20} />
+                      </Link>
+                      <div
+                        onClick={handleClick1}
+                        className={`icon-f ${showThanks ? "popped" : ""}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <span
+                          className={`thanksTxt ${
+                            showThanks ? "displayBlock" : "displayNone"
+                          }`}
+                        >
+                          Thanks
+                        </span>
+                        <MdCelebration size={20} />
+                      </div>
+                    </div>
+                  </div>
+                )}
+                {/* <img src={article.banner} alt="" /> */}
               </div>
             </div>
           </div>
