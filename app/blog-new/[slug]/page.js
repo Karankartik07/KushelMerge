@@ -102,8 +102,12 @@ export default function ArticleDetail({ params }) {
                   ))}
                 {/* Render subHeading */}
                 {article.content?.subHeading && (
-                  <h2 className="subhead1">{article.content.subHeading}</h2>
-                )}
+  <h2
+    className="subhead1"
+    dangerouslySetInnerHTML={{ __html: article.content.subHeading }}
+  />
+)}
+
 
                 {/* Render subParagraphs with dangerouslySetInnerHTML */}
                 {article.content?.subParagraph?.[0] && (
@@ -156,18 +160,24 @@ export default function ArticleDetail({ params }) {
                 )}
                 {/* Render bulletPoints */}
                 {article.content?.bulletPoints && (
-                  <ul className="ul-1">
-                    {article.content.bulletPoints.map((bp, i) => (
-                      <li key={"bp" + i}>{bp}</li>
-                    ))}
-                  </ul>
-                )}
+  <ul className="ul-1">
+    {article.content.bulletPoints.map((bp, i) => (
+      <li
+        key={"bp-" + i}
+        dangerouslySetInnerHTML={{ __html: bp }}
+      />
+    ))}
+  </ul>
+)}
+
                 {/* Render smallHeading1 and bulletPoints1 */}
                 {article.content?.smallHeading1 && (
-                  <h3 className="small-head2">
-                    {article.content.smallHeading1}
-                  </h3>
-                )}
+  <h3
+    className="small-head2"
+    dangerouslySetInnerHTML={{ __html: article.content.smallHeading1 }}
+  />
+)}
+
                 {article.content?.bulletPoints1 && (
                   <ul className="ul-2">
                     {article.content.bulletPoints1.map((bp, i) => (
@@ -181,13 +191,17 @@ export default function ArticleDetail({ params }) {
                     {article.content.smallHeading2}
                   </h3>
                 )}
-                {article.content?.bulletPoints2 && (
-                  <ul className="ul-3">
-                    {article.content.bulletPoints2.map((bp, i) => (
-                      <li key={"bp2" + i}>{bp}</li>
-                    ))}
-                  </ul>
-                )}
+               {article.content?.bulletPoints2 && (
+  <ul className="ul-3">
+    {article.content.bulletPoints2.map((bp, i) => (
+      <li
+        key={"bp2-" + i}
+        dangerouslySetInnerHTML={{ __html: bp }}
+      />
+    ))}
+  </ul>
+)}
+
                 {/* Render para0 */}
                 {article.content?.para0 && (
                   <p
@@ -229,12 +243,16 @@ export default function ArticleDetail({ params }) {
                   </h3>
                 )}
                 {article.content?.bulletPoints3 && (
-                  <ul className="ul-3">
-                    {article.content.bulletPoints3.map((bp, i) => (
-                      <li key={"bp2" + i}>{bp}</li>
-                    ))}
-                  </ul>
-                )}
+  <ul className="ul-3">
+    {article.content.bulletPoints3.map((bp, i) => (
+      <li
+        key={"bp3-" + i}
+        dangerouslySetInnerHTML={{ __html: bp }}
+      />
+    ))}
+  </ul>
+)}
+
 
                 {article.content?.paragraph1 && (
                   <p className="paratop1">{article.content.paragraph1}</p>
@@ -313,10 +331,14 @@ export default function ArticleDetail({ params }) {
                   )}
 
                   {article.content?.smallHeading5 && (
-                    <h3 className="small-head2">
-                      {article.content.smallHeading5}
-                    </h3>
+                    <h3
+                      className="small-head2"
+                      dangerouslySetInnerHTML={{
+                        __html: article.content.smallHeading5,
+                      }}
+                    />
                   )}
+
                   {article.content?.bulletPoints5 && (
                     <ul className="ul-4">
                       {article.content.bulletPoints5.map((bp, i) => (
@@ -336,7 +358,10 @@ export default function ArticleDetail({ params }) {
                   {article.content?.bulletPoints6 && (
                     <ul className="ul-4">
                       {article.content.bulletPoints6.map((bp, i) => (
-                        <li key={"bp2" + i}>{bp}</li>
+                        <li
+                          key={"bp6-" + i}
+                          dangerouslySetInnerHTML={{ __html: bp }}
+                        />
                       ))}
                     </ul>
                   )}
@@ -362,19 +387,22 @@ export default function ArticleDetail({ params }) {
                       {article.content.smallHeading7}
                     </h3>
                   )}
-                  {article.content?.bulletPoints7 && (
-                    <ul className="ul-4">
-                      {article.content.bulletPoints7.map((bp, i) => (
-                        <li key={"bp2" + i}>
-                          <strong className="pr-1">
-                            {article.content.strongbull7?.[i]}
-                          </strong>
+                 {article.content?.bulletPoints7 && (
+  <ul className="ul-4">
+    {article.content.bulletPoints7.map((bp, i) => (
+      <li key={"bp7-" + i}>
+        {article.content.strongbull7?.[i] && (
+          <strong
+            className="pr-1"
+            dangerouslySetInnerHTML={{ __html: article.content.strongbull7[i] }}
+          />
+        )}
+        <span dangerouslySetInnerHTML={{ __html: bp }} />
+      </li>
+    ))}
+  </ul>
+)}
 
-                          {bp}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                   {article.content?.paragraph2 && (
                     <p className="paratop1">{article.content.paragraph2}</p>
                   )}
@@ -472,19 +500,22 @@ export default function ArticleDetail({ params }) {
                         {article.content.smallHeading9}
                       </h3>
                     )}
-                    {article.content?.bulletPoints9 && (
-                      <ul className="ul-4">
-                        {article.content.bulletPoints9.map((bp, i) => (
-                          <li key={"bp2" + i}>
-                            {" "}
-                            <strong className="pr-1">
-                              {article.content.strongbull9?.[i]}
-                            </strong>
-                            {bp}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
+                   {article.content?.bulletPoints9 && (
+  <ul className="ul-4">
+    {article.content.bulletPoints9.map((bp, i) => (
+      <li key={"bp9-" + i}>
+        {article.content.strongbull9?.[i] && (
+          <strong
+            className="pr-1"
+            dangerouslySetInnerHTML={{ __html: article.content.strongbull9[i] }}
+          />
+        )}
+        <span dangerouslySetInnerHTML={{ __html: bp }} />
+      </li>
+    ))}
+  </ul>
+)}
+
 
                     {/* for id 3 */}
 
@@ -493,19 +524,22 @@ export default function ArticleDetail({ params }) {
                         {article.content.smallHeadingid3_1}
                       </h3>
                     )}
-                    {article.content?.bulletPointsid3_1 && (
-                      <ul className="ul-4">
-                        {article.content.bulletPointsid3_1.map((bp, i) => (
-                          <li key={"bp2" + i}>
-                            {" "}
-                            <strong className="pr-1">
-                              {article.content.strongbulld3_1?.[i]}
-                            </strong>
-                            {bp}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
+                   {article.content?.bulletPointsid3_1 && (
+  <ul className="ul-4">
+    {article.content.bulletPointsid3_1.map((bp, i) => (
+      <li key={"bp3_1-" + i}>
+        {article.content.strongbulld3_1?.[i] && (
+          <strong
+            className="pr-1"
+            dangerouslySetInnerHTML={{ __html: article.content.strongbulld3_1[i] }}
+          />
+        )}
+        <span dangerouslySetInnerHTML={{ __html: bp }} />
+      </li>
+    ))}
+  </ul>
+)}
+
                     {article.content?.smallHeading9d3_2 && (
                       <h3 className="small-head2">
                         {article.content.smallHeading9d3_2}
@@ -587,12 +621,16 @@ export default function ArticleDetail({ params }) {
                       </h3>
                     )}
                     {article.content?.bulletPoints66 && (
-                      <ul className="ul-4">
-                        {article.content.bulletPoints66.map((bp, i) => (
-                          <li key={"bp2" + i}>{bp}</li>
-                        ))}
-                      </ul>
-                    )}
+  <ul className="ul-4">
+    {article.content.bulletPoints66.map((bp, i) => (
+      <li
+        key={"bp66-" + i}
+        dangerouslySetInnerHTML={{ __html: bp }}
+      />
+    ))}
+  </ul>
+)}
+
 
                     {article.content?.subHeading5 && (
                       <h4 className="small-head3">
@@ -819,26 +857,25 @@ export default function ArticleDetail({ params }) {
                       </h4>
                     )}
                     {article.content?.subParagraphNew1 && (
-                      <>
-                        <p className="paratop1">
-                          {article.content.subParagraphNew1[0]}
-                        </p>
-                        <p className="paratop1">
-                          {article.content.subParagraphNew1[1]}
-                        </p>
-                        <p className="paratop1">
-                          {article.content.subParagraphNew1?.[2]}
-                        </p>
-                        <p className="paratop1">
-                          {article.content.subParagraphNew1?.[3]}
-                        </p>
-                      </>
-                    )}
+  <>
+    {article.content.subParagraphNew1.map((para, index) => (
+      <p
+        key={index}
+        className="paratop1"
+        dangerouslySetInnerHTML={{ __html: para }}
+      />
+    ))}
+  </>
+)}
+
 
                     {article.content?.borderbottomline && (
-                      <span className="borderbottomline">
-                        {article.content.borderbottomline}
-                      </span>
+                      <span
+                        className="borderbottomline"
+                        dangerouslySetInnerHTML={{
+                          __html: article.content.borderbottomline,
+                        }}
+                      />
                     )}
 
                     {/* Conclusion */}

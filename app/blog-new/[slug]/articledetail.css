@@ -16,6 +16,9 @@
   margin-top: 30px;
   justify-content: space-between;
 }
+.bott-icon h6{
+  width: 200px;
+}
 .icon-f {
   background-color: #d3d5d8;
   padding: 10px;
@@ -35,6 +38,7 @@
   margin: 25px auto;
   color: #000000f0;
   max-width: 1440px;
+  padding: 0px 50px;
 }
 .MainBloggimg {
   max-width: 1720px;
@@ -78,7 +82,7 @@
   height: 100%;
 } */
 .contt-sec {
-  margin-top: 70px;
+  /* margin-top: 70px; */
   display: flex;
   padding: 20px 15px !important;
   gap: 105px;
@@ -103,7 +107,18 @@
   line-height: 20px;
   font-weight: 400;
 }
-
+.ul-1 li{
+margin: 10px 0px;
+}
+.ul-2 li{
+margin: 10px 0px;
+}
+.ul-3 li{
+  margin: 10px 0px;
+}
+.ul-4 li{
+  margin: 10px 0px;
+}
 .main-contt-sec {
   max-width: 763px;
   font-size: 18px;
@@ -332,6 +347,9 @@
   }
   .small-head3 {
     font-size: 26px !important;
+  }
+  .cta-Banner{
+    display: none;
   }
 }
 
