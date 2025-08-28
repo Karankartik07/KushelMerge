@@ -256,7 +256,7 @@ const articles = [
     alt: "Article 1"
   },
   {
-    id: 1,
+    id: 2,
     category: "bigcommerce-development",
     title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
     desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
@@ -275,7 +275,7 @@ const articles = [
     alt: "Article 2"
   },
   {
-    id: 4,
+    id: 2,
     category: "shopify",
     title: "How to Optimize Your Shopify Product Pages for More Conversions",
     desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
@@ -293,8 +293,120 @@ const articles = [
     alt: "Article 3"
   },
   {
-    id: 1,
+    id: 4,
     category: "shopify",
+    title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1746696654/blog_images/evde5mbgy9mjcpeeyqh7.png",
+    alt: "Article 1"
+  },
+
+
+
+  //shopify dev
+  {
+    id: 1,
+    category: "shopify-dev",
+    title: "How to Optimize Your Shopify Product Pages for More Conversions",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "20 May 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1747114509/blog_images/yb0t2nge01fdkgkdy5lc.png",
+    alt: "Article 3"
+  },
+  {
+    id: 2,
+    category: "shopify-dev",
+    title: "How to Start Your First Shopify Store: A Beginner's Tutorial",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "20 May 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1747054094/blog_images/b0dnupevctc22hrldn27.png",
+    alt: "Article 3"
+  },
+  {
+    id: 3,
+    category: "shopify-dev",
+    title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1746696654/blog_images/evde5mbgy9mjcpeeyqh7.png",
+    alt: "Article 1"
+  },
+
+  //headless
+  {
+    id: 1,
+    category: "headless",
+    title: "Headless BigCommerce implementation: Step guide for modern stores",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 May 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1748065296/blog_images/kdy4hwdvk3vmndhzvchk.jpg",
+    alt: "Article 3"
+  },
+  //big comm headless
+  {
+    id: 1,
+    category: "bigcommerce-headless",
+    title: "Headless BigCommerce implementation: Step guide for modern stores",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 May 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1748065296/blog_images/kdy4hwdvk3vmndhzvchk.jpg",
+    alt: "Article 3"
+  },
+
+
+  //shopify hedless
+  {
+    id: 1,
+    category: "shopify-headless",
+    title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1746696654/blog_images/evde5mbgy9mjcpeeyqh7.png",
+    alt: "Article 1"
+  },
+  //big comm
+  {
+    id: 1,
+    category: "bigcommerce",
+    title: "BigCommerce System Integration For Large Catalog Management",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1750764362/blog_images/hvvxvh4geaikafxjm5oy.jpg",
+    alt: "Article 1"
+  },
+  {
+    id: 2,
+    category: "bigcommerce",
+    title: "The Best E-Commerce Frameworks For Online Selling In 2025",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "18 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1750242151/blog_images/kiugaq591gjgpqdb6tsi.jpg",
+    alt: "Article 2"
+  },
+  {
+    id: 3,
+    category: "bigcommerce",
+    title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "24 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1746696654/blog_images/evde5mbgy9mjcpeeyqh7.png",
+    alt: "Article 1"
+  },
+
+  //magento
+  {
+    id: 2,
+    category: "magento",
+    title: "The Best E-Commerce Frameworks For Online Selling In 2025",
+    desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
+    date: "18 JUNE 2025",
+    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1750242151/blog_images/kiugaq591gjgpqdb6tsi.jpg",
+    alt: "Article 2"
+  },
+  {
+    id: 3,
+    category: "magento",
     title: "BigCommerce vs Shopify: Which Platform is Best for Your Business in 2025?",
     desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
     date: "24 JUNE 2025",
@@ -314,7 +426,7 @@ export default function Article({ title }) {
           .map((article) => (
             <Link
               key={article.id}
-              href={`/blog-new/${slugify(article.title)}`}
+              href={`/blog/${slugify(article.title)}`}
               className="article-card"
             >
               <img
@@ -330,7 +442,7 @@ export default function Article({ title }) {
                 <div className="article-desc">{article.desc.split(" ").slice(0, 20).join(" ")}...</div>
               </div>
               <div className="blogClockTime2">
-                <Link href={`/blog-new/${slugify(article.title)}`}>
+                <Link href={`/blog/${slugify(article.title)}`}>
                   <p className="cardBlogStpaarw">Read More</p>
                 </Link>
                 <span className="bimageloDiPargaph1">

@@ -90,7 +90,7 @@ export default function BlogNew({ parentfunct }) {
                             <>
                                 <Link
                                     key={article.id}
-                                    href={`/blog-new/${slugify(article.title)}`}
+                                    href={`/blog/${slugify(article.title)}`}
                                     className="blog-image">
                                     <img
                                         src={article.image}
@@ -101,14 +101,14 @@ export default function BlogNew({ parentfunct }) {
 
                                 <div className="blog-content">
                                     <p className="date">{article.date}</p>
-                                    <Link  href={`/blog-new/${slugify(article.title)}`}>
-                                    <h2>{article.title}</h2>
+                                    <Link href={`/blog/${slugify(article.title)}`}>
+                                        <h2>{article.title}</h2>
                                     </Link>
                                     <p>
                                         {article.desc}
                                     </p>
                                     <div className="blogClockTime1">
-                                        <Link href={`/blog-new/${slugify(article.title)}`}>
+                                        <Link href={`/blog/${slugify(article.title)}`}>
                                             <p className="cardBlogStpaarw">Read More</p>
                                         </Link>
                                         <span className="bimageloDiPargaph1">

@@ -36,6 +36,20 @@ const Footer = () => {
                   Revolutionizing your business <br />
                   through Technology.
                 </h4>
+                <h5 className="text-start mt-[50px] text-black">Subsidiary Company</h5>
+               <Link target="_blank" href="https://www.digitalgrowthus.com/">
+                <img
+                  loading="lazy"
+                  width="170"
+                  height="56"
+                  class="kdssslogo"
+                  src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png"
+                  srcset="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 1x,
+                          https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 2x,
+                          https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 3x"
+                  alt="Kushel Digi Solutions official Partner"
+                />
+               </Link>
               </div>
             </div>
 

@@ -3,6 +3,8 @@
   padding: 40px 60px;
   font-family: "Poppins", sans-serif;
   margin-top: 40px;
+  max-width: 1720px;
+  margin: auto;
 }
 .extraClas {
   padding: 40px 0px !important;

@@ -308,14 +308,14 @@ export default function SectionAll() {
   const handleNext = () => {
     if (currentPage < totalPages) {
       setCurrentIndex(currentIndex + visibleItems);
-      setCurrentIndexArt(currentIndexArt+1)
+      setCurrentIndexArt(currentIndexArt + 1)
     }
   };
 
   const handlePrev = () => {
     if (currentPage > 1) {
       setCurrentIndex(currentIndex - visibleItems);
-       setCurrentIndexArt(currentIndexArt-1)
+      setCurrentIndexArt(currentIndexArt - 1)
     }
   };
   function slugify(title) {
@@ -413,14 +413,14 @@ export default function SectionAll() {
     <>
       <section className="blog-main-con">
         <h3 className="head-sec">All</h3>
-        <div className="blog-post">
+        <div className="blog-post-b">
           {articles
-          .slice(currentIndexArt, currentIndexArt +1)
+            .slice(currentIndexArt, currentIndexArt + 1)
             .map((article) => (
               <>
                 <Link
                   key={article.id}
-                  href={`/blog-new/${slugify(article.title)}`}
+                  href={`/blog/${slugify(article.title)}`}
                   className="blog-image">
                   <img
                     src={article.image}
@@ -430,12 +430,14 @@ export default function SectionAll() {
 
                 <div className="blog-content">
                   <p className="date">{article.date}</p>
-                  <h2>{article.title}</h2>
+                  <Link href={`/blog/${slugify(article.title)}`}>
+                    <h2>{article.title}</h2>
+                  </Link>
                   <p>
                     {article.desc}
                   </p>
                   <div className="blogClockTime1">
-                    <Link  href={`/blog-new/${slugify(article.title)}`}>
+                    <Link href={`/blog/${slugify(article.title)}`}>
                       <p className="cardBlogStpaarw">Read More</p>
                     </Link>
                     <span className="bimageloDiPargaph1">
@@ -457,7 +459,7 @@ export default function SectionAll() {
           {AllArticleBottom
             .slice(currentIndex, currentIndex + visibleItems)
             .map((item) => (
-              <Link href={`/blog-new/${slugify(item.title)}`} key={item.id} className="ye-carousel-item-class">
+              <Link href={`/blog/${slugify(item.title)}`} key={item.id} className="ye-carousel-item-class">
                 <img src={item.src} alt={item.alt} />
               </Link>
             ))}
