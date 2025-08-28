@@ -2,11 +2,11 @@
 
 .article-detail {
   max-width: 1720px;
-  margin: 135px 0px auto;
+   margin: 135px auto 0 auto;
   padding: 20px;
   background: #fdfcfa;
   border-radius: 12px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.7;
   color: #000000f0;
@@ -17,7 +17,14 @@
   justify-content: space-between;
 }
 .bott-icon h6{
-  width: 200px;
+  width: 280px;
+}
+.iconBotCl{
+    width: 100%;
+  display: flex;
+  gap: 10px;
+    justify-content: end;
+  align-items: center;
 }
 .icon-f {
   background-color: #d3d5d8;
@@ -27,6 +34,19 @@
   cursor: pointer;
   transition: width 0.4s ease, transform 0.3s ease;
 }
+
+.thanksTxt {
+  opacity: 0;
+  transform: translateY(-10px) scale(0.9);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  /* display: inline-block;  */
+}
+
+.thanksTxt.displayBlock {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
 .icon-f:hover { transform: scale(1.05); }
 .icon-f.popped { background-color: #000;color: #fff; } 
 .article-detail h1 {
@@ -129,7 +149,7 @@ margin: 10px 0px;
   font-weight: 400;
   line-height: 2rem;
   /* letter-spacing: none !important; */
-  font-size: 18px;
+  font-size: 17px;
 }
 .subhead1 {
   font-size: 32px !important;
@@ -294,7 +314,7 @@ margin: 10px 0px;
 .questionFaqNew {
   margin: 0;
   font-size: 17px;
-  font-weight: 700;
+  font-weight: 600;
   color: #333;
   letter-spacing: 1px;
 }
@@ -317,7 +337,7 @@ margin: 10px 0px;
   max-height: 0;
   overflow: hidden;
   padding: 0 15px;
-  font-size: 17px;
+  font-size: 16px;
   color: #555;
   transition: max-height 0.3s ease, padding 0.3s ease;
 }
@@ -338,6 +358,7 @@ margin: 10px 0px;
   .article-detail h1 {
     line-height: 40px;
     font-size: 32.5px;
+    padding: 0;
   }
   .subhead1 {
     font-size: 26px !important;
@@ -380,6 +401,9 @@ margin: 10px 0px;
     font-size: 12px;
     padding: 10px;
   }
+   .iconBotCl{
+    justify-content: left;
+  }
   .subhead1 {
     font-size: 24px !important;
   }
@@ -395,6 +419,7 @@ margin: 10px 0px;
   }
 }
 @media (max-width: 400px) {
+ 
   .article-detail h1 {
     line-height: 28px;
     font-size: 23.5px;
@@ -409,7 +434,7 @@ margin: 10px 0px;
     font-size: 20px !important;
   }
   .article-content {
-    padding: 0px !important;
+    /* padding: 0px !important; */
   }
   .contt-sec {
     padding: 0px !important;
