@@ -1,3 +1,120 @@
+.service-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1720px;
+  margin: auto;
+  padding:40px 60px;
+}
+
+.service-left {
+  flex: 2;
+}
+
+
+.service-left h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.service-left p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.service-left h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 25px 0 10px;
+}
+
+.service-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  
+  position: sticky;
+ top: -390px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-top: 40px solid transparent;
+  border-bottom: 40px solid transparent;
+  position: relative;
+}
+
+.service-card img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.service-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.service-card.blue {
+  border-image: linear-gradient(to right, #007bff, #00c6ff) 1;
+}
+
+.service-card.yellow {
+  border-image: linear-gradient(to right, #ffb347, #ffcc33) 1;
+}
+
+.service-card.green {
+  border-image: linear-gradient(to right, #56ab2f, #a8e063) 1;
+}
+
+.service-card.purple {
+  border-image: linear-gradient(to right, #6a11cb, #2575fc) 1;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .service-container {
+    flex-direction: column-reverse;
+  }
+  .service-right{
+    position: static;
+  }
+
+  .service-right {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .service-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card {
+    width: 100%;
+  }
+  .stats-section-new{
+    padding: 0 !important;
+  }
+  .cardup{
+    display: none;
+  }
+  .cardDwn{
+    display: none;
+  }
+}
+
+
+
 .getquote-wrapper {
   display: flex;
   justify-content: center;
@@ -264,8 +381,8 @@
   .details-sec {
     padding: 20px 50px;
   }
-
-  /* .details-desc p {
+  /* 
+  .details-desc p {
     text-align: center;
   } */
 

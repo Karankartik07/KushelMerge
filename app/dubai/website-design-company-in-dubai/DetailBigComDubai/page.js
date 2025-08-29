@@ -569,9 +569,9 @@ export default function DetailBigComDubai() {
           <div className="form-phone-wrapper">
             <input
               type="tel"
-              name="phone"
               placeholder="Mobile Number*"
               className="form-input phone-input"
+              name="phone"
               ref={phoneInputRef}
               onInput={(e) => {
                 const digits = e.target.value.replace(/\D/g, "");
