@@ -33,6 +33,10 @@ useEffect(() => {
 }, []);
 
 
+ useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
 
   const { slug } = React.use(params);
   const [activeIndex, setActiveIndex] = useState(null);
