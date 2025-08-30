@@ -307,7 +307,12 @@ margin-top: 22px;
   .left p {
     font-size: 14px;
   }
-
+.buttons{
+    
+    display: flex;
+    gap: 0;
+    flex-wrap: wrap;
+}
   .right h2 {
     font-size: 20px;
   }
@@ -343,9 +348,7 @@ margin-top: 22px;
   .containerN {
     padding: 20px 15px;
   }
-.buttons{
-  justify-content: left;
-}
+
   .left h1 {
     font-size: 20px;
     text-align: left;

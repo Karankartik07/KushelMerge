@@ -17,7 +17,7 @@ export default function MumbaiStatsService() {
       title: "Website Design Company in Mumbai",
       discp:
         "We design custom websites that are easy for people to use and help your business grow by getting more customers and more online sales.",
-      className: "card-green center-item-noida",
+      className: "card-green ",
       route: "/mumbai/website-design-company-in-mumbai",
     },
   ];
