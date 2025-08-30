@@ -13,7 +13,7 @@ export default function MumbaiStatsService() {
       className: "card-blue",
     },
     {
-      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
+      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1755856055/coding_2_lmrkvr.png",
       title: "Website Design Company in Mumbai",
       discp:
         "We design custom websites that are easy for people to use and help your business grow by getting more customers and more online sales.",

@@ -8,6 +8,7 @@ import { FaFacebookF, FaLinkedinIn, FaTwitter } from "react-icons/fa";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 import { MdCelebration } from "react-icons/md";
+import { notFound } from "next/navigation";
 
 export default function ArticleDetail({ params }) {
 useEffect(() => {
@@ -84,17 +85,9 @@ useEffect(() => {
         .replace(/\s+/g, "-") === slug
   );
 
-  if (!article) {
-    return (
-      <>
-        <Navbar />
-        <div className="bg-black article-detail text-white text-center p-2">
-          Article not found. We Are Working On it
-        </div>
-        <Footer />
-      </>
-    );
-  }
+if (!article) {
+  notFound(); // shows Next.js 404 page
+}
 
   return (
     <>
@@ -112,6 +105,7 @@ useEffect(() => {
                 <div className="profileDate">
                   <div className="pd-n">
                     <p>{article.author.name}</p>
+                   
                     <p>{article.date}</p>
 
                     <p>{article.author.designation}</p>

@@ -112,6 +112,9 @@
   .cardDwn{
     display: none;
   }
+  .service-container{
+    padding: 20px;
+  }
 }
 
 

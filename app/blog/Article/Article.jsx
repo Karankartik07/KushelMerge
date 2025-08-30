@@ -240,7 +240,7 @@ const articles = [
     title: "Many Google Maps Users Want To See An Idea Of What To Anticipate When They Arrive At Their Location.",
     desc: "We provide innovative digital solutions tailored to your business needs. From web and mobile app development to SEO and eCommerce integration, our expert team ensures your online presence stands out. With a focus on quality, creativity, and performance, we help businesses grow and succeed in the digital world.",
     date: "18 November 2024",
-    image: "https://res.cloudinary.com/dt2lhechn/image/upload/v1732860619/blog_images/d6i6pmmzmybxcu7s9fcp.jpg",
+    image: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756551816/how-google-map_bxjg5f.png",
     alt: "Article 3"
   },
 
