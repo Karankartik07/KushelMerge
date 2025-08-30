@@ -153,13 +153,13 @@ const AllArticleBottom = [
     route: "",
     alt: "More Tech",
   },
-  {
-    id: 21,
-    title: "10 Items That Will Make Your Road Trip Feel Like First Class",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1732864107/blog_images/sqtkztqmjsse02asfyci.webp",
-    route: "",
-    alt: "More Tech",
-  },
+  // {
+  //   id: 21,
+  //   title: "10 Items That Will Make Your Road Trip Feel Like First Class",
+  //   src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1732864107/blog_images/sqtkztqmjsse02asfyci.webp",
+  //   route: "",
+  //   alt: "More Tech",
+  // },
   {
     id: 22,
     title: "9 BEST SEO TOOLS THAT HELP WEB SITE RANK IN 2024",
@@ -198,7 +198,7 @@ const AllArticleBottom = [
   {
     id: 27,
     title: "MANY GOOGLE MAPS USERS WANT TO SEE AN IDEA OF WHAT TO ANTICIPATE WHEN THEY ARRIVE AT THEIR LOCATION.",
-    src: "https://res.cloudinary.com/dt2lhechn/image/upload/v1732860619/blog_images/d6i6pmmzmybxcu7s9fcp.jpg",
+    src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756551816/how-google-map_bxjg5f.png",
     route: "",
     alt: "More Tech",
   },

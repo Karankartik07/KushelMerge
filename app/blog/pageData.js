@@ -1357,7 +1357,7 @@ Once everything is prepared, you can begin with launching your storefront. Some 
     // ],
     head: "MANY GOOGLE MAPS USERS WANT TO SEE AN IDEA OF WHAT TO ANTICIPATE WHEN THEY ARRIVE AT THEIR LOCATION.",
     image:
-      "https://res.cloudinary.com/dt2lhechn/image/upload/v1732860620/blog_images/ikfd8p9qdsznvqqicn9a.jpg",
+      "https://res.cloudinary.com/dxlykgx6w/image/upload/v1756551816/how-google-map-copy_oz7mgi.png",
     date: "August 7, 2025",
     time: "12:00 PM",
     author: {

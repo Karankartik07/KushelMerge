@@ -17,7 +17,8 @@ export default function BlogNew({ parentfunct }) {
             desc: "Want to create an online store? But don't know where to start? You are not alone. Every business, from startups to large enterprises, needs an online presence. That is why the demand for web designing services in Delhi is increasing. ",
             date: "11 AUG 2025",
             image: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1754905681/blog-bannernew_t5y07v.jpg",
-            alt: "Article 1"
+            alt: "Article 1",
+            time:"10:30 Am"
         },
     ]
 
