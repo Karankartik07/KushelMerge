@@ -4,7 +4,7 @@ import "./dubaiherosec.css";
 export default function HeroSectionMum() {
   return (
     <section
-     className="noida-hero-main"
+     className="mumbai-hero-main"
     >
       <div className="overlay-black">
         <h1>Mumbai</h1>

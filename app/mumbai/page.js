@@ -2,14 +2,14 @@ import MumbaiComponent from "./MumbaiComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/dubai",
+    canonical: "/mumbai",
   },
-  title: "Web Development Company in Dubai | Kushel Digi",
-  description: "Professional web development company in Dubai offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
+  title: "Top Web Development Agency in Mumbai | Kushel Digi",
+  description: "Kushel Digi is Mumbai’s trusted web development agency, crafting high-performing websites, eCommerce platforms, and digital solutions that help brands scale and succeed.",
   openGraph: {
-      title: "Web Development Company in Dubai | Kushel Digi",
-  description: "Professional web development company in Dubai offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
-    url: "https://www.kusheldigi.com/dubai",
+      title: "Top Web Development Agency in Mumbai | Kushel Digi",
+  description: "Kushel Digi is Mumbai’s trusted web development agency, crafting high-performing websites, eCommerce platforms, and digital solutions that help brands scale and succeed.",
+    url: "https://www.kusheldigi.com/mumbai",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",

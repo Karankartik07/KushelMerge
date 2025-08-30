@@ -84,14 +84,15 @@
     flex-direction: column-reverse;
   }
   .service-right{
-    position: static;
+    /* position: static; */
+    display: none;
   }
 
-  .service-right {
+  /* .service-right {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-  }
+  } */
 
   .service-card {
     width: 45%;
