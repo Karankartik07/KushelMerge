@@ -246,6 +246,7 @@ export default function HeroWebMum() {
           <span style={{ fontWeight: "bold" }}>(+91)</span>
           <input
             name="phone"
+            
             ref={phoneInputRef}
             onInput={(e) => {
               const digits = e.target.value.replace(/\D/g, "");
@@ -324,24 +325,7 @@ export default function HeroWebMum() {
         >
           {loading ? "Sending..." : "Submit"}
         </button>
-        {/* <button
-          type="submit"
-          className="submit"
-          style={{
-            width: "100%",
-            padding: 15,
-            fontSize: 16,
-            fontWeight: 600,
-            background: "#0066ff",
-            color: "#fff",
-            border: "none",
-            borderRadius: 30,
-            marginTop: 10,
-            cursor: "pointer",
-          }}
-        >
-          SUBMIT
-        </button> */}
+       
         <p
           className="terms"
           style={{
@@ -465,8 +449,8 @@ export default function HeroWebMum() {
               <div className="phoneN">
                 <input
                   type="number"
-                  className="mblinp"
                   placeholder="Mobile Number"
+                  className="mblinp"
                   name="phone"
                   ref={phoneInputRef}
                   onInput={(e) => {
