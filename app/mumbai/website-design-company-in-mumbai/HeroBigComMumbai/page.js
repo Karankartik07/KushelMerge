@@ -401,6 +401,21 @@ export default function HeroWebMum() {
               />
             </div>
 
+            <div className="partnersN">
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796115/Group_1171281850_f3pngy.png"
+                alt="BigCommerce"
+              />
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796115/Group_1171281849_jgkg2j.png"
+                alt="Shopify"
+              />
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796120/078b23cd8619148c3314eda77b86dd3cb5717e6d_qbj6ap.png"
+                alt="Certified Partner"
+              />
+            </div>
+
             <div className="buttons">
               <Link href={"/contact-us"}>
                 <button className="btnNew blue">Let’s Connect</button>

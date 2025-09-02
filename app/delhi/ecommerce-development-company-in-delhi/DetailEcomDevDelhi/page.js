@@ -565,11 +565,12 @@ export default function DetailEcomDevDelhi() {
             Project Description
           </label>
           <textarea
-            className="form-input textFormArea"
+            className="form-input textFormArea resize-none"
             name="message2"
             id="message"
             placeholder="How Can We Help You?"
             required
+
             value={formData?.message2}
             onChange={handleChange}
           ></textarea>
