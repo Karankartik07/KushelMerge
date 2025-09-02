@@ -1,16 +1,16 @@
-import WebDevPuneComponent from "./WebDevPuneComponent";
+import EcomMumbaiComponent from "./WebsiteMumbaiComponent";
 
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/delhi/bigcommerce-development-company-in-delhi",
+    canonical: "/mumbai/website-design-company-in-mumbai",
   },
-  title: "BigCommerce Development Company in Delhi | Kushel Digi",
-  description: "Kushel Digi is a leading bigcommerce development company in Delhi, offering tailored ecommerce solutions to launch, grow, and scale your online store.",
+  title: "Website Design Company in Mumbai | Kushel Digi",
+  description: "Looking for a trusted website design company in Mumbai. We create modern, responsive, and SEO-friendly websites to grow your business online.",
   openGraph: {
-      title: "BigCommerce Development Company in Delhi | Kushel Digi",
-  description: "Kushel Digi is a leading bigcommerce development company in Delhi, offering tailored ecommerce solutions to launch, grow, and scale your online store.",
-    url: "https://www.kusheldigi.com/delhi/bigcommerce-development-company-in-delhi",
+      title: "Website Design Company in Mumbai | Kushel Digi",
+  description: "Looking for a trusted website design company in Mumbai. We create modern, responsive, and SEO-friendly websites to grow your business online.",
+    url: "https://www.kusheldigi.com/mumbai/website-design-company-in-mumbai",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",
@@ -23,7 +23,7 @@ export const metadata = {
 };
 
 const Page = () => {
-  return <WebDevPuneComponent />;
+  return <EcomMumbaiComponent />;
 };
 
 export default Page;

@@ -8,9 +8,9 @@ export default function PuneStatsService() {
     {
       icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281752_as3wvy.png",
       // sub: "eCommerce",
-      title: "E-Commerce Development Company in pune",
+      title: "E-Commerce Website Development in pune",
       discp:
-        "We make custom e-commerce sites that are easy for people to use and help your business grow by getting more customers and more online sales.",
+        "We develop ecommerce stores that resonate with the shopping behaviours of modern consumers based in Pune. Our Ecommerce Website Development in Pune converts your business idea into a thriving online shop with the capability to grow through concept to launch and beyond.",
       className: "card-blue",
       route: "/pune/ecommerce-website-development-in-pune",
     },
@@ -24,13 +24,13 @@ export default function PuneStatsService() {
     //   route: "/dubai/bigcommerce-website-development-dubai",
     // },
     {
-        icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
-        // sub: "Shopify",
-        title: "web development company in pune",
-        discp:
-            "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
-        className: "card-green center-item-noida ",
-        route: "/pune/web-development-company-in-pune",
+      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
+      // sub: "Shopify",
+      title: "Web Development Company in Pune",
+      discp:
+        "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
+      className: "card-green center-item-noida ",
+      route: "/pune/web-development-company-in-pune",
     },
   ];
   return (
@@ -39,7 +39,11 @@ export default function PuneStatsService() {
         <h3 className="service-heading">Our Services</h3>
         <section className="stats-section-noida">
           {stats.map((stat, index) => (
-            <Link href={`${stat.route}`} key={index} className={`stat-card-noida ${stat.className}`}>
+            <Link
+              href={`${stat.route}`}
+              key={index}
+              className={`stat-card-noida ${stat.className}`}
+            >
               <div className="stat-icon">
                 <img src={stat.icon} alt="icon" />
               </div>
@@ -57,18 +61,26 @@ export default function PuneStatsService() {
         </section>
 
         <section className="service-sec2">
-          <h4>How Do We Specialize in E-Commerce Development Services?</h4>
+          <h4>How We Specialize in Ecommerce Website Development </h4>
           <p>
-            In today's digital world, a great e-commerce website is no longer a
-            luxury; it's a need. An online shop may help you get more consumers
-            and expand quicker, whether you're a little company or a well-known
-            brand. That's when Kushel Digi Solutions comes in. We don't simply
-            make websites; we help your business develop online. We can create
-            unique web storefronts for your company using platforms like
-            Shopify, WooCommerce, and BigCommerce. We want our website to be
-            easy to use, load quickly, have a safe checkout, and make buying
-            easy. Kushel Digi gives you more than just a website; it gives you a
-            robust e-commerce solution that can help your company grow.
+            The ecommerce in Pune, a city of young professionals, tech-savvy
+            startups, and a rapidly developing retail market, is thriving with a
+            wide scope of business opportunities. Whether it is a small shop or
+            a large-scale business, the business within Pune is adopting
+            ecommerce in order to provide reach to customers and to serve them
+            24/7. A good ecommerce site today is not just a platform to conduct
+            business; it is the digital face of your brand and a 24/7 store
+            window.
+          </p>
+          <p>
+            We collaborate on strategy, design, and technology to produce
+            Ecommerce Website Development in Pune that are fast, secure, and
+            prepared to convert. Our websites are mobile-friendly and designed
+            in such a way that they are not complicated, therefore easy to
+            navigate and connect with customers geographically. SEO-optimized
+            and backend-integrated, you can spend your time expanding your
+            business, knowing that your online store is built and developed,
+            ready to grow.
           </p>
         </section>
       </section>
