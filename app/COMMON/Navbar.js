@@ -2,27 +2,17 @@
 
 import Link from "next/link";
 
-import { useEffect, useState } from "react";
-
-import { FiPlus, FiMinus } from "react-icons/fi";
-import { RxCross2 } from "react-icons/rx";
-import { IoReorderThreeOutline } from "react-icons/io5";
+import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { FiMinus, FiPlus } from "react-icons/fi";
+import { IoReorderThreeOutline } from "react-icons/io5";
+import { RxCross2 } from "react-icons/rx";
 
 const data = [
   {
     title: "About Us",
     navigate: "/about",
-    subpart: [
-      // {
-      //   title: "Careers",
-      //   navigate: "/service/career",
-      // },
-      // {
-      //   title: "Partner With us",
-      //   navigate: "/service/partner"
-      // },
-    ],
+    subpart: [],
   },
   {
     title: "Services",
@@ -48,7 +38,7 @@ const data = [
         subpart: [
           {
             title: "Bigcommerce",
-            // navigate: "/service/bigcommerce-development"
+
             navigate: "/service/bigcommerce-development",
           },
           {
@@ -96,8 +86,6 @@ const data = [
         ],
       },
       {
-        // title: "Cross Platform app development ",
-        // navigate: "/service/native",
         subpart: [
           {
             title: "React Native",
@@ -130,20 +118,6 @@ const data = [
       {
         title: "Graphic design",
         navigate: "/service/graphic-design",
-        // subpart: [
-        //   {
-        //     title: "Adobe Photoshop",
-        //     navigate: "/service/graphic-design",
-        //   },
-        //   {
-        //     title: "Adobe illustrator",
-        //     navigate: "/service/graphic-design",
-        //   },
-        //   {
-        //     title: "Coreldraw",
-        //     navigate: "/service/graphic-design",
-        //   },
-        // ],
       },
       {
         title: "Digital marketing",
@@ -166,22 +140,11 @@ const data = [
       {
         title: "UI & UX Designing",
         navigate: "/service/ui-ux-design",
-        // subpart: [
-        //   {
-        //     title: "UI & UX Designing",
-        //     navigate: "/service/ui-ux-design",
-        //   },
-        // ],
       },
       {
         title: "custom software development",
         navigate: "/service/custom-software-development",
       },
-      // {
-      //   title: "multi-level marketing",
-      //   navigate: "/service/multi-level-marketing"
-
-      // },
     ],
   },
   {
@@ -228,10 +191,7 @@ const data = [
             title: "Mumbai",
             navigate: "/mumbai",
           },
-          // {
-          //   title: "Chennai",
-          //   navigate: "/chennai",
-          // },
+         
         ],
       },
       {
@@ -334,51 +294,8 @@ const data = [
 
 const Navbar = () => {
   const router = useRouter();
-  const [showmobile, setShowmobile] = useState(false);
-
-  const toggleMenu = () => {
-    document.querySelector(".mob-nav2").classList.toggle("mob-nav2-active");
-    // setShowmobile(!showmobile);
-  };
-  const toggleService1 = () => {
-    document.querySelector(".ser-nav-mob").classList.toggle("hidden");
-  };
-
-  const toggleService2 = () => {
-    document.querySelector(".ser-nav-mob1").classList.toggle("hidden");
-  };
-
-  const toggleService3 = () => {
-    document.querySelector(".ser-nav-mob2").classList.toggle("hidden");
-  };
-
   const [curopen, setcuropen] = useState(false);
-
   const [toggle, setToggle] = useState(false);
-
-  //   (function (c, s, q, u, a, r, e) {
-  //     c.hj=c.hj||function(){(c.hj.q=c.hj.q||[]).push(arguments)};
-  //     c._hjSettings = { hjid: a };
-  //     r = s.getElementsByTagName('head')[0];
-  //     e = s.createElement('script');
-  //     e.async = true;
-  //     e.src = q + c._hjSettings.hjid + u;
-  //     r.appendChild(e);
-  // })(window, document, 'https://static.hj.contentsquare.net/c/csq-', '.js', 6403397);
-
-  // useEffect(() => {
-  //   if (toggle) {
-  //     document.body.style.overflow = "hidden";
-  //   } else {
-  //     document.body.style.overflow = "auto";
-  //   }
-
-  //   return () => {
-  //     document.body.style.overflow = "auto"; // Clean up
-  //   };
-  // }, [toggle]);
-
-  // if (!toggle) return null;
   return (
     <>
       <header>
@@ -394,7 +311,6 @@ const Navbar = () => {
                     >
                       {" "}
                       <div className="noida">
-                        {/* <img loading="lazy" width={20} height={20} src='https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012585/location_vq9szh.png' alt="location" title="location" /> */}
                         <svg
                           width="15"
                           height="18"
@@ -417,7 +333,6 @@ const Navbar = () => {
 
                     <a href="mailto:info@kusheldigi.com">
                       <div className="email">
-                        {/* <img loading="lazy" width={20} height={20} src='https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012652/mail_fbbpjl.png' alt="mail" title="mail" /> */}
                         <svg
                           width="25"
                           height="24"
@@ -533,12 +448,12 @@ const Navbar = () => {
                         loading="lazy"
                         width="170"
                         height="56"
-                        class="kdssslogo"
+                        className="kdssslogo"
                         src="https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png"
-                        srcset="
-    https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 1x,
-    https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 2x,
-    https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 3x"
+                        srcSet="
+        https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 1x,
+        https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 2x,
+        https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 3x"
                         alt="Kushel Digi Solutions official logo for ecommerce  development agency India"
                       />
                     </div>
@@ -554,36 +469,6 @@ const Navbar = () => {
                           >
                             About Us
                           </Link>
-                          {/* <div className="ser-nav10 megaMenu">
-                        <div className="compan flex items-start justify-between compan1">
-                          <div className="first-compan mt-5 flex items-start justify-evenly">
-                            <div className="second-compan mr-10">
-                              <Link href="/career">
-                                <div className="flex items-center">
-                                  <img
-                                    className="timi11"
-                                    src='https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012730/letter3_gkhx9s.png'
-                                    alt="lee"
-                                    title="lee"
-                                  />
-                                  <p>Careers</p>
-                                </div>
-                              </Link>
-                             
-                            </div>
-                            <div className="second-compan mr-5"></div>
-                          </div>
-                          <div className="second-compan112">
-                            <div className="comapn-sect">
-                              <img
-                                src='https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012802/aboutimg_ex5zsk.png'
-                                alt="about hover image"
-                                title="about hover image"
-                              />
-                            </div>
-                          </div>
-                        </div>
-                      </div> */}
                         </div>
                       </li>
 
@@ -673,11 +558,6 @@ const Navbar = () => {
                                   </div>
                                 </div>
                                 <div className="left-side-servises-containt">
-                                  {/* <div className="left-head-services">
-                                <Link href="/native">
-                                  Cross Platform App Development
-                                </Link>
-                              </div> */}
                                   <div className="left-containt-services">
                                     <Link href="/service/react-native">
                                       React Native{" "}
@@ -715,13 +595,6 @@ const Navbar = () => {
                                       Graphic Design
                                     </Link>
                                   </div>
-                                  {/* <div className="left-containt-services">
-                                <Link href="/graphic-design"> Adobe Photoshop</Link>
-                                <span>|</span>
-                                <Link href="/graphic-design"> Adobe illustrator</Link>
-                                <span>|</span>
-                                <Link href="/graphic-design">Coreldraw</Link>
-                              </div> */}
                                 </div>
                                 <div className="left-side-servises-containt">
                                   <div className="left-head-services">
@@ -743,9 +616,6 @@ const Navbar = () => {
                                       UI & UX Designing
                                     </Link>
                                   </div>
-                                  {/* <div className="left-containt-services">
-                                <Link href="/ui-ux-design">UI & UX Designing </Link>
-                              </div> */}
                                 </div>
                                 <div className="left-side-servises-containt">
                                   <div className="left-head-services left-head-services-bootom">
@@ -756,9 +626,7 @@ const Navbar = () => {
                                 </div>
                                 <div className="left-side-servises-containt">
                                   <div className="left-head-services left-head-services-bootom">
-                                    {/* <Link href="/service/multi-level-marketing">
-                                  <span>Multi-Level Marketing</span>
-                                </Link> */}
+                                   
                                   </div>
                                 </div>
                               </div>
@@ -808,14 +676,9 @@ const Navbar = () => {
                           <Link
                             className="sar descfont textTransform-navbar"
                             href="/blog"
-                            //  target="_blank"
                           >
                             Blogs
                           </Link>
-
-                          {/* <NavLink className="sar descfont textTransform-navbar" to="/blog">
-                        Blogs
-                      </NavLink> */}
                         </div>
                       </li>
 
@@ -837,7 +700,7 @@ const Navbar = () => {
                           <div className="loc-dropmenu-main">
                             <div className="">
                               <div className="dummy ">
-                                <div className="ext-flagD" >
+                                <div className="ext-flagD">
                                   <img
                                     className="img-flag-con"
                                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1753193678/world_fzxwtv.png"
@@ -882,19 +745,12 @@ const Navbar = () => {
                                     </span>
                                   </Link>
                                 </div>
-                                {/* <div className="dummy ">
-                                  <Link href="/chennai">
-                                    <span className="hover-country-ext">
-                                      Chennai
-                                    </span>
-                                  </Link>
-                                </div> */}
                               </div>
                             </div>
                             <div className="">
                               <div className="dummy ">
                                 {" "}
-                                <div className="ext-flagD" >
+                                <div className="ext-flagD">
                                   <img
                                     className="img-flag-con"
                                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1753094658/european-union_coalcr.png"
@@ -948,15 +804,13 @@ const Navbar = () => {
                             </div>
                             <div className="">
                               <div className="dummy ">
-                                <div className="ext-flagD" >
+                                <div className="ext-flagD">
                                   <img
                                     className="img-flag-con"
                                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1755607181/united-arab-emirates_yvsofb.png"
                                     alt="UAE_Flag"
                                   />{" "}
-                                  <strong className="ext-dummy">
-                                    UAE
-                                  </strong>
+                                  <strong className="ext-dummy">UAE</strong>
                                 </div>
                               </div>
                               <div className="loc-left">
@@ -978,7 +832,7 @@ const Navbar = () => {
                             </div>
                             <div className="">
                               <div className="dummy ">
-                                <div className="ext-flagD" >
+                                <div className="ext-flagD">
                                   <img
                                     className="img-flag-con"
                                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1753093834/united-kingdom_uflwsf.png"
@@ -999,50 +853,6 @@ const Navbar = () => {
                                 </div>
                               </div>
                             </div>
-
-                            {/* <div className="loc-right">
-                              <div className="dummy">
-                                {" "}
-                                <Link href="/ecommerce-development-in-qatar">
-                                  <span>Poland</span>
-                                </Link>
-                              </div>
-                              <div className="dummy">
-                                <Link href="">
-                                  <span>Netherlands</span>
-                                </Link>
-                              </div>
-                              <div className="dummy">
-                                {" "}
-                                <Link href="/hire/react-native-developer">
-                                  <span>London</span>
-                                </Link>
-                              </div>
-                            </div>
-                            <div className="loc-right">
-                              <div className="dummy">
-                                {" "}
-                                <Link href="/hire/android-developer">
-                                  <span>Qatar</span>
-                                </Link>
-                              </div>
-                              <div className="dummy">
-                                <Link href="/hire/ios-developer">
-                                  <span>London</span>
-                                </Link>
-                              </div>
-                              <div className="dummy">
-                                <Link href="/hire/flutter-developer">
-                                  <span>London</span>
-                                </Link>
-                              </div>
-                              <div className="dummy">
-                                {" "}
-                                <Link href="/hire/react-native-developer">
-                                  <span>London</span>
-                                </Link>
-                              </div>
-                            </div> */}
                           </div>
                         </div>
                       </li>
@@ -1147,29 +957,27 @@ const Navbar = () => {
                     />
                   )}
 
-                  {/* THIS IS FOR MOBILD  */}
+                  {/* THIS IS FOR MOBILE  */}
                 </nav>
 
                 {toggle && (
-                  <div className={`removethisdiv   ${toggle ? "active" : ""}`}>
+                  <div className={`removethisdiv ${toggle ? "active" : ""}`}>
                     <div className="smallnavwrap">
                       {data?.map((item, index) => (
                         <div key={index} className="topnavbar2">
-                          <div className={`topnavdeail`}>
+                          <div className="topnavdeail">
                             <p
                               onClick={() => {
-                                if (item?.subpart?.length > 0) {
-                                  router.push(item.navigate);
-                                } else {
-                                  router.push(item.navigate);
+                                router.push(item.navigate);
+                                if (!item?.subpart?.length) {
                                   setToggle(false);
                                   document
                                     .querySelector(".mob-nav2")
-                                    .classList?.toggle("mob-nav2-active");
+                                    ?.classList.toggle("mob-nav2-active");
                                 }
                               }}
-                              className={` cursor-pointer ${
-                                curopen === index && "curopensf"
+                              className={`cursor-pointer ${
+                                curopen === index ? "curopensf" : ""
                               }`}
                             >
                               {item?.title}
@@ -1177,40 +985,27 @@ const Navbar = () => {
                             {item?.subpart?.length > 0 &&
                               (curopen === index ? (
                                 <FiMinus
-                                  onClick={() => {
-                                    setcuropen(false);
-                                  }}
+                                  onClick={() => setcuropen(false)}
                                   className="cursor-pointer plus-icon"
                                 />
                               ) : (
                                 <FiPlus
                                   className="cursor-pointer plus-icon"
-                                  onClick={() => {
-                                    setcuropen(index);
-                                  }}
+                                  onClick={() => setcuropen(index)}
                                 />
                               ))}
                           </div>
-
                           {curopen === index && (
                             <div className="midnavbar2">
                               {item?.subpart?.map((item2, index2) => (
                                 <div key={index2} className="singmidnav">
                                   <h4
                                     onClick={() => {
-                                      if (item2?.subpart?.length > 0) {
-                                        router.push(item2.navigate);
-                                        setToggle(false);
-                                        document
-                                          .querySelector(".mob-nav2")
-                                          .classList?.toggle("mob-nav2-active");
-                                      } else {
-                                        router.push(item2.navigate);
-                                        setToggle(false);
-                                        document
-                                          .querySelector(".mob-nav2")
-                                          .classList?.toggle("mob-nav2-active");
-                                      }
+                                      router.push(item2.navigate);
+                                      setToggle(false);
+                                      document
+                                        .querySelector(".mob-nav2")
+                                        ?.classList.toggle("mob-nav2-active");
                                     }}
                                     className="sinh4 cursor-pointer"
                                   >
@@ -1225,7 +1020,7 @@ const Navbar = () => {
                                             setToggle(false);
                                             document
                                               .querySelector(".mob-nav2")
-                                              .classList?.toggle(
+                                              ?.classList.toggle(
                                                 "mob-nav2-active"
                                               );
                                           }}

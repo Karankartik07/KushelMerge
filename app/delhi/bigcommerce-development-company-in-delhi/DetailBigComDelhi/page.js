@@ -8,157 +8,155 @@ import "./details.css";
 import { useRouter } from "next/navigation";
 
 export default function DetailBigComDelhi() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    // phone: "",
-  });
-
-  const [firstNo, setFirstNo] = useState(0);
-  const [secondNo, setSecondNo] = useState(0);
-  const [userAnswer, setUserAnswer] = useState("");
-  const [correctAnswer, setCorrectAnswer] = useState(0);
-  const [captchaVerified, setCaptchaVerified] = useState(false);
-
-  const router = useRouter();
-
-  const generateCaptcha = () => {
-    const num1 = Math.floor(Math.random() * 10);
-    const num2 = Math.floor(Math.random() * 10);
-    setFirstNo(num1);
-    setSecondNo(num2);
-    setCorrectAnswer(num1 + num2);
-    setUserAnswer("");
-    setCaptchaVerified(false);
-  };
-
-  useEffect(() => {
-    generateCaptcha();
-  }, []);
-
-  const verifyCaptcha = (e) => {
-    e.preventDefault();
-    if (parseInt(userAnswer) !== correctAnswer) {
-      toast.error("Wrong Captcha! Try again.");
-      generateCaptcha();
-      return;
-    }
-    toast.success("Captcha Verified!!");
-    setCaptchaVerified(true);
-  };
-
-  const phoneInputRef = useRef(null);
-
-  useEffect(() => {
-    if (phoneInputRef.current) {
-      const iti = intlTelInput(phoneInputRef.current, {
-        initialCountry: "in",
-        geoIpLookup: (callback) => {
-          fetch("https://ipapi.co/json")
-            .then((res) => res.json())
-            .then((data) => callback(data.country_code))
-            .catch(() => callback("in"));
-        },
-        utilsScript:
-          "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
-      });
-
-      // Optional: Store the instance if you ever need to validate
-      phoneInputRef.current._iti = iti;
-    }
-  }, []);
-
-  const [loading, setLoading] = useState(false);
-
-  const handleChange = (e) => {
-    e.preventDefault();
-    const { name, value } = e.target;
-
-    let updatedValue = value;
-
-    // if (name === "phone") {
-    //     updatedValue = value.replace(/[^0-9]/g, "").slice(0, 10);
-    // }
-
-    if (name === "name") {
-      // ✅ Name only alphabets and spaces
-      updatedValue = value.replace(/[^a-zA-Z\s]/g, "");
-    }
-
-    setFormData((prevState) => ({
-      ...prevState,
-      [name]: updatedValue,
-    }));
-  };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-
-    const phone = phoneInputRef.current?.value || "";
-    const phoneDigitsOnly = phone.replace(/\D/g, ""); // Only digits
-
-    if (!formData.name || !formData.email || !phone) {
-      toast.error("Please fill all the fields!");
-      return;
-    }
-
-    const emailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.[a-zA-Z]{2,}$/;
-    if (!emailRegex.test(formData.email)) {
-      toast.error("Invalid email address!");
-      return;
-    }
-
-    if (phoneDigitsOnly.length !== 10) {
-      toast.error("Phone number must be exactly 10 digits!");
-      return;
-    }
-
-    if (!captchaVerified) {
-      toast.error("Please Verify the Captcha!!");
-      generateCaptcha();
-      return;
-    }
-
-    if (parseInt(userAnswer) !== correctAnswer) {
-      toast.error("Wrong Captcha! Try again.");
-      generateCaptcha();
+    const [formData, setFormData] = useState({
+      name2: "",
+      email2: "",
+      phone2:"",
+      message2: "",
+    });
+  
+    const [firstNo, setFirstNo] = useState(0);
+    const [secondNo, setSecondNo] = useState(0);
+    const [userAnswer, setUserAnswer] = useState("");
+    const [correctAnswer, setCorrectAnswer] = useState(0);
+    const [captchaVerified, setCaptchaVerified] = useState(false);
+  
+    const router = useRouter();
+  
+    const generateCaptcha = () => {
+      const num1 = Math.floor(Math.random() * 10);
+      const num2 = Math.floor(Math.random() * 10);
+      setFirstNo(num1);
+      setSecondNo(num2);
+      setCorrectAnswer(num1 + num2);
+      setUserAnswer("");
       setCaptchaVerified(false);
-      return;
-    }
-
-    setLoading(true);
-
-    try {
-      const dataToSend = {
-        ...formData,
-        phone: phoneDigitsOnly, // send clean number
-      };
-      const response = await fetch("https://backend.kusheldigi.com/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          mode: "no-cors",
-        },
-        body: JSON.stringify(dataToSend),
-      });
-
-      const result = await response.json();
-      console.log("Result--->>", result);
-
-      if (response.ok || response.success === true || response.status === 200) {
-        router.push("/thankyou");
-      } else {
-        alert(`❌ Failed to send email: ${result.message || "Unknown error"}`);
-      }
-    } catch (error) {
-      console.error("❌ Error while sending email:", error);
-    } finally {
-      setLoading(false);
-      setFormData({ name: "", email: "" });
-      phoneInputRef.current.value = ""; // reset manually
+    };
+  
+    useEffect(() => {
       generateCaptcha();
-    }
-  };
+    }, []);
+  
+    const verifyCaptcha = (e) => {
+      e.preventDefault();
+      if (parseInt(userAnswer) !== correctAnswer) {
+        toast.error("Wrong Captcha! Try again.");
+        generateCaptcha();
+        return;
+      }
+      toast.success("Captcha Verified!!");
+      setCaptchaVerified(true);
+    };
+  
+    const phoneInputRef = useRef(null);
+  
+    useEffect(() => {
+      if (phoneInputRef.current) {
+        const iti = intlTelInput(phoneInputRef.current, {
+          initialCountry: "in",
+          geoIpLookup: (callback) => {
+            fetch("https://ipapi.co/json")
+              .then((res) => res.json())
+              .then((data) => callback(data.country_code))
+              .catch(() => callback("in"));
+          },
+          utilsScript:
+            "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+        });
+  
+        phoneInputRef.current._iti = iti;
+      }
+    }, []);
+  
+    const [loading, setLoading] = useState(false);
+  
+    const handleChange = (e) => {
+      e.preventDefault();
+      const { name, value } = e.target;
+  
+      let updatedValue = value;
+  
+      if (name === "name2") {
+        // Name only alphabets and spaces
+        updatedValue = value.replace(/[^a-zA-Z\s]/g, "");
+      }
+  
+      setFormData((prevState) => ({
+        ...prevState,
+        [name]: updatedValue,
+      }));
+    };
+  
+    const handleSubmit = async (e) => {
+      e.preventDefault();
+  
+      const phone2 = phoneInputRef.current?.value || "";
+      const phoneDigitsOnly = phone2.replace(/\D/g, "");
+  
+      if (!formData.name2 || !formData.email2 || !phoneDigitsOnly) {
+        toast.error("Please fill all the fields!");
+        return;
+      }
+  
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(formData.email2)) {
+        toast.error("Invalid email address!");
+        return;
+      }
+  
+      if (phoneDigitsOnly.length !== 10) {
+        toast.error("Phone number must be exactly 10 digits!");
+        return;
+      }
+  
+      if (!captchaVerified) {
+        toast.error("Please Verify the Captcha!!");
+        generateCaptcha();
+        return;
+      }
+  
+      if (parseInt(userAnswer) !== correctAnswer) {
+        toast.error("Wrong Captcha! Try again.");
+        generateCaptcha();
+        setCaptchaVerified(false);
+        return;
+      }
+  
+      setLoading(true);
+  
+      try {
+        const dataToSend = {
+          ...formData,
+          phone2: phoneDigitsOnly,
+        };
+  
+        const response = await fetch("https://backend.kusheldigi.com/contact2", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(dataToSend),
+        });
+  
+        if (!response.ok) {
+          throw new Error(`HTTP error! Status: ${response.status}`);
+        }
+  
+        const result = await response.json();
+        console.log("Result--->>", result);
+  
+        router.push("/thankyou");
+      } catch (error) {
+        console.error("❌ Error while sending email:", error);
+        toast.error("Something went wrong. Please try again later.");
+      } finally {
+        setLoading(false);
+        setFormData({ name2: "", email2: "", message2: "",phone2:"" });
+        if (phoneInputRef.current) phoneInputRef.current.value = "";
+        generateCaptcha();
+      }
+    };
+  
 
   return (
     <section className="details-sec">
@@ -528,91 +526,98 @@ export default function DetailBigComDelhi() {
           </p>
         </div>
       </div>
-      <form className="getquote-wrapper" onSubmit={handleSubmit}>
-        <div className="getquote-form">
-          <div className="getquote-header"></div>
-          <h2>GET A FREE QUOTE</h2>
-
-          <label className="getquote-form-label">Enter your name</label>
-          <input
-            type="text"
-            name="name"
-            placeholder="Full Name*"
-            className="form-input"
-            value={formData?.name}
-            onChange={handleChange}
-            required
-          />
-
-          <label className="getquote-form-label">Enter your Email</label>
-          <input
-            type="email"
-            name="email"
-            placeholder="Email*"
-            className="form-input"
-            value={formData?.email}
-            onChange={handleChange}
-            required
-          />
-
-          <label className="getquote-form-label">Contact No.</label>
-          <div className="form-phone-wrapper">
-            <input
-              type="tel"
-              name="phone"
-              placeholder="Mobile Number*"
-              className="form-input phone-input"
-              ref={phoneInputRef}
-              onInput={(e) => {
-                const digits = e.target.value.replace(/\D/g, "");
-                if (digits.length <= 10) {
-                  e.target.value = digits;
-                } else {
-                  e.target.value = digits.slice(0, 10); // trim to 11
-                  toast.error("Only 10 digit phone number allowed!");
-                }
-              }}
-              required
-            />
-          </div>
-
-          {/* <div className="getquote-captcha-row">
-                        <span>1 + 3</span>
-                        <a href="#">VERIFY</a>
-                    </div>
-                    <input type="text" /> */}
-
-          <div className="captcha-box">
-            <div className="inputcapt">
-              <label htmlFor="ans-captch" className="visually-hidden">
-                {`${firstNo} + ${secondNo} = `}
-              </label>
-              <input
-                type="number"
-                value={userAnswer}
-                onChange={(e) => setUserAnswer(e.target.value)}
-                required
-                id="ans-captch"
-              />
-            </div>
-            <span className="captcha-btn" onClick={verifyCaptcha}>
-              Verify Captcha
-            </span>
-          </div>
-
-          <button className="form-submit-btn" type="submit" disabled={loading}>
-            {loading ? "Sending..." : "Submit"}
-          </button>
-          {loading && <span className="loader3"></span>}
-
-          <p className="getquote-terms">
-            By clicking on submit, you agree to
-            <br />
-            our <a href="/terms-conditions">Terms & Condition</a> and{" "}
-            <a href="/privacy-policy">Privacy policy</a>
-          </p>
-        </div>
-      </form>
+     <form className="getquote-wrapper" onSubmit={handleSubmit}>
+             <div className="getquote-form">
+               <div className="getquote-header"></div>
+               <h2>GET A FREE QUOTE</h2>
+     
+               <label className="getquote-form-label">Enter your name</label>
+               <input
+                 type="text"
+                 name="name2"
+                 placeholder="Full Name*"
+                 className="form-input"
+                 value={formData?.name2}
+                 onChange={handleChange}
+                 required
+               />
+     
+               <label className="getquote-form-label">Enter your Email</label>
+               <input
+                 type="email"
+                 name="email2"
+                 placeholder="Email*"
+                 className="form-input"
+                 value={formData?.email2}
+                 onChange={handleChange}
+                 required
+               />
+     
+               <label className="getquote-form-label">Contact No.</label>
+               <div className="form-phone-wrapper">
+                 <input
+                   type="tel"
+                   name="phone2"
+                   placeholder="Mobile Number*"
+                   className="form-input phone-input"
+                   ref={phoneInputRef}
+                   onInput={(e) => {
+                     const digits = e.target.value.replace(/\D/g, "");
+                     if (digits.length <= 10) {
+                       e.target.value = digits;
+                     } else {
+                       e.target.value = digits.slice(0, 10);
+                       toast.error("Only 10 digit phone number allowed!");
+                     }
+                   }}
+                   required
+                 />
+               </div>
+     
+               <label htmlFor="message" className="getquote-form-label">
+                 Project Description
+               </label>
+               <textarea
+                 className="form-input textFormArea resize-none"
+                 name="message2"
+                 id="message"
+                 placeholder="How Can We Help You?"
+                 required
+                 value={formData?.message2}
+                 onChange={handleChange}
+               ></textarea>
+     
+               <div className="captcha-box">
+                 <div className="inputcapt">
+                   <label htmlFor="ans-captch" className="visually-hidden">
+                     {`${firstNo} + ${secondNo} = `}
+                   </label>
+                   <input
+                     type="number"
+                     value={userAnswer}
+                     onChange={(e) => setUserAnswer(e.target.value)}
+                     required
+                     id="ans-captch"
+                   />
+                 </div>
+                 <span className="captcha-btn" onClick={verifyCaptcha}>
+                   Verify Captcha
+                 </span>
+               </div>
+     
+               <button className="form-submit-btn" type="submit" disabled={loading}>
+                 {loading ? "Sending..." : "Submit"}
+               </button>
+               {loading && <span className="loader3"></span>}
+     
+               <p className="getquote-terms">
+                 By clicking on submit, you agree to
+                 <br />
+                 our <a href="/terms-conditions">Terms & Condition</a> and{" "}
+                 <a href="/privacy-policy">Privacy policy</a>
+               </p>
+             </div>
+           </form>
     </section>
   );
 }

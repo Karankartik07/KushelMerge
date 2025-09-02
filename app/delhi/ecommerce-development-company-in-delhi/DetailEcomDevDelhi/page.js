@@ -9,9 +9,10 @@ import { useRouter } from "next/navigation";
 
 export default function DetailEcomDevDelhi() {
   const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    // phone: "",
+    name2: "",
+    email2: "",
+    phone2:"",
+    message2: "",
   });
 
   const [firstNo, setFirstNo] = useState(0);
@@ -63,7 +64,6 @@ export default function DetailEcomDevDelhi() {
           "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
       });
 
-      // Optional: Store the instance if you ever need to validate
       phoneInputRef.current._iti = iti;
     }
   }, []);
@@ -76,12 +76,8 @@ export default function DetailEcomDevDelhi() {
 
     let updatedValue = value;
 
-    // if (name === "phone") {
-    //     updatedValue = value.replace(/[^0-9]/g, "").slice(0, 10);
-    // }
-
-    if (name === "name") {
-      // ✅ Name only alphabets and spaces
+    if (name === "name2") {
+      // Name only alphabets and spaces
       updatedValue = value.replace(/[^a-zA-Z\s]/g, "");
     }
 
@@ -94,16 +90,16 @@ export default function DetailEcomDevDelhi() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const phone = phoneInputRef.current?.value || "";
-    const phoneDigitsOnly = phone.replace(/\D/g, ""); // Only digits
+    const phone2 = phoneInputRef.current?.value || "";
+    const phoneDigitsOnly = phone2.replace(/\D/g, "");
 
-    if (!formData.name || !formData.email || !phone) {
+    if (!formData.name2 || !formData.email2 || !phoneDigitsOnly) {
       toast.error("Please fill all the fields!");
       return;
     }
 
-    const emailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.[a-zA-Z]{2,}$/;
-    if (!emailRegex.test(formData.email)) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(formData.email2)) {
       toast.error("Invalid email address!");
       return;
     }
@@ -131,31 +127,32 @@ export default function DetailEcomDevDelhi() {
     try {
       const dataToSend = {
         ...formData,
-        phone: phoneDigitsOnly, // send clean number
+        phone2: phoneDigitsOnly,
       };
-      const response = await fetch("https://backend.kusheldigi.com/contact", {
+
+      const response = await fetch("https://backend.kusheldigi.com/contact2", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          mode: "no-cors",
         },
         body: JSON.stringify(dataToSend),
       });
 
+      if (!response.ok) {
+        throw new Error(`HTTP error! Status: ${response.status}`);
+      }
+
       const result = await response.json();
       console.log("Result--->>", result);
 
-      if (response.ok || response.success === true || response.status === 200) {
-        router.push("/thankyou");
-      } else {
-        alert(`❌ Failed to send email: ${result.message || "Unknown error"}`);
-      }
+      router.push("/thankyou");
     } catch (error) {
       console.error("❌ Error while sending email:", error);
+      toast.error("Something went wrong. Please try again later.");
     } finally {
       setLoading(false);
-      setFormData({ name: "", email: "" });
-      phoneInputRef.current.value = ""; // reset manually
+      setFormData({ name2: "", email2: "", message2: "",phone2:"" });
+      if (phoneInputRef.current) phoneInputRef.current.value = "";
       generateCaptcha();
     }
   };
@@ -373,7 +370,7 @@ export default function DetailEcomDevDelhi() {
           should last as long as you need it.
         </p>
 
-        <h5>Why Choose Us as Your E-Commerce Development Company in Delhi? </h5>
+        <h5>Why Choose Us as Your E-Commerce Development Company in Delhi? </h5>
         <p>
           Setting up an online store that looks pleasing is not enough to
           generate sales. It's about making it fast, responsive, secure, keeping
@@ -512,7 +509,7 @@ export default function DetailEcomDevDelhi() {
           </p>
           <p>
             <span>ADDRESS :</span> First Floor, D242, F-32B, Sector 63 Rd,
-            Noida, 201301 Uttar Pradesh
+            Noida, 201301 Uttar Pradesh
           </p>
         </div>
       </div>
@@ -524,10 +521,10 @@ export default function DetailEcomDevDelhi() {
           <label className="getquote-form-label">Enter your name</label>
           <input
             type="text"
-            name="name"
+            name="name2"
             placeholder="Full Name*"
             className="form-input"
-            value={formData?.name}
+            value={formData?.name2}
             onChange={handleChange}
             required
           />
@@ -535,20 +532,19 @@ export default function DetailEcomDevDelhi() {
           <label className="getquote-form-label">Enter your Email</label>
           <input
             type="email"
-            name="email"
+            name="email2"
             placeholder="Email*"
             className="form-input"
-            value={formData?.email}
+            value={formData?.email2}
             onChange={handleChange}
             required
           />
 
           <label className="getquote-form-label">Contact No.</label>
           <div className="form-phone-wrapper">
-            {/* <span className="form-country-code">(+1)</span> */}
             <input
               type="tel"
-              name="phone"
+              name="phone2"
               placeholder="Mobile Number*"
               className="form-input phone-input"
               ref={phoneInputRef}
@@ -557,7 +553,7 @@ export default function DetailEcomDevDelhi() {
                 if (digits.length <= 10) {
                   e.target.value = digits;
                 } else {
-                  e.target.value = digits.slice(0, 10); // trim to 11
+                  e.target.value = digits.slice(0, 10);
                   toast.error("Only 10 digit phone number allowed!");
                 }
               }}
@@ -565,11 +561,19 @@ export default function DetailEcomDevDelhi() {
             />
           </div>
 
-          {/* <div className="getquote-captcha-row">
-                        <span>1 + 3</span>
-                        <a href="#">VERIFY</a>
-                    </div>
-                    <input type="text" /> */}
+          <label htmlFor="message" className="getquote-form-label">
+            Project Description
+          </label>
+          <textarea
+            className="form-input textFormArea resize-none"
+            name="message2"
+            id="message"
+            placeholder="How Can We Help You?"
+            required
+
+            value={formData?.message2}
+            onChange={handleChange}
+          ></textarea>
 
           <div className="captcha-box">
             <div className="inputcapt">

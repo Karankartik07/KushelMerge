@@ -246,6 +246,7 @@ export default function HeroWebMum() {
           <span style={{ fontWeight: "bold" }}>(+91)</span>
           <input
             name="phone"
+            
             ref={phoneInputRef}
             onInput={(e) => {
               const digits = e.target.value.replace(/\D/g, "");
@@ -324,24 +325,7 @@ export default function HeroWebMum() {
         >
           {loading ? "Sending..." : "Submit"}
         </button>
-        {/* <button
-          type="submit"
-          className="submit"
-          style={{
-            width: "100%",
-            padding: 15,
-            fontSize: 16,
-            fontWeight: 600,
-            background: "#0066ff",
-            color: "#fff",
-            border: "none",
-            borderRadius: 30,
-            marginTop: 10,
-            cursor: "pointer",
-          }}
-        >
-          SUBMIT
-        </button> */}
+       
         <p
           className="terms"
           style={{
@@ -417,6 +401,21 @@ export default function HeroWebMum() {
               />
             </div>
 
+            <div className="partnersN">
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796115/Group_1171281850_f3pngy.png"
+                alt="BigCommerce"
+              />
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796115/Group_1171281849_jgkg2j.png"
+                alt="Shopify"
+              />
+              <img
+                src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756796120/078b23cd8619148c3314eda77b86dd3cb5717e6d_qbj6ap.png"
+                alt="Certified Partner"
+              />
+            </div>
+
             <div className="buttons">
               <Link href={"/contact-us"}>
                 <button className="btnNew blue">Let’s Connect</button>
@@ -465,8 +464,8 @@ export default function HeroWebMum() {
               <div className="phoneN">
                 <input
                   type="number"
-                  className="mblinp"
                   placeholder="Mobile Number"
+                  className="mblinp"
                   name="phone"
                   ref={phoneInputRef}
                   onInput={(e) => {

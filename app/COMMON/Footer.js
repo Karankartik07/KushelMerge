@@ -2,9 +2,15 @@
 import React, { useState } from "react";
 
 import Link from "next/link";
+import { RiArrowDropDownLine } from "react-icons/ri";
+import { RiArrowDropUpLine } from "react-icons/ri";
+
 
 const Footer = () => {
   const [cont, setCont] = useState(1);
+  const [showServices, setShowServices] = useState(false);
+  const [showCompany, setShowCompany] = useState(false);
+  const [showContact, setShowContact] = useState(false);
 
   const scrollToTop = () => {
     // Scroll to the top of the page with smooth behavior
@@ -32,29 +38,31 @@ const Footer = () => {
                   alt="Kushel Digi Solutions official logo for ecommerce  development agency India"
                 />
 
-                <h4 className="text-start">
+                <h4 className="text-start  exttextStart mt-[10px] ">
                   Revolutionizing your business <br />
                   through Technology.
                 </h4>
-                <h5 className="text-start mt-[50px] text-black">Subsidiary Company</h5>
-               <Link target="_blank" href="https://www.digitalgrowthus.com/">
-                <img
-                  loading="lazy"
-                  width="170"
-                  height="56"
-                  class="kdssslogo"
-                  src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png"
-                  srcset="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 1x,
+                <h5 className="text-start exttextStart  mt-[50px] text-black">
+                  Subsidiary Company
+                </h5>
+                <Link target="_blank" href="https://www.digitalgrowthus.com/">
+                  <img
+                    loading="lazy"
+                    width="170"
+                    height="56"
+                    class="kdssslogo"
+                    src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png"
+                    srcset="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 1x,
                           https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 2x,
                           https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 3x"
-                  alt="Kushel Digi Solutions official Partner"
-                />
-               </Link>
+                    alt="Kushel Digi Solutions official Partner"
+                  />
+                </Link>
               </div>
             </div>
 
             <div className="footer-first-xyz">
-              <div className="footer-sec-xyz">
+              <div className="footer-sec-xyzA">
                 <div className="foot11 foot12">
                   <h5>Services</h5>
                   <div className="foot10 flex flex-col">
@@ -151,6 +159,176 @@ const Footer = () => {
                   </div>
                 </div>
               </div>
+              <div className="footer-sec-xyz">
+                {/* Services Section */}
+                <div
+                  className="footer-services-header mobile-only2  mobile-only"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                  }}
+                >
+                  <h5 style={{ margin: 0 }}>Services</h5>
+                  <span
+                    className="footer-services-toggle"
+                    style={{
+                      display: "inline-block",
+                      marginLeft: 8,
+                      cursor: "pointer",
+                    }}
+                    onClick={() => setShowServices((s) => !s)}
+                  >
+                    {showServices ?  <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                  </span>
+                </div>
+
+                <div
+                  className={`foot10 flex flex-col mobile-only2 footer-services-dropdown mobile-only ${
+                    showServices ? "show" : ""
+                  }`}
+                  style={{ display: showServices ? "flex" : "none" }}
+                >
+                  <Link
+                    href="/service/mobile-application-development"
+                    className="footLink"
+                  >
+                    Mobile App Development
+                  </Link>
+                  <Link
+                    href="/service/ecommerce-development"
+                    className="footLink"
+                  >
+                    E-commerce Development
+                  </Link>
+                  <Link href="/service/web-development" className="footLink">
+                    Website Development
+                  </Link>
+                  <Link
+                    href="/service/digital-marketing-agency"
+                    className="footLink"
+                  >
+                    Digital Marketing
+                  </Link>
+                  <Link href="/service/ui-ux-design" className="footLink">
+                    UI/UX Design
+                  </Link>
+                  <Link href="/service/graphic-design" className="footLink">
+                    Graphic Design
+                  </Link>
+                  <Link href="/staff-augmentation" className="footLink">
+                    Staff Augmentation
+                  </Link>
+                  <Link
+                    href="/multi-level-marketing"
+                    className="footLink"
+                  >
+                    Multi-Level Marketing
+                  </Link>
+                  <Link
+                    href="/service/custom-software-development"
+                    className="footLink"
+                  >
+                    Custom Software Development
+                  </Link>
+                </div>
+
+                {/* Company Section */}
+                <div
+                  className="footer-services-header mobile-only2 mobile-only"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    marginTop: "15px",
+                  }}
+                >
+                  <h5 style={{ margin: 0 }}>Company</h5>
+                  <span
+                    style={{
+                      display: "inline-block",
+                      marginLeft: 8,
+                      cursor: "pointer",
+                    }}
+                    onClick={() => setShowCompany((s) => !s)}
+                  >
+                    {showCompany ? <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                  </span>
+                </div>
+
+                <div
+                  className={`foot10 flex flex-col mobile-only ${
+                    showCompany ? "show" : ""
+                  }`}
+                  style={{ display: showCompany ? "flex" : "none" }}
+                >
+                  <Link href="/about" className="footLink">
+                    About Us
+                  </Link>
+                  <Link href="/hire" className="footLink">
+                    Hire
+                  </Link>
+                  <Link href="/privacy-policy" className="footLink">
+                    Privacy Policy
+                  </Link>
+                  <Link href="/terms-conditions" className="footLink">
+                    Terms & Conditions
+                  </Link>
+                </div>
+
+                {/* Contact Section */}
+                <div
+                  className="footer-services-header mobile-only2 mobile-only"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    marginTop: "15px",
+                  }}
+                >
+                  <h5 style={{ margin: 0 }}>Contact Us</h5>
+                  <span
+                    style={{
+                      display: "inline-block",
+                      marginLeft: 8,
+                      cursor: "pointer",
+                    }}
+                    onClick={() => setShowContact((s) => !s)}
+                  >
+                    {showContact ? <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                  </span>
+                </div>
+
+                <div
+                  className={`foot10 flex flex-col mobile-only ${
+                    showContact ? "show" : ""
+                  }`}
+                  style={{ display: showContact ? "flex" : "none" }}
+                >
+                  <div className="flex foot140 items-center mt-5 marginnn">
+                    <p>Sales:</p>
+                  </div>
+                  <a href="mailto:info@kusheldigi.com">
+                    <div className="flex foot140 items-center marginnn">
+                      <h5>info@kusheldigi.com</h5>
+                    </div>
+                  </a>
+                  <div className="flex foot140 items-center marginnn">
+                    <p>Mobile:</p>
+                  </div>
+                  <a href="tel:+91 9045301702 ">
+                    <div className="flex foot140 items-center">
+                      <h5>+91 9045301702</h5>
+                    </div>
+                  </a>
+                  <a href="tel:+1-585-566-2070 ">
+                    <div className="flex foot140 items-center">
+                      <h5>+1-585-566-2070</h5>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
               <div className="foot14 footer144">
                 <div className="footer144-fle">
                   <div className="footer144-flex">
