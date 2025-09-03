@@ -246,7 +246,6 @@ export default function HeroEcomMum() {
           <span style={{ fontWeight: "bold" }}>(+91)</span>
           <input
             name="phone"
-            
             ref={phoneInputRef}
             onInput={(e) => {
               const digits = e.target.value.replace(/\D/g, "");
@@ -325,7 +324,7 @@ export default function HeroEcomMum() {
         >
           {loading ? "Sending..." : "Submit"}
         </button>
-       
+
         <p
           className="terms"
           style={{
@@ -360,29 +359,32 @@ export default function HeroEcomMum() {
       <div className="overlay-black">
         <div className="containerN">
           {/* Left Section */}
-          <div className="left">
-            <h1>Website Design Company in Mumbai</h1>
+          <div className="leftN">
+            <h1>
+              Speed, Mobile Usability and Search Engine Visibility Optimized
+            </h1>
             <p>
-              A Full-Fledged website design company in Mumbai - Specializing in
-              offering expertly designed websites that resonates with your brand
-              identity to attract your right audience
+              Expertly building custom Ecommerce website development that
+              elevates your brand and converts visitors into loyal customers.
             </p>
 
             <ul className="features">
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Expertise in E-commerce, Big-Commerce & Web Development
+                Specialized in Shopify, Magento, WooCommerce & BigCommerce
+                Development
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Premium Website Designing Tailored to Your Brand
+                Tailor-Made eCommerce Solutions Aligned with Your Business Goals
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Delivering High-Performance & SEO-Friendly Responsive solutions 
+                SEO-Optimized, Mobile-Responsive & High-Performance Online
+                Stores
               </li>
             </ul>
 
@@ -438,7 +440,7 @@ export default function HeroEcomMum() {
           </div>
 
           {/* Right Section */}
-          <div className="right">
+          <div className="rightN">
             <h2>
               Are you ready to start <span>your project?</span>
             </h2>

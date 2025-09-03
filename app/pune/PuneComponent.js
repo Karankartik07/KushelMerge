@@ -18,7 +18,7 @@ const callHandler = () => {
   const callUrl = `tel:${phoneNumber}`;
   window.open(callUrl, "_blank");
 };
-function DubaiComponent() {
+function PuneComponent() {
   return (
     <div>
       <div className="ser-main"></div>
@@ -50,4 +50,4 @@ function DubaiComponent() {
   );
 }
 
-export default DubaiComponent;
+export default PuneComponent;

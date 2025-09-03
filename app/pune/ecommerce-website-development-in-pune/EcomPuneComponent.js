@@ -17,7 +17,7 @@ const callHandler = () => {
     const callUrl = `tel:${phoneNumber}`;
     window.open(callUrl, "_blank");
 }
-function EcomMumbaiComponent() {
+function EcomPuneComponent() {
     return (
         <div>
             <div className='ser-main'></div>
@@ -41,4 +41,4 @@ function EcomMumbaiComponent() {
     )
 }
 
-export default EcomMumbaiComponent;
+export default EcomPuneComponent;

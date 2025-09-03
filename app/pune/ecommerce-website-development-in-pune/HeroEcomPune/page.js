@@ -360,29 +360,30 @@ export default function HeroEcomPune() {
       <div className="overlay-black">
         <div className="containerN">
           {/* Left Section */}
-          <div className="left">
-            <h1>E-commerce Development in Pune</h1>
+          <div className="leftN">
+            <h1>Ecommerce Website Development in Pune</h1>
             <p>
-              A Full-Fledged website design company in Mumbai - Specializing in
-              offering expertly designed websites that resonates with your brand
-              identity to attract your right audience
+              Creating strong digital storefronts that reflect your brand and increase customer interactions.
             </p>
 
             <ul className="features">
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Expertise in E-commerce, Big-Commerce & Web Development
+                Proficiency with Magento, Shopify, WooCommerce and BigCommerce Platforms
+
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Premium Website Designing Tailored to Your Brand
+             Planned, Customizable, Enterprise Solutions that fit your Business Aims
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Delivering High-Performance & SEO-Friendly Responsive solutions 
+               Speed, Mobile Usability and Search Engine Visibility Optimized
               </li>
             </ul>
 
@@ -438,7 +439,7 @@ export default function HeroEcomPune() {
           </div>
 
           {/* Right Section */}
-          <div className="right">
+          <div className="rightN">
             <h2>
               Are you ready to start <span>your project?</span>
             </h2>
@@ -465,7 +466,7 @@ export default function HeroEcomPune() {
                 <input
                   type="number"
                   placeholder="Mobile Number"
-                  className="mblinp"
+                  className="mblinp "
                   name="phone"
                   ref={phoneInputRef}
                   onInput={(e) => {

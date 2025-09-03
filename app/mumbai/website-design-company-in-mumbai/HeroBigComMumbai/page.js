@@ -360,7 +360,7 @@ export default function HeroWebMum() {
       <div className="overlay-black">
         <div className="containerN">
           {/* Left Section */}
-          <div className="left">
+          <div className="leftN">
             <h1>Website Design Company in Mumbai</h1>
             <p>
               A Full-Fledged website design company in Mumbai - Specializing in
@@ -438,7 +438,7 @@ export default function HeroWebMum() {
           </div>
 
           {/* Right Section */}
-          <div className="right">
+          <div className="rightN">
             <h2>
               Are you ready to start <span>your project?</span>
             </h2>
