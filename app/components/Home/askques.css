@@ -215,6 +215,9 @@
 .ho2s6slider {
   display: none;
 }
+.extraclasHide{
+  display: none !important;
+}
 @media (max-width: 700px) {
   .ho2s6slider {
     display: flex;
@@ -349,3 +352,9 @@
     height: fit-content !important;
   }
 }
+@media (max-width: 430px) {
+  .extraclasHide{
+    display: block !important;
+  }
+}
+

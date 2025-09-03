@@ -58,13 +58,13 @@ const partners = [
   },
 ];
 
-var settings = {
-  dots: true,
-  infinite: true,
-  speed: 500,
-  slidesToShow: 1,
-  slidesToScroll: 1,
-};
+// var settings = {
+//   dots: true,
+//   infinite: true,
+//   speed: 500,
+//   slidesToShow: 1,
+//   slidesToScroll: 1,
+// };
 
 const Our = () => {
 
@@ -143,7 +143,7 @@ const Our = () => {
         autoplay={{ delay: 3000, disableOnInteraction: false }}
         pagination={{ clickable: true }}
         modules={[Pagination, Autoplay]}
-        className="swiper-container"
+        className="swiper-container "
         style={{ display: "none" }}
       >
         {partners.map((partner, index) => (

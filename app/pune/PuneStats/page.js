@@ -23,21 +23,21 @@ export default function PuneStatsService() {
     //   className: "card-yellow",
     //   route: "/dubai/bigcommerce-website-development-dubai",
     // },
-    {
-      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
-      // sub: "Shopify",
-      title: "Web Development Company in Pune",
-      discp:
-        "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
-      className: "card-green center-item-noida ",
-      route: "/pune/web-development-company-in-pune",
-    },
+    // {
+    //   icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
+    //   // sub: "Shopify",
+    //   title: "Web Development Company in Pune",
+    //   discp:
+    //     "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
+    //   className: "card-green center-item-noida ",
+    //   route: "/pune/web-development-company-in-pune",
+    // },
   ];
   return (
     <>
       <section className="main-stats-sec">
         <h3 className="service-heading">Our Services</h3>
-        <section className="stats-section-noida">
+        <section className="stats-section-pune">
           {stats.map((stat, index) => (
             <Link
               href={`${stat.route}`}

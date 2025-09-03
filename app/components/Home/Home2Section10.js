@@ -118,7 +118,7 @@ function Home2Section10({ heading, heading1, para }) {
         delay: 3000,
         disableOnInteraction: false,
       }}
-      className="mobile-industries-container"
+      className="mobile-industries-container extraclasHide"
     >
       {data.map((d, i) => (
         <SwiperSlide key={i}>

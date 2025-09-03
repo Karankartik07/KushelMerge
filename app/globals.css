@@ -78020,10 +78020,13 @@ input::-webkit-inner-spin-button {
   }
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 430px) {
   .industries-services-container {
     display: none;
   }
+  /* .swiper{
+    display: block;
+  } */
 
   .mobile-industries-container {
     display: block;
