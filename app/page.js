@@ -1,28 +1,26 @@
 // app/page.js (Simplified version to work with layout.js)
 
 "use client"
-import Script from 'next/script';
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import Image from 'next/image';
-import Home2Section5 from './components/Home/Home2Section5';
-import Home2Section10 from './components/Home/Home2Section10';
-import Home2Testimonial from './components/Home/Home2Testimonial';
-import Home2AskQuestion from './components/Home/Home2AskQuestion';
-import HomeSlider from './components/Home/HomeSlider'
-import HomeForm from './components/Home/HomeForm'
-import HomeCardSection from './components/Home/HomeCardSection'
-import HomeSecCard from './components/Home/HomeSecCard'
-import HomeFlax from './components/Home/HomeFlax'
-import HomeTech from './components/Home/HomeTech';
-import HomeVision from './components/Home/Vision/HomeVision'
+import Script from 'next/script';
+import { useEffect } from 'react';
 import Footer from './COMMON/Footer';
 import Navbar from './COMMON/Navbar';
-import { useEffect } from 'react';
+import Home2AskQuestion from './components/Home/Home2AskQuestion';
+import Home2Section10 from './components/Home/Home2Section10';
+import Home2Section5 from './components/Home/Home2Section5';
+import Home2Testimonial from './components/Home/Home2Testimonial';
+import HomeCardSection from './components/Home/HomeCardSection';
+import HomeFlax from './components/Home/HomeFlax';
+import HomeForm from './components/Home/HomeForm';
 import HomeNewBanner from "./components/Home/HomeNewBanner";
-import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
-import ScrollSection from "./components/Scroll-Section/ScrollSection";
+import HomeSecCard from './components/Home/HomeSecCard';
+import Homeslidernew from './components/Home/HomeSliderNew';
+import HomeTech from './components/Home/HomeTech';
 import PopUp from './components/Home/PopUp/PopUp';
-import 'lenis/dist/lenis.css'
-import Lenis from 'lenis'
+import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
 
 const HomePage = ({ props }) => {
   const phoneNumber = '9045301702';
@@ -90,13 +88,14 @@ const HomePage = ({ props }) => {
           <Navbar />
           <HomeNewBanner />
           <HomeTech />
-          <HomeVision />
-          <HomeSlider />
+          {/* <HomeVision /> */}
+          <Homeslidernew/>
+          {/* <HomeSlider /> */}
           <Home2Section5 />
           <HomeFlax />
           <HomeCardSection />
           <HomeSecCard />
-          <ScrollSection />
+          {/* <ScrollSection /> */}
           <Home2Section10
             heading={'Custom Solutions Crafted for Every Industry'}
             para={

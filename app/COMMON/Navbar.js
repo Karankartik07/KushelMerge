@@ -191,6 +191,10 @@ const data = [
             title: "Mumbai",
             navigate: "/mumbai",
           },
+          {
+            title: "Pune",
+            navigate: "/pune",
+          },
          
         ],
       },
@@ -742,6 +746,13 @@ const Navbar = () => {
                                   <Link href="/mumbai">
                                     <span className="hover-country-ext">
                                       Mumbai
+                                    </span>
+                                  </Link>
+                                </div>
+                                <div className="dummy ">
+                                  <Link href="/pune">
+                                    <span className="hover-country-ext">
+                                      Pune
                                     </span>
                                   </Link>
                                 </div>

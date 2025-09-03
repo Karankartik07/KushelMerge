@@ -321,7 +321,9 @@
 .home2rightarrow:hover {
   color: #1063ff
 }
-
+/* .swiperSlide3{
+  width: 33% !important;
+} */
 @media (max-width:1250px) {
   .singswiperdiv {
     width: 400px;

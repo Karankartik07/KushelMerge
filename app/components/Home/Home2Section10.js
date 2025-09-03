@@ -2,6 +2,8 @@ import './askques.css'; // Using CSS Modules
 import Image from 'next/image'; // Import Next.js Image component
 import { Splide, SplideSlide } from '@splidejs/react-splide';
 import '@splidejs/react-splide/css';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay } from "swiper/modules";
 
 const data = [
   {
@@ -94,7 +96,7 @@ function Home2Section10({ heading, heading1, para }) {
           <div className="industries-services-container">
             {data.map((d, i) => (
               <div key={i} className="industries-services">
-                {/* Use Next.js Image component for image optimization */}
+               
                 <Image loading='lazy' src={d.img} alt={d.alt} className="itemImage" width={300} height={200} />
                 <div className="itemdata">
                   <div className="dtitlhead">
@@ -106,35 +108,39 @@ function Home2Section10({ heading, heading1, para }) {
             ))}
           </div>
 
-          <Splide
-            options={{
-              type: 'loop',
-              perPage: 1,
-              focus: 'center',
-              gap: '20px',
-              start: 0,
-              interval: 3000,
-              autoplay: true,
-              arrows: false,
-              pagination: false,
-            }}
-            className="mobile-industries-container"
-          >
-            {data.map((d, i) => (
-              <SplideSlide key={i}>
-                <div className={`industries-services`}>
-                  {/* Use Next.js Image component for image optimization */}
-                  <Image loading='lazy' src={d.img} alt={d.title} className="itemImage" width={300} height={200} />
-                  <div className="itemdata">
-                    <div className="dtitlhead">
-                      <span className='industries-card-title'>{d.title}</span>
-                    </div>
-                    <p className='industries-card-para'>{d.desc}</p>
-                  </div>
-                </div>
-              </SplideSlide>
-            ))}
-          </Splide>
+           <Swiper
+      modules={[Autoplay]}
+      spaceBetween={20}
+      slidesPerView={1}
+      centeredSlides={true}
+      loop={true}
+      autoplay={{
+        delay: 3000,
+        disableOnInteraction: false,
+      }}
+      className="mobile-industries-container extraclasHide"
+    >
+      {data.map((d, i) => (
+        <SwiperSlide key={i}>
+          <div className="industries-services">
+            <Image
+              loading="lazy"
+              src={d.img}
+              alt={d.title}
+              className="itemImage"
+              width={300}
+              height={200}
+            />
+            <div className="itemdata">
+              <div className="dtitlhead">
+                <span className="industries-card-title">{d.title}</span>
+              </div>
+              <p className="industries-card-para">{d.desc}</p>
+            </div>
+          </div>
+        </SwiperSlide>
+      ))}
+    </Swiper>
         </div>
       </section>
     </>

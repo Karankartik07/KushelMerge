@@ -3,8 +3,8 @@ import '../../globals.css';
 
 import Footer from '../../COMMON/Footer';
 import Navbar from '../../COMMON/Navbar';
-import DetailWebdevPune from './DetailBigComPune/page';
-import HeroWebdevPune from './HeroBigComPune/page';
+import DetailEcomMum from './DetailBigComMumbai/page';
+import HeroEcomMum from './HeroBigComMumbai/page';
 
 
 const phoneNumber = "9045301702";
@@ -17,14 +17,14 @@ const callHandler = () => {
     const callUrl = `tel:${phoneNumber}`;
     window.open(callUrl, "_blank");
 }
-function WebDevPuneComponent() {
+function EcomMumbaiComponent() {
     return (
         <div>
             <div className='ser-main'></div>
 
             <Navbar />
-         <HeroWebdevPune/>
-         <DetailWebdevPune/>
+         <HeroEcomMum/>
+         <DetailEcomMum/>
         
             <Footer/>
 
@@ -41,4 +41,4 @@ function WebDevPuneComponent() {
     )
 }
 
-export default WebDevPuneComponent;
+export default EcomMumbaiComponent;

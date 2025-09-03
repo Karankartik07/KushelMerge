@@ -6,7 +6,9 @@
   /* Dynamic padding */
   margin: 0 auto;
 }
-
+/* .swiper{
+  display: none;
+} */
 /* Heading */
 .tech-heading {
   max-width: 1400px;
@@ -14,7 +16,9 @@
   text-align: center;
   padding: 0 5vw;
 }
-
+.swiper-containerHide{
+  display: none;
+}
 .tech-heading h2 {
   text-align: center;
   font-size: clamp(24px, 3vw, 40px);
@@ -228,7 +232,13 @@
 
 }
 
+@media screen and (max-width: 430px) {
 
+  .swiper{
+    display: block;
+  }
+
+}
 
 
 
