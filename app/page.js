@@ -1,50 +1,50 @@
 // app/page.js (Simplified version to work with layout.js)
 
-"use client"
-import Lenis from 'lenis';
-import 'lenis/dist/lenis.css';
-import Image from 'next/image';
-import Script from 'next/script';
-import { useEffect } from 'react';
-import Footer from './COMMON/Footer';
-import Navbar from './COMMON/Navbar';
-import Home2AskQuestion from './components/Home/Home2AskQuestion';
-import Home2Section10 from './components/Home/Home2Section10';
-import Home2Section5 from './components/Home/Home2Section5';
-import Home2Testimonial from './components/Home/Home2Testimonial';
-import HomeCardSection from './components/Home/HomeCardSection';
-import HomeFlax from './components/Home/HomeFlax';
-import HomeForm from './components/Home/HomeForm';
+"use client";
+import Lenis from "lenis";
+import "lenis/dist/lenis.css";
+import Image from "next/image";
+import Script from "next/script";
+import { useEffect } from "react";
+import Footer from "./COMMON/Footer";
+import Navbar from "./COMMON/Navbar";
+import Home2AskQuestion from "./components/Home/Home2AskQuestion";
+import Home2Section10 from "./components/Home/Home2Section10";
+import Home2Section5 from "./components/Home/Home2Section5";
+import Home2Testimonial from "./components/Home/Home2Testimonial";
+import HomeCardSection from "./components/Home/HomeCardSection";
+import HomeFlax from "./components/Home/HomeFlax";
+import HomeForm from "./components/Home/HomeForm";
 import HomeNewBanner from "./components/Home/HomeNewBanner";
-import HomeSecCard from './components/Home/HomeSecCard';
-import Homeslidernew from './components/Home/HomeSliderNew';
-import HomeTech from './components/Home/HomeTech';
-import PopUp from './components/Home/PopUp/PopUp';
+import HomeSecCard from "./components/Home/HomeSecCard";
+import Homeslidernew from "./components/Home/HomeSliderNew";
+import HomeTech from "./components/Home/HomeTech";
+import PopUp from "./components/Home/PopUp/PopUp";
 import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
 
 const HomePage = ({ props }) => {
-  const phoneNumber = '9045301702';
+  const phoneNumber = "9045301702";
 
   const whatAppHandler = () => {
     const whatsappUrl = `https://wa.me/${phoneNumber}`;
-    window.open(whatsappUrl, '_blank');
+    window.open(whatsappUrl, "_blank");
   };
 
   const callHandler = () => {
     const callUrl = `tel:${phoneNumber}`;
-    window.open(callUrl, '_blank');
+    window.open(callUrl, "_blank");
   };
 
   useEffect(() => {
     const lenis = new Lenis();
 
-    function raf(time) { 
+    function raf(time) {
       lenis.raf(time);
       requestAnimationFrame(raf);
     }
 
     requestAnimationFrame(raf);
-  }, [])
+  }, []);
 
   return (
     <>
@@ -83,68 +83,68 @@ const HomePage = ({ props }) => {
 
       <PopUp />
 
-      <main role="main">
-        <div className="home-main">
-          <Navbar />
-          <HomeNewBanner />
-          <HomeTech />
-          {/* <HomeVision /> */}
-          <Homeslidernew/>
-          {/* <HomeSlider /> */}
-          <Home2Section5 />
-          <HomeFlax />
-          <HomeCardSection />
-          <HomeSecCard />
-          {/* <ScrollSection /> */}
-          <Home2Section10
-            heading={'Custom Solutions Crafted for Every Industry'}
-            para={
-              'Our eCommerce solutions are not confined to any specific industry or business domain as we have delivered hundreds of project catered to more than 15 industry.'
-            }
-          />
-          <CompaniesSlider />
-          <Home2Testimonial />
-          <Home2AskQuestion />
-          
-          {/* WhatsApp and Call buttons */}
-          <div className="whtsApBtns" role="region" aria-label="Contact buttons">
-            <button 
-              onClick={whatAppHandler}
-              aria-label="Chat with us on WhatsApp"
-              title="Chat with us on WhatsApp"
-              type="button"
-            >
-              <Image
-                className="what-image-universal"
-                src="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230407/whatsapp_ztk2oe.png"
-                alt="WhatsApp chat icon"
-                title="Contact us on WhatsApp"
-                width={50}
-                height={50}
-                loading="lazy"
-              />
-            </button>
-            <button 
-              onClick={callHandler}
-              aria-label="Call us now"
+      <main role="main" className="home-main">
+        <Navbar />
+        <HomeNewBanner />
+        <HomeTech />
+        {/* <HomeVision /> */}
+        <Homeslidernew />
+        {/* <HomeSlider /> */}
+        <Home2Section5 />
+        <HomeFlax />
+        <HomeCardSection />
+        <HomeSecCard />
+        {/* <ScrollSection /> */}
+        <Home2Section10
+          heading={"Custom Solutions Crafted for Every Industry"}
+          para={
+            "Our eCommerce solutions are not confined to any specific industry or business domain as we have delivered hundreds of project catered to more than 15 industry."
+          }
+        />
+        <CompaniesSlider />
+        <Home2Testimonial />
+        <Home2AskQuestion />
+        {/* WhatsApp and Call buttons */}
+        <section
+          className="whtsApBtns"
+          role="region"
+          aria-label="Contact buttons"
+        >
+          <button
+            onClick={whatAppHandler}
+            aria-label="Chat with us on WhatsApp"
+            title="Chat with us on WhatsApp"
+            type="button"
+          >
+            <Image
+              className="what-image-universal"
+              src="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230407/whatsapp_ztk2oe.png"
+              alt="WhatsApp chat icon"
+              title="Contact us on WhatsApp"
+              width={50}
+              height={50}
+              loading="lazy"
+            />
+          </button>
+          <button
+            onClick={callHandler}
+            aria-label="Call us now"
+            title="Call us now"
+            type="button"
+          >
+            <Image
+              src="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230446/telephone_wnquao.png"
+              alt="Phone call icon"
               title="Call us now"
-              type="button"
-            >
-              <Image
-                src="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230446/telephone_wnquao.png"
-                alt="Phone call icon"
-                title="Call us now"
-                width={50}
-                height={50}
-                id='callBlinking'
-                loading="lazy"
-              />
-            </button>
-          </div>
-          
-          <HomeForm />
-          <Footer />
-        </div>
+              width={50}
+              height={50}
+              id="callBlinking"
+              loading="lazy"
+            />
+          </button>
+        </section>
+        <HomeForm />
+        <Footer />
       </main>
     </>
   );

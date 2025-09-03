@@ -1,15 +1,15 @@
-import DubaiComponent from "./PuneComponent";
+import PuneComponent from "./PuneComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/dubai",
+    canonical: "/pune",
   },
-  title: "Web Development Company in Dubai | Kushel Digi",
-  description: "Professional web development company in Dubai offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
+  title: "Top Web Development Agency in Pune | Kushel Digi ",
+  description: "Looking for the top web development agency in Pune. Our expert team delivers custom websites, scalable solutions, and digital growth for your business success.",
   openGraph: {
-      title: "Web Development Company in Dubai | Kushel Digi",
-  description: "Professional web development company in Dubai offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
-    url: "https://www.kusheldigi.com/dubai",
+      title: "Top Web Development Agency in Pune | Kushel Digi ",
+  description: "Looking for the top web development agency in Pune. Our expert team delivers custom websites, scalable solutions, and digital growth for your business success.",
+    url: "https://www.kusheldigi.com/pune",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",
@@ -21,7 +21,7 @@ export const metadata = {
   },
 };
 const Page = () => {
-  return <DubaiComponent />;
+  return <PuneComponent />
 };
 
 export default Page;

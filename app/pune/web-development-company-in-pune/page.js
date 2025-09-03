@@ -5,10 +5,10 @@ export const metadata = {
   alternates: {
     canonical: "/mumbai/website-design-company-in-mumbai",
   },
-  title: "Website Design Company in Mumbai | Kushel Digi",
+  title: "Top Web Development Agency in Pune | Kushel Digi",
   description: "Looking for a trusted website design company in Mumbai. We create modern, responsive, and SEO-friendly websites to grow your business online.",
   openGraph: {
-      title: "Website Design Company in Mumbai | Kushel Digi",
+      title: "Top Web Development Agency in Pune | Kushel Digi",
   description: "Looking for a trusted website design company in Mumbai. We create modern, responsive, and SEO-friendly websites to grow your business online.",
     url: "https://www.kusheldigi.com/mumbai/website-design-company-in-mumbai",
     images: [

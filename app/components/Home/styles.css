@@ -12,6 +12,19 @@
   font-weight: 500;
    
 }
+/* .widthsetSlider{
+  width: 33% !important;
+}
+@media (max-width:950px) {
+.widthsetSlider{
+  width: 75% !important;
+}
+}
+@media (max-width:768px) {
+.widthsetSlider{
+  width: 100% !important;
+}
+} */
 
 .rotatesvg svg,
 .swiper-button-next2 svg {

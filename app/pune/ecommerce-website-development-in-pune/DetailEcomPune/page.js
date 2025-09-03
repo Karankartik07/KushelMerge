@@ -341,9 +341,9 @@ export default function DetailEcomPune() {
               <span>PHONE :</span> +91 9045301702
             </p>
             <p>
-              <a href="mailto:info@kusheldigi.com" className="mail-link">
+              
                 <span>Email:</span> info@kusheldigi.com
-              </a>
+              
             </p>
             <p>
               <span>ADDRESS :</span> First Floor, D242, F-32B, Sector 63 Rd,
