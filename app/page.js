@@ -17,23 +17,23 @@ import HomeFlax from "./components/Home/HomeFlax";
 import HomeForm from "./components/Home/HomeForm";
 import HomeNewBanner from "./components/Home/HomeNewBanner";
 import HomeSecCard from "./components/Home/HomeSecCard";
-import Homeslidernew from "./components/Home/HomeSliderNew";
 import HomeTech from "./components/Home/HomeTech";
 import PopUp from "./components/Home/PopUp/PopUp";
 import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
+import Homeslidernew from "./components/Home/HomeSliderNew";
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";
 
-  const whatAppHandler = () => {
-    const whatsappUrl = `https://wa.me/${phoneNumber}`;
-    window.open(whatsappUrl, "_blank");
-  };
+const whatAppHandler = () => {
+  const whatsappUrl = `https://wa.me/${phoneNumber}`;
+  window.open(whatsappUrl, "_blank");
+};
 
-  const callHandler = () => {
-    const callUrl = `tel:${phoneNumber}`;
-    window.open(callUrl, "_blank");
-  };
+const callHandler = () => {
+  const callUrl = `tel:${phoneNumber}`;
+  window.open(callUrl, "_blank");
+};
 
   useEffect(() => {
     const lenis = new Lenis();

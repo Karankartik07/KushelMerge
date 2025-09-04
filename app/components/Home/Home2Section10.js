@@ -1,8 +1,8 @@
-import './askques.css'; // Using CSS Modules
-import Image from 'next/image'; // Import Next.js Image component
-import { Splide, SplideSlide } from '@splidejs/react-splide';
-import '@splidejs/react-splide/css';
-import { Swiper, SwiperSlide } from 'swiper/react';
+import "./askques.css"; // Using CSS Modules
+import Image from "next/image"; // Import Next.js Image component
+import { Splide, SplideSlide } from "@splidejs/react-splide";
+import "@splidejs/react-splide/css";
+import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 
 const data = [
@@ -11,7 +11,6 @@ const data = [
     title: "E-commerce",
     desc: "We deliver custom-built eCommerce solutions tailored for performance and growth.",
     alt: "ecommerce website product detail page icon",
-
   },
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229525/hospital1_lui9s4.webp",
@@ -78,72 +77,64 @@ const data = [
     title: "Professional Services",
     desc: "You can expect excellent service delivery and client engagement with our custom-built platforms.",
     alt: "Professional services ecommerce website development by Kushel Digi Solutions",
-  }
+  },
 ];
 
+function IndustryCard({ img, alt, title, desc }) {
+  return (
+    <div className="industries-services">
+      <Image
+        loading="lazy"
+        src={img}
+        alt={alt}
+        className="itemImage"
+        width={300}
+        height={200}
+      />
+      <div className="itemdata">
+        <div className="dtitlhead">
+          <span className="industries-card-title">{title}</span>
+        </div>
+        <p className="industries-card-para">{desc}</p>
+      </div>
+    </div>
+  );
+}
 
 function Home2Section10({ heading, heading1, para }) {
   return (
-    <>
-      <section className="h2s10wrap">
-        <div className="h2s10cont">
-          <div className="s10top1">
-            <h3 className="primary-heading">{heading}</h3>
-            <h3>{heading1}</h3>
-            <p className='secondary-heading'>{para}</p>
-          </div>
-
-          <div className="industries-services-container">
-            {data.map((d, i) => (
-              <div key={i} className="industries-services">
-               
-                <Image loading='lazy' src={d.img} alt={d.alt} className="itemImage" width={300} height={200} />
-                <div className="itemdata">
-                  <div className="dtitlhead">
-                    <span className='industries-card-title'>{d.title}</span>
-                  </div>
-                  <p className='industries-card-para'>{d.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-
-           <Swiper
-      modules={[Autoplay]}
-      spaceBetween={20}
-      slidesPerView={1}
-      centeredSlides={true}
-      loop={true}
-      autoplay={{
-        delay: 3000,
-        disableOnInteraction: false,
-      }}
-      className="mobile-industries-container extraclasHide"
-    >
-      {data.map((d, i) => (
-        <SwiperSlide key={i}>
-          <div className="industries-services">
-            <Image
-              loading="lazy"
-              src={d.img}
-              alt={d.title}
-              className="itemImage"
-              width={300}
-              height={200}
-            />
-            <div className="itemdata">
-              <div className="dtitlhead">
-                <span className="industries-card-title">{d.title}</span>
-              </div>
-              <p className="industries-card-para">{d.desc}</p>
-            </div>
-          </div>
-        </SwiperSlide>
-      ))}
-    </Swiper>
+    <section className="h2s10wrap">
+      <div className="h2s10cont">
+        <div className="s10top1">
+          <h3 className="primary-heading">{heading}</h3>
+          <h3>{heading1}</h3>
+          <p className="secondary-heading">{para}</p>
         </div>
-      </section>
-    </>
+        <div className="industries-services-container">
+          {data.map((d, i) => (
+            <IndustryCard key={i} {...d} />
+          ))}
+        </div>
+        <Swiper
+          modules={[Autoplay]}
+          spaceBetween={20}
+          slidesPerView={1}
+          centeredSlides={true}
+          loop={true}
+          autoplay={{
+            delay: 3000,
+            disableOnInteraction: false,
+          }}
+          className="mobile-industries-container extraclasHide"
+        >
+          {data.map((d, i) => (
+            <SwiperSlide key={i}>
+              <IndustryCard {...d} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+    </section>
   );
 }
 
