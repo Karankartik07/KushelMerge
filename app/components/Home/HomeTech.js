@@ -1,10 +1,10 @@
-"use client"
+"use client";
 import React, { useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import './home2.css'
+import "./home2.css";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 const partners = [
@@ -67,14 +67,14 @@ const partners = [
 // };
 
 const Our = () => {
-
   useEffect(() => {
     const handleHashChange = () => {
       const section = document.getElementById("form-section");
       if (section) {
         setTimeout(() => {
           const offset = 150;
-          const sectionPosition = section.getBoundingClientRect().top + window.scrollY - offset;
+          const sectionPosition =
+            section.getBoundingClientRect().top + window.scrollY - offset;
           window.scrollTo({ top: sectionPosition, behavior: "smooth" });
         }, 0);
       }
@@ -89,15 +89,12 @@ const Our = () => {
   const router = useRouter();
   return (
     <section className="tech-section">
-      <div className="tech-container">
-        <div className="tech-heading">
-          <h2 className="primary-heading">Our Technology Partnership</h2>
-          <p className="secondary-heading">
-            Kushel Digi leverages latest technology to deliver future ready stores
-          </p>
-        </div>
+      <div className="tech-heading">
+        <h2 className="primary-heading">Our Technology Partnership</h2>
+        <p className="secondary-heading">
+          Kushel Digi leverages latest technology to deliver future ready stores
+        </p>
       </div>
-
       {/* Desktop Grid */}
       <div className="containers">
         {partners.map((partner, index) => (
@@ -109,32 +106,20 @@ const Our = () => {
               src={partner.img}
               alt={partner.alt}
             />
-            {/* <Link
-              href={partner?.link}
+            <span
+              onClick={() => router.push(`${partner.link}`)}
               className="read-more-1"
-              aria-label={`Read more about ${partner.alt}`}
             >
-              Read More{" "}
-              <img
-                loading="lazy"
-                src="https://res.cloudinary.com/dqjbzgksw/image/upload/v1741866486/circle-arrow-icon_dcxfmm.svg"
-                alt="partner" 
-              />
-            </Link> */}
-            <span onClick={() => router.push(`${partner.link}`)} className="read-more-1">Read more
-
+              Read more
               <img
                 loading="lazy"
                 src="https://res.cloudinary.com/dqjbzgksw/image/upload/v1741866486/circle-arrow-icon_dcxfmm.svg"
                 alt="Arrow icon for website interaction Kushel Digi Solutions"
               />
             </span>
-
           </div>
         ))}
       </div>
-
-
       {/* Swiper Slider (Only Mobile) */}
       <Swiper
         slidesPerView={1}
@@ -156,22 +141,21 @@ const Our = () => {
                 src={partner.img}
                 alt={partner.alt}
               />
-
-              <span onClick={() => router.push(`${partner.link}`)} className="read-more-1">Read more
-
+              <span
+                onClick={() => router.push(`${partner.link}`)}
+                className="read-more-1"
+              >
+                Read more
                 <img
                   loading="lazy"
                   src="https://res.cloudinary.com/dqjbzgksw/image/upload/v1741866486/circle-arrow-icon_dcxfmm.svg"
                   alt="Arrow icon for website interaction Kushel Digi Solutions"
                 />
               </span>
-
             </div>
-
           </SwiperSlide>
         ))}
       </Swiper>
-
     </section>
   );
 };
