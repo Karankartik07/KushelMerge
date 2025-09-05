@@ -172,6 +172,10 @@ const data = [
         // navigate: "/",
         subpart: [
           {
+            title: "India",
+            navigate: "/india",
+          },
+          {
             title: "Delhi",
             navigate: "/delhi",
           },
@@ -714,6 +718,13 @@ const Navbar = () => {
                                 </div>
                               </div>
                               <div className="loc-left">
+                                <div className="dummy ">
+                                  <Link href="/india">
+                                    <span className="hover-country-ext">
+                                      India
+                                    </span>
+                                  </Link>
+                                </div>
                                 <div className="dummy ">
                                   <Link href="/delhi">
                                     <span className="hover-country-ext">
