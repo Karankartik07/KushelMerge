@@ -52,14 +52,14 @@ const FAQ = () => {
       <h2 className="primary-heading">Frequently Asked Questions ?</h2>
       <div className="faq-columns">
         {FaqData.map((item, i) => (
-          <div className={`faq-item ${openIndex === i ? "open" : ""}`} key={i}>
+          <div className={`faq-item${openIndex === i ? " open" : ""}`} key={i}>
             <div className="faq-question" onClick={() => toggle(i)}>
               <span>{item.question}</span>
-              <button className="toggle-btn">
+              <button className="toggle-btn" tabIndex={-1} aria-hidden="true">
                 {openIndex === i ? "−" : "+"}
               </button>
             </div>
-            <div className="faq-answer">{item.answer}</div>
+            <div className="faq-answer" style={{ display: openIndex === i ? 'block' : 'none' }}>{item.answer}</div>
           </div>
         ))}
       </div>

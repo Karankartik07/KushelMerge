@@ -1,24 +1,111 @@
 "use client";
-import React, { useState } from "react";
-
+import React, { useState, memo } from "react";
 import Link from "next/link";
-import { RiArrowDropDownLine } from "react-icons/ri";
-import { RiArrowDropUpLine } from "react-icons/ri";
+import { RiArrowDropDownLine, RiArrowDropUpLine } from "react-icons/ri";
 
+const partnerLogos = [
+  {
+    href: "https://www.designrush.com/agency/profile/kushel-digi-solutions",
+    src: "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp",
+    srcSet:
+      "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp 1x, https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp 2x",
+    alt: "Designrush ecommerce listing platform",
+  },
+  {
+    href: "https://clutch.co/profile/kushel-digi-solutions",
+    src: "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp",
+    srcSet:
+      "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp 1x, https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp 2x",
+    alt: "Clutch ecommerce listing platform",
+  },
+  {
+    href: "https://www.goodfirms.co/company/kushel-digi-solutions-1",
+    src: "https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp",
+    srcSet:
+      "https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp 1x, https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp 2x",
+    alt: "goodfirms ecommerce listing platform",
+  },
+  {
+    href: "#",
+    src: "https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp",
+    srcSet:
+      "https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp 1x, https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp 2x",
+    alt: "Cluth ecommerce listing platform",
+  },
+  {
+    href: "https://partners.bigcommerce.com/directory/partner/1983347/kushel-digi-solutions",
+    src: "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp",
+    srcSet:
+      "https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp 1x, https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp 2x",
+    alt: "BigCommerce development services official logo ",
+  },
+];
+
+const socials = [
+  {
+    href: "https://www.linkedin.com/company/kusheldigisolutions/",
+    src: "https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741074958/linkedin_logo-01_gvkq3i_ccm6sd.png",
+    alt: "LinkedIn social media icon for ecommerce website development by Kushel Digi Solutions",
+  },
+  {
+    href: "https://www.instagram.com/kusheldigi/",
+    src: "https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075336/instagram_logo-01_dzqg3b_xzp4ys.png",
+    alt: "Instagram social media icon for ecommerce   website development by Kushel Digi Solutions",
+  },
+  {
+    href: "https://www.facebook.com/kusheldigisolutions/",
+    src: "https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075570/facebook_logo-01_b88kjo_mhhfn3.png",
+    alt: "Facebook social media icon for ecommerce   website development by Kushel Digi Solutions",
+  },
+  {
+    href: "https://twitter.com/KushelDigisoln",
+    src: "https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075813/twitter_logo-01_xh3vqk_ksousv.png",
+    alt: "Twitter social media icon for ecommerce   website development by Kushel Digi Solutions",
+  },
+];
+
+// Desktop and mobile link sets kept EXACT (including the mobile MLM path)
+const servicesDesktop = [
+  { label: "Mobile App Development", href: "/service/mobile-application-development" },
+  { label: "E-commerce Development", href: "/service/ecommerce-development" },
+  { label: "Website Development", href: "/service/web-development" },
+  { label: "Digital Marketing", href: "/service/digital-marketing-agency" },
+  { label: "UI/UX Design", href: "/service/ui-ux-design" },
+  { label: "Graphic Design", href: "/service/graphic-design" },
+  { label: "Staff Augmentation", href: "/staff-augmentation" },
+  { label: "Multi-Level Marketing", href: "/service/multi-level-marketing" },
+  { label: "Custom Software Development", href: "/service/custom-software-development" },
+];
+
+const servicesMobile = [
+  { label: "Mobile App Development", href: "/service/mobile-application-development" },
+  { label: "E-commerce Development", href: "/service/ecommerce-development" },
+  { label: "Website Development", href: "/service/web-development" },
+  { label: "Digital Marketing", href: "/service/digital-marketing-agency" },
+  { label: "UI/UX Design", href: "/service/ui-ux-design" },
+  { label: "Graphic Design", href: "/service/graphic-design" },
+  { label: "Staff Augmentation", href: "/staff-augmentation" },
+  // mobile path preserved as in your original:
+  { label: "Multi-Level Marketing", href: "/multi-level-marketing" },
+  { label: "Custom Software Development", href: "/service/custom-software-development" },
+];
+
+const companyLinks = [
+  { label: "About Us", href: "/about" },
+  { label: "Hire", href: "/hire" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Terms & Conditions", href: "/terms-conditions" },
+];
 
 const Footer = () => {
-  const [cont, setCont] = useState(1);
   const [showServices, setShowServices] = useState(false);
   const [showCompany, setShowCompany] = useState(false);
   const [showContact, setShowContact] = useState(false);
 
   const scrollToTop = () => {
-    // Scroll to the top of the page with smooth behavior
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
+
   return (
     <>
       <footer className="foot">
@@ -30,11 +117,9 @@ const Footer = () => {
                   loading="lazy"
                   width="170"
                   height="56"
-                  class="kdssslogo"
+                  className="kdssslogo"
                   src="https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png"
-                  srcset="https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 1x,
-                          https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 2x,
-                          https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 3x"
+                  srcSet="https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 1x, https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 2x, https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png 3x"
                   alt="Kushel Digi Solutions official logo for ecommerce  development agency India"
                 />
 
@@ -50,115 +135,64 @@ const Footer = () => {
                     loading="lazy"
                     width="170"
                     height="56"
-                    class="kdssslogo"
+                    className="kdssslogo"
                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png"
-                    srcset="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 1x,
-                          https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 2x,
-                          https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 3x"
+                    srcSet="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 1x, https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 2x, https://res.cloudinary.com/dxlykgx6w/image/upload/v1756385656/igital-Growth-US-12-removebg-preview_nwb9oo.png 3x"
                     alt="Kushel Digi Solutions official Partner"
                   />
                 </Link>
               </div>
             </div>
 
+            {/* ===== DESKTOP LISTS (unchanged behavior) ===== */}
             <div className="footer-first-xyz">
               <div className="footer-sec-xyzA">
                 <div className="foot11 foot12">
                   <h5>Services</h5>
                   <div className="foot10 flex flex-col">
-                    <Link
-                      href="/service/mobile-application-development"
-                      className="footLink"
-                    >
-                      Mobile App Development
-                    </Link>
-                    <Link
-                      href="/service/ecommerce-development"
-                      className="footLink"
-                    >
-                      E-commerce Development
-                    </Link>
-                    <Link href="/service/web-development" className="footLink">
-                      Website Development
-                    </Link>
-                    <Link
-                      href="/service/digital-marketing-agency"
-                      className="footLink"
-                    >
-                      Digital Marketing
-                    </Link>
-                    {/* <Link to="/">Web Application Development</Link> */}
-                    <Link href="/service/ui-ux-design" className="footLink">
-                      UI/UX Design
-                    </Link>
-                    <Link href="/service/graphic-design" className="footLink">
-                      Graphic Design
-                    </Link>
-                    <Link href="/staff-augmentation" className="footLink">
-                      Staff Augmentation
-                    </Link>
-                    <Link
-                      href="/service/multi-level-marketing"
-                      className="footLink"
-                    >
-                      Multi-Level Marketing
-                    </Link>
-                    <Link
-                      href="/service/custom-software-development"
-                      className="footLink"
-                    >
-                      Custom Software Development
-                    </Link>
+                    {servicesDesktop.map((l) => (
+                      <Link key={l.href} href={l.href} className="footLink">
+                        {l.label}
+                      </Link>
+                    ))}
                   </div>
                 </div>
                 <div className="foot11 foot13">
                   <h5>Company</h5>
                   <div className="foot10 reji flex flex-col">
-                    <Link href="/about" className="footLink">
-                      About Us
-                    </Link>
-                    {/* <Link href="/career">Career</Link> */}
-                    {/* <Link href="/hire" className="footLink">Hiring</Link> */}
-                    <Link href="/hire" className="footLink">
-                      Hire
-                    </Link>
-
-                    <Link href="/privacy-policy" className="footLink">
-                      Privacy Policy
-                    </Link>
-
-                    <Link href="/terms-conditions" className="footLink">
-                      Terms & Conditions
-                    </Link>
+                    {companyLinks.map((l) => (
+                      <Link key={l.href} href={l.href} className="footLink">
+                        {l.label}
+                      </Link>
+                    ))}
                   </div>
                 </div>
                 <div className="foot11 foot14">
                   <h5>Contact Us</h5>
                   <div className="foot10">
-                    <div className="flex foot140 items-center mt-5 marginnn">
-                      <p>Sales:</p>
-                    </div>
-                    <a href="mailto:info@kusheldigi.com">
-                      <div className="flex foot140 items-center marginnn">
-                        <h5>info@kusheldigi.com</h5>
-                      </div>
+                    {/* trimmed wrappers but same UI */}
+                    <p className="flex foot140 items-center mt-5 marginnn">Sales:</p>
+
+                    <a
+                      href="mailto:info@kusheldigi.com"
+                      className="flex foot140 items-center marginnn"
+                    >
+                      <h5>info@kusheldigi.com</h5>
                     </a>
-                    <div className="flex foot140 items-center marginnn">
-                      <p>Mobile:</p>
-                    </div>
-                    <a href="tel:+91 9045301702 ">
-                      <div className="flex foot140 items-center">
-                        <h5>+91 9045301702</h5>
-                      </div>
+
+                    <p className="flex foot140 items-center marginnn">Mobile:</p>
+
+                    <a href="tel:+91 9045301702 " className="flex foot140 items-center">
+                      <h5>+91 9045301702</h5>
                     </a>
-                    <a href="tel:+1-585-566-2070 ">
-                      <div className="flex foot140 items-center">
-                        <h5>+1-585-566-2070</h5>
-                      </div>
+                    <a href="tel:+1-585-566-2070 " className="flex foot140 items-center">
+                      <h5>+1-585-566-2070</h5>
                     </a>
                   </div>
                 </div>
               </div>
+
+              {/* ===== MOBILE COLLAPSIBLES (unchanged behavior & click target) ===== */}
               <div className="footer-sec-xyz">
                 {/* Services Section */}
                 <div
@@ -179,7 +213,11 @@ const Footer = () => {
                     }}
                     onClick={() => setShowServices((s) => !s)}
                   >
-                    {showServices ?  <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                    {showServices ? (
+                      <RiArrowDropUpLine size={25} />
+                    ) : (
+                      <RiArrowDropDownLine size={25} />
+                    )}
                   </span>
                 </div>
 
@@ -189,48 +227,11 @@ const Footer = () => {
                   }`}
                   style={{ display: showServices ? "flex" : "none" }}
                 >
-                  <Link
-                    href="/service/mobile-application-development"
-                    className="footLink"
-                  >
-                    Mobile App Development
-                  </Link>
-                  <Link
-                    href="/service/ecommerce-development"
-                    className="footLink"
-                  >
-                    E-commerce Development
-                  </Link>
-                  <Link href="/service/web-development" className="footLink">
-                    Website Development
-                  </Link>
-                  <Link
-                    href="/service/digital-marketing-agency"
-                    className="footLink"
-                  >
-                    Digital Marketing
-                  </Link>
-                  <Link href="/service/ui-ux-design" className="footLink">
-                    UI/UX Design
-                  </Link>
-                  <Link href="/service/graphic-design" className="footLink">
-                    Graphic Design
-                  </Link>
-                  <Link href="/staff-augmentation" className="footLink">
-                    Staff Augmentation
-                  </Link>
-                  <Link
-                    href="/multi-level-marketing"
-                    className="footLink"
-                  >
-                    Multi-Level Marketing
-                  </Link>
-                  <Link
-                    href="/service/custom-software-development"
-                    className="footLink"
-                  >
-                    Custom Software Development
-                  </Link>
+                  {servicesMobile.map((l) => (
+                    <Link key={l.href} href={l.href} className="footLink">
+                      {l.label}
+                    </Link>
+                  ))}
                 </div>
 
                 {/* Company Section */}
@@ -252,7 +253,11 @@ const Footer = () => {
                     }}
                     onClick={() => setShowCompany((s) => !s)}
                   >
-                    {showCompany ? <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                    {showCompany ? (
+                      <RiArrowDropUpLine size={25} />
+                    ) : (
+                      <RiArrowDropDownLine size={25} />
+                    )}
                   </span>
                 </div>
 
@@ -262,18 +267,11 @@ const Footer = () => {
                   }`}
                   style={{ display: showCompany ? "flex" : "none" }}
                 >
-                  <Link href="/about" className="footLink">
-                    About Us
-                  </Link>
-                  <Link href="/hire" className="footLink">
-                    Hire
-                  </Link>
-                  <Link href="/privacy-policy" className="footLink">
-                    Privacy Policy
-                  </Link>
-                  <Link href="/terms-conditions" className="footLink">
-                    Terms & Conditions
-                  </Link>
+                  {companyLinks.map((l) => (
+                    <Link key={l.href} href={l.href} className="footLink">
+                      {l.label}
+                    </Link>
+                  ))}
                 </div>
 
                 {/* Contact Section */}
@@ -295,7 +293,11 @@ const Footer = () => {
                     }}
                     onClick={() => setShowContact((s) => !s)}
                   >
-                    {showContact ? <RiArrowDropUpLine size={25} /> : <RiArrowDropDownLine size={25} />}
+                    {showContact ? (
+                      <RiArrowDropUpLine size={25} />
+                    ) : (
+                      <RiArrowDropDownLine size={25} />
+                    )}
                   </span>
                 </div>
 
@@ -305,30 +307,27 @@ const Footer = () => {
                   }`}
                   style={{ display: showContact ? "flex" : "none" }}
                 >
-                  <div className="flex foot140 items-center mt-5 marginnn">
-                    <p>Sales:</p>
-                  </div>
-                  <a href="mailto:info@kusheldigi.com">
-                    <div className="flex foot140 items-center marginnn">
-                      <h5>info@kusheldigi.com</h5>
-                    </div>
+                  <p className="flex foot140 items-center mt-5 marginnn">Sales:</p>
+
+                  <a
+                    href="mailto:info@kusheldigi.com"
+                    className="flex foot140 items-center marginnn"
+                  >
+                    <h5>info@kusheldigi.com</h5>
                   </a>
-                  <div className="flex foot140 items-center marginnn">
-                    <p>Mobile:</p>
-                  </div>
-                  <a href="tel:+91 9045301702 ">
-                    <div className="flex foot140 items-center">
-                      <h5>+91 9045301702</h5>
-                    </div>
+
+                  <p className="flex foot140 items-center marginnn">Mobile:</p>
+
+                  <a href="tel:+91 9045301702 " className="flex foot140 items-center">
+                    <h5>+91 9045301702</h5>
                   </a>
-                  <a href="tel:+1-585-566-2070 ">
-                    <div className="flex foot140 items-center">
-                      <h5>+1-585-566-2070</h5>
-                    </div>
+                  <a href="tel:+1-585-566-2070 " className="flex foot140 items-center">
+                    <h5>+1-585-566-2070</h5>
                   </a>
                 </div>
               </div>
 
+              {/* Address & Map (unchanged UI; iframe lazily loaded for perf) */}
               <div className="foot14 footer144">
                 <div className="footer144-fle">
                   <div className="footer144-flex">
@@ -336,7 +335,7 @@ const Footer = () => {
                     <div className="foot10">
                       <div className="flex foot140 items-center mt-2 foot-para">
                         <p>
-                          First Floor, D242, F-32B, Sector 63 Rd, Noida, 201301
+                          First Floor, D242, F-32B, Sector 63 Rd, Noida, 201301
                           <br /> Uttar Pradesh
                         </p>
                       </div>
@@ -345,6 +344,8 @@ const Footer = () => {
                   <div className="footer-map">
                     <iframe
                       title="myframe"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
                       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.3954123429044!2d77.3860107742401!3d28.617908984746908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce49f5d8cdc4b%3A0xedb207949cd07d2b!2sKushel%20Digi%20Solutions%20-%20Web%20Design%20Company%20Noida%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sin!4v1681368789327!5m2!1sen!2sin"
                     ></iframe>
                   </div>
@@ -352,93 +353,24 @@ const Footer = () => {
               </div>
             </div>
           </div>
+
+          {/* Partner badges (same layout; rendered via map) */}
           <div className="footer2Image1">
-            <div className="footer2Image">
-              <Link
-                href="https://www.designrush.com/agency/profile/kushel-digi-solutions"
-                target="blank"
-              >
-                <img
-                  width="120"
-                  height="122"
-                  loading="lazy"
-                  decoding="async"
-                  src="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp"
-                  srcSet="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp 1x,
-                          https://res.cloudinary.com/dal5dlztv/image/upload/v1748276974/b6_pevpva.webp 2x"
-                  alt="Designrush ecommerce listing platform"
-                />
-              </Link>
-            </div>
-
-            <div className="footer2Image">
-              <Link
-                href="https://clutch.co/profile/kushel-digi-solutions"
-                target="blank"
-              >
-                <img
-                  width="120"
-                  height="122"
-                  loading="lazy"
-                  decoding="async"
-                  src="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp"
-                  srcSet="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp 1x,
-                          https://res.cloudinary.com/dal5dlztv/image/upload/v1748276892/b4_el1k1k.webp 2x"
-                  alt="Cluth ecommerce listing platform"
-                />
-              </Link>
-            </div>
-
-            <div className="footer2Image">
-              <Link
-                href="https://www.goodfirms.co/company/kushel-digi-solutions-1"
-                target="blank"
-              >
-                <img
-                  width="120"
-                  height="122"
-                  loading="lazy"
-                  decoding="async"
-                  src="https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp"
-                  srcSet="https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp 1x,
-                          https://res.cloudinary.com/dqjbzgksw/image/upload/v1748514234/B-2_io9vgp.webp 2x"
-                  alt="goodfirms ecommerce listing platform"
-                />
-              </Link>
-            </div>
-
-            <div className="footer2Image">
-              <Link href="#" target="blank">
-                <img
-                  width="120"
-                  height="122"
-                  loading="lazy"
-                  decoding="async"
-                  src="https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp"
-                  srcSet="https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp 1x,
-                          https://res.cloudinary.com/dqjbzgksw/image/upload/v1748519991/file_1748519923-1748519924_easb6z.webp 2x"
-                  alt="Cluth ecommerce listing platform"
-                />
-              </Link>
-            </div>
-
-            <div className="footer2Image">
-              <Link
-                href="https://partners.bigcommerce.com/directory/partner/1983347/kushel-digi-solutions"
-                target="blank"
-              >
-                <img
-                  width="120"
-                  height="122"
-                  loading="lazy"
-                  decoding="async"
-                  src="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp"
-                  srcSet="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp 1x,
-                          https://res.cloudinary.com/dal5dlztv/image/upload/v1748276865/b2_cxuq7l.webp 2x"
-                  alt="BigCommerce development services official logo "
-                />
-              </Link>
-            </div>
+            {partnerLogos.map((logo, i) => (
+              <div className="footer2Image" key={i}>
+                <Link href={logo.href} target="blank" rel="noopener noreferrer">
+                  <img
+                    width="120"
+                    height="122"
+                    loading="lazy"
+                    decoding="async"
+                    src={logo.src}
+                    srcSet={logo.srcSet}
+                    alt={logo.alt}
+                  />
+                </Link>
+              </div>
+            ))}
 
             <div className="footer2Imagelast">
               <img
@@ -447,9 +379,7 @@ const Footer = () => {
                 loading="lazy"
                 decoding="async"
                 src="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276849/b1_szuidn.webp"
-                srcset="
-                    https://res.cloudinary.com/dal5dlztv/image/upload/v1748276849/b1_szuidn.webp 1x,
-                    https://res.cloudinary.com/dal5dlztv/image/upload/v1748276849/b1_szuidn.webp 2x"
+                srcSet="https://res.cloudinary.com/dal5dlztv/image/upload/v1748276849/b1_szuidn.webp 1x, https://res.cloudinary.com/dal5dlztv/image/upload/v1748276849/b1_szuidn.webp 2x"
                 alt="8+ years of Experience in ecommerce website development"
               />
             </div>
@@ -462,87 +392,18 @@ const Footer = () => {
               <div className="foot11 foot15">
                 <div className="foot10">
                   <div className="foot151 flex items-center">
-                    <a
-                      target="_blank"
-                      href="https://www.linkedin.com/company/kusheldigisolutions/"
-                      rel="noopener"
-                    >
-                      {/* https://res.cloudinary.com/dd9tagtiw/image/upload/v1740224179/linkedin_logo-01_gvkq3i.png */}
-                      <img
-                        loading="lazy"
-                        width="35"
-                        height="35"
-                        style={{
-                          width: "35px",
-                          height: "35px",
-                          display: "block",
-                        }}
-                        src="https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741074958/linkedin_logo-01_gvkq3i_ccm6sd.png"
-                        alt="LinkedIn social media icon for ecommerce website development by Kushel Digi Solutions"
-                      />
-                    </a>
-                    <a
-                      target="_blank"
-                      href="https://www.instagram.com/kusheldigi/"
-                      rel="noopener"
-                    >
-                      {/* https://res.cloudinary.com/dd9tagtiw/image/upload/v1740224179/instagram_logo-01_dzqg3b.png */}
-                      <img
-                        loading="lazy"
-                        width={35}
-                        height={35}
-                        style={{
-                          width: "35px",
-                          height: "35px",
-                          display: "block",
-                        }}
-                        src="https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075336/instagram_logo-01_dzqg3b_xzp4ys.png"
-                        alt="Instagram social media icon for ecommerce   website development by Kushel Digi Solutions"
-                      />
-                    </a>
-                    <a
-                      target="_blank"
-                      href="https://www.facebook.com/kusheldigisolutions/"
-                      rel="noopener"
-                    >
-                      {/* https://res.cloudinary.com/dd9tagtiw/image/upload/v1740224178/facebook_logo-01_b88kjo.png */}
-                      <img
-                        loading="lazy"
-                        width={35}
-                        height={35}
-                        style={{
-                          width: "35px",
-                          height: "35px",
-                          display: "block",
-                        }}
-                        src="https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075570/facebook_logo-01_b88kjo_mhhfn3.png"
-                        alt="Facebook social media icon for ecommerce   website development by Kushel Digi Solutions"
-                      />
-                    </a>
-                    <a
-                      target="_blank"
-                      href="https://twitter.com/KushelDigisoln"
-                      rel="noopener"
-                    >
-                      {/* https://res.cloudinary.com/dd9tagtiw/image/upload/v1740224179/twitter_logo-01_xh3vqk.png */}
-
-                      <img
-                        loading="lazy"
-                        width={35}
-                        height={35}
-                        style={{
-                          width: "35px",
-                          height: "35px",
-                          display: "block",
-                        }}
-                        src="https://res.cloudinary.com/dgif730br/image/upload/f_auto,q_auto,w_35,h_35,c_scale/v1741075813/twitter_logo-01_xh3vqk_ksousv.png"
-                        alt="Twitter social media icon for ecommerce   website development by Kushel Digi Solutions"
-                      />
-                    </a>
-                    {/* <a target="_blank" href="https://www.behance.net/kushelsolucti" rel="noopener">
-                      { https://res.cloudinary.com/dd9tagtiw/image/upload/v1740224178/behance_logo-01_x6vc9l.png }
-                      <img loading="lazy" width={20} height={15} style={{ filter: "invert(1)" }} src="https://res.cloudinary.com/dal5dlztv/image/upload/v1748021713/file_1747984823-1747984824_rsxdbc.webp" alt="young1" />
-                    </a> */}
+                    {socials.map((s, i) => (
+                      <a key={i} target="_blank" href={s.href} rel="noopener">
+                        <img
+                          loading="lazy"
+                          width="35"
+                          height="35"
+                          style={{ width: "35px", height: "35px", display: "block" }}
+                          src={s.src}
+                          alt={s.alt}
+                        />
+                      </a>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -580,4 +441,4 @@ const Footer = () => {
   );
 };
 
-export default Footer;
+export default memo(Footer);

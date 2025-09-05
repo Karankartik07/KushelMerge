@@ -11,7 +11,7 @@ export default function DetailEcomDevDubai() {
   const [formData, setFormData] = useState({
     name2: "",
     email2: "",
-    phone2:"",
+    phone2: "",
     message2: "",
   });
 
@@ -151,7 +151,7 @@ export default function DetailEcomDevDubai() {
       toast.error("Something went wrong. Please try again later.");
     } finally {
       setLoading(false);
-      setFormData({ name2: "", email2: "", message2: "",phone2:"" });
+      setFormData({ name2: "", email2: "", message2: "", phone2: "" });
       if (phoneInputRef.current) phoneInputRef.current.value = "";
       generateCaptcha();
     }
@@ -485,99 +485,98 @@ export default function DetailEcomDevDubai() {
           </p>
         </div>
       </div>
-     <form className="getquote-wrapper" onSubmit={handleSubmit}>
-                   <div className="getquote-form">
-                     <div className="getquote-header"></div>
-                     <h2>GET A FREE QUOTE</h2>
-           
-                     <label className="getquote-form-label">Enter your name</label>
-                     <input
-                       type="text"
-                       name="name2"
-                       placeholder="Full Name*"
-                       className="form-input"
-                       value={formData?.name2}
-                       onChange={handleChange}
-                       required
-                     />
-           
-                     <label className="getquote-form-label">Enter your Email</label>
-                     <input
-                       type="email"
-                       name="email2"
-                       placeholder="Email*"
-                       className="form-input"
-                       value={formData?.email2}
-                       onChange={handleChange}
-                       required
-                     />
-           
-                     <label className="getquote-form-label">Contact No.</label>
-                     <div className="form-phone-wrapper">
-                       <input
-                         type="tel"
-                         name="phone2"
-                         placeholder="Mobile Number*"
-                         className="form-input phone-input"
-                         ref={phoneInputRef}
-                         onInput={(e) => {
-                           const digits = e.target.value.replace(/\D/g, "");
-                           if (digits.length <= 9) {
-                             e.target.value = digits;
-                           } else {
-                             e.target.value = digits.slice(0, 9);
-                             toast.error("Only 9 digit phone number allowed!");
-                           }
-                         }}
-                         required
-                       />
-                     </div>
-           
-                     <label htmlFor="message" className="getquote-form-label">
-                       Project Description
-                     </label>
-                     <textarea
-                       className="form-input textFormArea resize-none"
-                       name="message2"
-                       id="message"
-                       placeholder="How Can We Help You?"
-                       required
-           
-                       value={formData?.message2}
-                       onChange={handleChange}
-                     ></textarea>
-           
-                     <div className="captcha-box">
-                       <div className="inputcapt">
-                         <label htmlFor="ans-captch" className="visually-hidden">
-                           {`${firstNo} + ${secondNo} = `}
-                         </label>
-                         <input
-                           type="number"
-                           value={userAnswer}
-                           onChange={(e) => setUserAnswer(e.target.value)}
-                           required
-                           id="ans-captch"
-                         />
-                       </div>
-                       <span className="captcha-btn" onClick={verifyCaptcha}>
-                         Verify Captcha
-                       </span>
-                     </div>
-           
-                     <button className="form-submit-btn" type="submit" disabled={loading}>
-                       {loading ? "Sending..." : "Submit"}
-                     </button>
-                     {loading && <span className="loader3"></span>}
-           
-                     <p className="getquote-terms">
-                       By clicking on submit, you agree to
-                       <br />
-                       our <a href="/terms-conditions">Terms & Condition</a> and{" "}
-                       <a href="/privacy-policy">Privacy policy</a>
-                     </p>
-                   </div>
-                 </form>
+      <form className="getquote-wrapper" onSubmit={handleSubmit}>
+        <div className="getquote-form">
+          <div className="getquote-header"></div>
+          <h2>GET A FREE QUOTE</h2>
+
+          <label className="getquote-form-label">Enter your name</label>
+          <input
+            type="text"
+            name="name2"
+            placeholder="Full Name*"
+            className="form-input"
+            value={formData?.name2}
+            onChange={handleChange}
+            required
+          />
+
+          <label className="getquote-form-label">Enter your Email</label>
+          <input
+            type="email"
+            name="email2"
+            placeholder="Email*"
+            className="form-input"
+            value={formData?.email2}
+            onChange={handleChange}
+            required
+          />
+
+          <label className="getquote-form-label">Contact No.</label>
+          <div className="form-phone-wrapper">
+            <input
+              type="tel"
+              name="phone2"
+              placeholder="Mobile Number*"
+              className="form-input phone-input"
+              ref={phoneInputRef}
+              onInput={(e) => {
+                const digits = e.target.value.replace(/\D/g, "");
+                if (digits.length <= 9) {
+                  e.target.value = digits;
+                } else {
+                  e.target.value = digits.slice(0, 9);
+                  toast.error("Only 9 digit phone number allowed!");
+                }
+              }}
+              required
+            />
+          </div>
+
+          <label htmlFor="message" className="getquote-form-label">
+            Project Description
+          </label>
+          <textarea
+            className="form-input textFormArea resize-none"
+            name="message2"
+            id="message"
+            placeholder="How Can We Help You?"
+            required
+            value={formData?.message2}
+            onChange={handleChange}
+          ></textarea>
+
+          <div className="captcha-box">
+            <div className="inputcapt">
+              <label htmlFor="ans-captch" className="visually-hidden">
+                {`${firstNo} + ${secondNo} = `}
+              </label>
+              <input
+                type="number"
+                value={userAnswer}
+                onChange={(e) => setUserAnswer(e.target.value)}
+                required
+                id="ans-captch"
+              />
+            </div>
+            <span className="captcha-btn" onClick={verifyCaptcha}>
+              Verify Captcha
+            </span>
+          </div>
+
+          <button className="form-submit-btn" type="submit" disabled={loading}>
+            {loading ? "Sending..." : "Submit"}
+          </button>
+          {loading && <span className="loader3"></span>}
+
+          <p className="getquote-terms">
+            By clicking on submit, you agree to
+            <br />
+            our <a href="/terms-conditions">Terms & Condition</a> and{" "}
+            <a href="/privacy-policy">Privacy policy</a>
+          </p>
+        </div>
+      </form>
     </section>
   );
 }
