@@ -5,13 +5,12 @@
   gap: 40px;
   max-width: 1720px;
   margin: auto;
-  padding:40px 60px;
+  padding: 40px 60px;
 }
 
 .service-left {
   flex: 2;
 }
-
 
 .service-left h2 {
   font-size: 22px;
@@ -36,9 +35,9 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  
+
   position: sticky;
- top: -390px;
+  top: -390px;
 }
 
 .service-card {
@@ -46,7 +45,7 @@
   border-radius: 12px;
   padding: 30px 20px;
   text-align: center;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   border-top: 40px solid transparent;
   border-bottom: 40px solid transparent;
   position: relative;
@@ -83,7 +82,7 @@
   .service-container {
     flex-direction: column-reverse;
   }
-  .service-right{
+  .service-right {
     /* position: static; */
     display: none;
   }
@@ -103,21 +102,19 @@
   .service-card {
     width: 100%;
   }
-  .stats-section-new{
+  .stats-section-new {
     padding: 0 !important;
   }
-  .cardup{
+  .cardup {
     display: none;
   }
-  .cardDwn{
+  .cardDwn {
     display: none;
   }
-  .service-container{
+  .service-container {
     padding: 20px;
   }
 }
-
-
 
 .getquote-wrapper {
   display: flex;
@@ -228,7 +225,7 @@
 
 .getquote-terms {
   font-size: 13px;
-  margin-top: 20px;
+  margin-top: 10px;
   color: #222;
   text-align: center;
 }
@@ -290,7 +287,7 @@
   /* flex-wrap: wrap; */
   gap: 10px;
   align-items: center;
-  margin: 18px 0px;
+  margin: 5px 0px;
 }
 
 #captchaQuestion {
@@ -441,14 +438,14 @@
   .details-desc p {
     font-size: 15px;
   }
-   .getquote-form input[name="name2"],
-.getquote-form input[name="email2"],
-.getquote-form .form-phone-wrapper input[name="phone2"] {
-   min-width: auto;
- }
-.textFormArea{ 
-  min-width: auto;
-}
+  .getquote-form input[name="name2"],
+  .getquote-form input[name="email2"],
+  .getquote-form .form-phone-wrapper input[name="phone2"] {
+    min-width: auto;
+  }
+  .textFormArea {
+    min-width: auto;
+  }
 }
 
 .detail-foot {

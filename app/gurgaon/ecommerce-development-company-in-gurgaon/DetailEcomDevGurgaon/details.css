@@ -5,16 +5,14 @@
   /* background: #f9f9f9; */
   max-height: 690px;
   position: sticky;
-  top: 10px;
+  top: 55px;
 }
-.extra-chen-li{
+.extra-chen-li {
   list-style: inside;
   margin: 10px 0px;
-
 }
-.extra-chen-li li{
+.extra-chen-li li {
   margin: 0px;
-
 }
 
 .getquote-form {
@@ -89,7 +87,7 @@
   font-size: 15px;
   margin: 0;
 }
-.textFormArea{
+.textFormArea {
   width: 100%;
   min-width: 350px;
   padding: 14px;
@@ -127,7 +125,7 @@
 
 .getquote-terms {
   font-size: 13px;
-  margin-top: 20px;
+  margin-top: 10px;
   color: #222;
   text-align: center;
 }
@@ -196,7 +194,7 @@
   /* flex-wrap: wrap; */
   gap: 10px;
   align-items: center;
-  margin: 18px 0px;
+  margin: 5px 0px;
 }
 
 #captchaQuestion {
@@ -347,14 +345,14 @@
   .details-desc p {
     font-size: 15px;
   }
-   .getquote-form input[name="name2"],
-.getquote-form input[name="email2"],
-.getquote-form .form-phone-wrapper input[name="phone2"] {
-   min-width: auto;
- }
-.textFormArea{ 
-  min-width: auto;
-}
+  .getquote-form input[name="name2"],
+  .getquote-form input[name="email2"],
+  .getquote-form .form-phone-wrapper input[name="phone2"] {
+    min-width: auto;
+  }
+  .textFormArea {
+    min-width: auto;
+  }
 }
 
 .detail-foot {
