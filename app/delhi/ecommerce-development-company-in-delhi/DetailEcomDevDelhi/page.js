@@ -562,13 +562,13 @@ export default function DetailEcomDevDelhi() {
           </div>
 
           <label htmlFor="message" className="getquote-form-label">
-            Project Description
+           Message 
           </label>
           <textarea
             className="form-input textFormArea resize-none"
             name="message2"
             id="message"
-            placeholder="How Can We Help You?"
+            placeholder="How Can We Help You?*"
             required
 
             value={formData?.message2}
