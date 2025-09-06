@@ -886,6 +886,11 @@ const nextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        source: "/ecommerce-development1",
+        destination: "/service/ecommerce-development",
+        permanent: true,
+      },
 
     ];
   },
