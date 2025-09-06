@@ -87,7 +87,7 @@ export default function Homeslidernew() {
               className="service-icon"
             />
             <h3>{service.title}</h3>
-            <p>{service.desc}</p>
+            {/* <p>{service.desc}</p> */}
 
             {service.spanTag && (
               <div className="span-tags">

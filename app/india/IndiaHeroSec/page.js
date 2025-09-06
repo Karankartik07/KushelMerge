@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import "./noidaherosec.css";
+import "./indiaherosec.css";
 export default function HeroSectionInidia() {
   return (
     <section

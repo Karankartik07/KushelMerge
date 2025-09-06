@@ -1,6 +1,5 @@
 'use client';
 import Banner from '../about/Banner/page';
-import Section10 from '../about/Section10/page';
 import Section2 from '../about/Section2/page';
 import Section3 from '../about/Section3/page';
 import Section4 from '../about/Section4/page';
@@ -38,7 +37,7 @@ const Page = () => {
       <Slider />
       <Section8 />
       <Section9 />
-      <Section10 />
+      {/* <Section10 /> */}
       <ContactForm />
       <Footer />
       <div className="whtsApBtns">

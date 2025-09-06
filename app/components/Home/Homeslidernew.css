@@ -11,7 +11,9 @@
   margin-bottom: 10px;
   color: #111;
 }
-
+.span-tags{
+  margin: 10px 0;
+}
 .services-section p {
   color: #555;
   font-size: 16px;
@@ -24,6 +26,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
+  width: 100%;
 }
 
 .service-card {
@@ -61,10 +64,7 @@
   line-height: 1.6;
 }
 .service-tag {
-  /* color: #555;
-  font-size: 14px;
-  margin: 18px 0;
-  line-height: 1.6; */
+ margin: 8px 0;
 }
 
 .service-card a {
