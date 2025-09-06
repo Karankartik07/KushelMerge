@@ -316,6 +316,14 @@
   .details-desc p {
     font-size: 15px;
   }
+  .getquote-form input[name="name2"],
+.getquote-form input[name="email2"],
+.getquote-form .form-phone-wrapper input[name="phone2"] {
+   min-width: auto;
+ }
+.textFormArea{ 
+  min-width: auto;
+}
 }
 
 .detail-foot {
