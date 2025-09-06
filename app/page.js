@@ -13,14 +13,13 @@ import Home2Section10 from "./components/Home/Home2Section10";
 import Home2Section5 from "./components/Home/Home2Section5";
 import Home2Testimonial from "./components/Home/Home2Testimonial";
 import HomeCardSection from "./components/Home/HomeCardSection";
-import HomeFlax from "./components/Home/HomeFlax";
 import HomeForm from "./components/Home/HomeForm";
 import HomeNewBanner from "./components/Home/HomeNewBanner";
 import HomeSecCard from "./components/Home/HomeSecCard";
+import Homeslidernew from "./components/Home/HomeSliderNew";
 import HomeTech from "./components/Home/HomeTech";
 import PopUp from "./components/Home/PopUp/PopUp";
 import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
-import Homeslidernew from "./components/Home/HomeSliderNew";
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";
@@ -91,7 +90,7 @@ const callHandler = () => {
         <Homeslidernew />
         {/* <HomeSlider /> */}
         <Home2Section5 />
-        <HomeFlax />
+        {/* <HomeFlax /> */}
         <HomeCardSection />
         <HomeSecCard />
         {/* <ScrollSection /> */}

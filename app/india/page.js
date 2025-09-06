@@ -3,14 +3,14 @@ import IndiaComponent from "./IndiaComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/delhi",
+    canonical: "/india",
   },
-  title: "Web Development Company in Delhi | Kushel Digi",
-  description: "Professional web development company in Delhi offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
+  title: "#1 Ecommerce Website Development Company in India | Kushel Digi ",
+  description: "India’s #1 ecommerce website development company delivering custom, secure & scalable online store solutions. Grow your business with expert Shopify & BigCommerce developers.",
   openGraph: {
-      title: "Web Development Company in Delhi | Kushel Digi",
-  description: "Professional web development company in Delhi offering custom websites, eommerce solutions & SEO-friendly design. Get started with Kushel Digi today!",
-    url: "https://www.kusheldigi.com/delhi",
+      title: "#1 Ecommerce Website Development Company in India | Kushel Digi ",
+  description: "India’s #1 ecommerce website development company delivering custom, secure & scalable online store solutions. Grow your business with expert Shopify & BigCommerce developers.",
+    url: "https://www.kusheldigi.com/india",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",

@@ -8,7 +8,7 @@ function Advance() {
     {
       className: "left-b2b-card",
       logo: {
-        src: "https://res.cloudinary.com/dqjbzgksw/image/upload/v1747982612/file_1747977192-1747977194_fg0v2k.webp",
+        src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1757143550/handshaken_vhregs.jpg",
         alt: "B2B ecommerce website development for fashion industry ",
       },
       title: "B2B",
@@ -18,7 +18,7 @@ function Advance() {
       className: "left-b2b-card-2",
       id: "leftb2ca",
       logo: {
-        src: "https://res.cloudinary.com/dqjbzgksw/image/upload/v1747982612/file_1747977172-1747977173_uxa2uv.webp",
+        src: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1757143306/full-shot-people-with-food-donations_ugoqcj.jpg",
         alt: "Multi Vendor ecommerce website development for healthcare industry",
       },
       title: "Multi-vendor",

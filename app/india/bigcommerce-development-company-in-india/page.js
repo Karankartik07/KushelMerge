@@ -3,14 +3,14 @@ import BigcommerceInidaComponent from "./BigcommerceInidiaComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/delhi/bigcommerce-development-company-in-delhi",
+    canonical: "/india/bigcommerce-development-company-in-india",
   },
-  title: "BigCommerce Development Company in Delhi | Kushel Digi",
-  description: "Kushel Digi is a leading bigcommerce development company in Delhi, offering tailored ecommerce solutions to launch, grow, and scale your online store.",
+  title: "BigCommerce Development Company in India | Kushel Digi",
+  description: "Hire a top bigcommerce development company in India for custom store design, API integration, and scalable ecommerce solutions tailored to your business needs.",
   openGraph: {
-      title: "BigCommerce Development Company in Delhi | Kushel Digi",
-  description: "Kushel Digi is a leading bigcommerce development company in Delhi, offering tailored ecommerce solutions to launch, grow, and scale your online store.",
-    url: "https://www.kusheldigi.com/delhi/bigcommerce-development-company-in-delhi",
+      title: "BigCommerce Development Company in India | Kushel Digi",
+  description: "Hire a top bigcommerce development company in India for custom store design, API integration, and scalable ecommerce solutions tailored to your business needs.",
+    url: "https://www.kusheldigi.com/india/bigcommerce-development-company-in-india",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",

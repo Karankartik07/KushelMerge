@@ -11,7 +11,7 @@ export default function DetailEcomIndia() {
   const [formData, setFormData] = useState({
     name2: "",
     email2: "",
-    phone2:"",
+    phone2: "",
     message2: "",
   });
 
@@ -151,7 +151,7 @@ export default function DetailEcomIndia() {
       toast.error("Something went wrong. Please try again later.");
     } finally {
       setLoading(false);
-      setFormData({ name2: "", email2: "", message2: "",phone2:"" });
+      setFormData({ name2: "", email2: "", message2: "", phone2: "" });
       if (phoneInputRef.current) phoneInputRef.current.value = "";
       generateCaptcha();
     }
@@ -161,341 +161,348 @@ export default function DetailEcomIndia() {
     <section className="details-sec">
       <div className="details-desc">
         <h4>
-          E-Commerce Development Company in India– Where Your Brand Meets Smart
-          Conversions
+          Ecommerce Development Company in India | Scalable, Secure &
+          User-Friendly Stores
         </h4>
         <p>
-          Looking for a fully customizable e-commerce development company in
-          Delhi that makes your brand stand out?? We don't just make pretty
-          websites here at Kushel Digi Solutions; we also help your business
-          grow. We build online stores that represent who you are, whether
-          you're a new, small company or a large enterprise.
+          If you want to run a business these days, having a solid online
+          presence is a must. That's where an ecommerce development company in
+          India, like Kushel Digi Solutions, steps in. Nowadays, a bunch of
+          people are all about online shopping, and if your business doesn't
+          have a good and easy-to-use store, you could lose them to the
+          competition. That’s why having a well-designed ecommerce website isn’t
+          just a luxury—it’s super important.
         </p>
         <p>
-          We understand that your online store has to meet your products, your
-          consumers, and your ambitions. That's why we create fully customized
-          ecommerce stores. We can develop a solution that matches your demands,
-          whether you need a clean Shopify shop, a robust BigCommerce platform,
-          or a completely customized ecommerce website.
+          At Kushel Digi Solutions, we help businesses of all sizes create
+          awesome online stores that look great and are really easy for
+          customers to use. We're here to make shopping a breeze for customers
+          and keep things smooth for business owners.
         </p>
         <p>
-          We build websites that load fast and operate well on PCs, phones, and
-          tablets. This makes it easy for consumers to purchase from any device.
-          We handle all the critical things, such as secure payment options and
-          simple product maintenance. We continue working on your site long
-          after it is online. We also undertake monthly maintenance, set up SEO,
-          integrate data, and make adjustments regularly to keep your online
-          company working at its best.
+          If you're just starting or want to level up your current store, we've
+          got your back with solutions that work for you.
         </p>
         <p>
-          Kushel Digi Solutions is the top firm in Delhi for building ecommerce
-          sites. They employ the latest technology and have a good layout, which
-          is why. We don't simply build code; we also assist your internet
-          company to thrive.
+          We've got your back with safe payment choices and designs that work
+          great on mobile for your online shop to succeed.
         </p>
         <p>
-          Let's build an online shop that both your consumers and your
-          competitors will want to purchase from. Please get in contact with us
-          straight away!
+          When you join forces with us, you’re not just getting a website—you’re
+          getting a friend who's totally on board for your growth.
         </p>
-        <h5>What You Get with Our E-Commerce Development Services</h5>
+        <h5>What We Offer in E-Commerce Development Services in India?</h5>
         <p>
-          We are the best e-commerce firm in Delhi, and we do more than simply
-          build websites. We handle everything that has to do with purchasing
-          online. Our online store services could provide you with all you need
-          to start, operate, and grow your company online. We do everything,
-          from coming up with fresh designs and styles that look excellent on
-          phones to introducing secure methods to pay.
+          Starting a successful online store is about more than just putting a
+          website together. It's all about creating a chill shopping vibe that
+          draws people in, keeps them interested, and makes it super easy to buy
+          stuff.
         </p>
         <p>
-          You may also keep track of your supplies, items, and groups using
-          simple tools. Would you like to learn about discount codes, specials,
-          or programs that offer rewards to customers? We'll also take care of
-          that for you. Additionally, our layout is SEO-friendly, which means
-          your store will rank higher on Google, ultimately attracting more
-          customers and driving sales.
+          We're a go-to ecommerce development company in India, offering all the
+          solutions you need to boost your business online. We’ve got you
+          covered with everything from custom website design to cool stuff like
+          payment gateways, product management, mobile optimization, and
+          security. If you're a small biz just getting started online or a
+          well-known brand looking to grow, we've got your back to ensure your
+          store is dependable, speedy, and easy for customers to use.
         </p>
         <p>
-          The best part? We offer continued assistance, speed fixes, and updates
-          to ensure your store remains fast, secure, and fully functional. We
-          help businesses of all sizes sell better and grow faster, without the
-          stress.
+          We've got the tools and game plan to help you connect with your
+          audience and set you up for long-term success. Take a look at the best
+          ecommerce development services we offer in India to give your business
+          a boost.
         </p>
 
-        <h5>Our E-Commerce Development Services Include </h5>
-        <h6>Designing a Custom E-Commerce Website</h6>
+        <h5>Our E-Commerce Development Services in India Include:</h5>
+        <h6>Customized E-Commerce Website Design</h6>
         <p>
-          Your website should show that your business is special. We make unique
-          ecommerce sites that fit your brand, your business goals, and what
-          your customers expect. We don't think it's right to use old themes. We
-          instead make plans that are unique to your products, your story, and
-          the way your customers shop.
+          Your online shop should totally look great and vibe with your brand's
+          style. A custom website design really makes your online shop pop and
+          gives your customers a fun and easy time while shopping. We create
+          websites that match your business just right, making sure every little
+          thing—from the layout to the colors—fits your vibe and goals.
         </p>
         <p>
-          Everything is made with conversion in mind, from the ads on the home
-          page to the styles of the product pages and the buttons that tell
-          people what to do. When you open a new store or make changes to an old
-          one, we make sure the design looks good, works well, and is
-          up-to-date. Also, our websites are adaptable, which means they work
-          great on phones, tablets, and computers.
+          We’re all about making designs that are super user-friendly, simple,
+          and look great on your phone. These days, a lot of folks are shopping
+          on their phones, so we ensure your store runs smoothly on every
+          device. We always think about user experience when we're designing
+          stuff. From product pages to checkout, everything's designed to make
+          shopping super easy and fast for everyone.
         </p>
 
         <p>
-          We pay close attention to how easy it is for your buyers to find what
-          they need as well. As a result? A store that is simple to run for you
-          and fun for your customers to shop in. Because how something works is
-          just as important as how it looks.
+          A custom-built store lets you throw in some cool features that are
+          one-of-a-kind for your business. If you're looking for product
+          filters, wishlist options, or some awesome search features, we’ve got
+          you covered. Your ecommerce site isn't just a store; it turns into a
+          solid brand vibe.
         </p>
-        <h5>Mobile-Friendly Shopping Experience</h5>
+        <h6>Secure Payment Gateway Integration</h6>
         <p>
-          Truly, most of your clients are shopping on their phones. Because of
-          this, mobile SEO is now required; it's no longer a choice. When we
-          make ecommerce sites, they are fully flexible, which means they look
-          great on all screen sizes. The experience should be smooth, quick, and
-          easy for everyone, whether they are looking around your store on a
-          small phone screen or a big laptop.
-        </p>
-        <p>
-          We test each part carefully on mobile devices to make sure everything
-          works great. This includes buttons, menus, product pictures, and
-          checkout forms. A mobile site that is hard to use can cost you sales,
-          but one that works well on all devices gets people interested and
-          ready to buy. We also look at features that work well on mobile
-          devices, such as one-click checkouts, sticky navigation, and pages
-          that load quickly and keep people from leaving.
+          A reliable payment system is really important for any ecommerce site.
+          We want our customers to feel super chill when they enter their
+          payment info, and that’s the vibe our payment gateway integration
+          services bring.
         </p>
         <p>
-          Our goal? To make shopping on a phone feel as good as shopping on a
-          PC, if not better. With our mobile-first method, you'll get more
-          visitors, but they'll also become loyal customers who come back again
-          and again.
+          We connect your online store with trustworthy payment options like
+          PayPal, Stripe, Razorpay, and a few others. This offers your customers
+          a bunch of secure payment options, like credit cards, debit cards, net
+          banking, or wallets. We've got you covered with awesome security
+          measures like SSL encryption, ensuring every transaction keeps your
+          customers' data safe and sound.
         </p>
-
-        <h5> Adding a Secure Payment Gateway</h5>
         <p>
-          When you purchase online, you need to be able to trust the site,
-          particularly when you check out. We link your online store to secure
-          and reliable payment processors like PayPal, Razorpay, Stripe, and
-          many more for this reason. We make sure that your consumers have a
-          multitude of secure methods to pay, such as credit and debit cards,
-          UPI, net banking, wallets, and more.
+          We make the payment process super simple and quick. Checkout can be a
+          hassle, but we’ve made it super easy with one-click payment options
+          and clear order confirmations. This keeps folks from abandoning their
+          carts and boosts their confidence in shopping with us. We help your
+          store amp up sales and look great while doing it with easy and secure
+          payment options.
         </p>
 
+        <h6> Mobile-Friendly E-Commerce Stores</h6>
         <p>
-          Our staff makes sure that information flows smoothly between your
-          server system and your customers. We also care a lot about safety. We
-          employ SSL certificates and encryption to protect user data and
-          payment information against scams and hacker attempts. We also made it
-          straightforward and fast to check out since we know that consumers are
-          more inclined to purchase if they don't have to browse through a lot
-          of pages.
-        </p>
-        <p>
-          Our secure payment methods help your clients trust you and protect
-          them from abandoning your cart, no matter how large or small your
-          company is. It made buying things safer and made people happy, so they
-          kept coming back.
-        </p>
-
-        <h5>Product & Inventory Management</h5>
-        <p>
-          It doesn't have to be hard to keep track of your goods and manage your
-          product list. When you use our smart ecommerce solutions, you get a
-          clean, easy-to-use dashboard where you can add, change, or remove
-          goods at any time. You don't have to change a single line of code to
-          post multiple pictures, set prices, keep track of stock, or even add
-          different sizes or colors.
-        </p>
-        <p>
-          We also let you know when we're running low on stock, so you're never
-          caught off guard. Our software keeps everything organized and up to
-          date, no matter how many goods you sell. Need a lot of edits? Not a
-          problem. Want to put items into categories or add labels to make
-          searching easier? Done.
-        </p>
-        <p>
-          We ease the back end at Kushel Digi Solutions so you can run your
-          business, which is what counts. And if you already use third-party
-          accounting tools or ERP systems, we can connect them too. Product
-          management that works well saves you time and makes things easier for
-          your buyers.
-        </p>
-
-        <h5>Upgradation and Migration</h5>
-        <p>
-          Is the ecommerce tool you are utilizing right now getting in your way?
-          If your performance is awful, it doesn't have any new features, or you
-          simply want a better one, we can assist. We make it easy and
-          stress-free to swap systems or obtain better ones. We carefully
-          examine your current setup and assist you in transitioning to a
-          better, quicker, and more adaptable platform, such as BigCommerce,
-          WooCommerce, Magento, or Shopify.
+          These days, over half of all online shopping happens on mobile
+          devices. If your website isn't working well on smartphones, you might
+          be missing out on a bunch of potential clients. That's why we're all
+          about creating ecommerce stores that run smoothly on mobile devices,
+          making shopping a breeze no matter where you are.
         </p>
 
         <p>
-          You won't lose any information or have to stop what you're doing. We
-          take care of moving information about items and customers, creating
-          copies, and adding new ones. We do anything, from moving information
-          about customers and things to copying designs and building new ones.
+          We create layouts that look awesome on any screen, whether you're
+          using your phone, tablet, or computer. This makes it super easy for
+          your customers to check out products, toss them in the cart, and buy
+          without any fuss. We’re all about moving quickly and making sure
+          everything’s done right. Mobile users hate waiting around, so we make
+          sure your store loads fast. We whip up easy navigation menus and
+          touch-friendly buttons that make browsing super smooth.
+        </p>
+        <p>
+          A mobile-friendly store makes it super easy for customers to shop and
+          can help your site rank better on Google, since search engines dig
+          responsive websites. Your ecommerce store is going to be future-ready,
+          super user-friendly, and crafted to catch the eye of the increasing
+          mobile audience.
+        </p>
+
+        <h6>Shopping Cart & Product Management</h6>
+        <p>
+          Getting a chill shopping cart going and making product management a
+          breeze are key for making your online store a hit. We whip up shopping
+          cart solutions that let customers easily add products, save stuff for
+          later, and check out without any hassle.
+        </p>
+        <p>
+          Our shopping cart comes with some awesome features like updating
+          quantities, applying promo codes, calculating taxes, and automatically
+          figuring out shipping costs. These small things really make shopping a
+          breeze and help folks wrap up their orders instead of ditching stuff
+          in their carts. We’ve got some awesome product management tools for
+          business owners. It's super easy to add new products, change prices,
+          keep track of stock, and sort out categories right from a simple
+          dashboard. This makes things quicker and keeps your store running
+          smoothly.
+        </p>
+        <p>
+          We’ve got features like product reviews, ratings, and recommendations
+          to boost customer trust and keep everyone engaged. Your store gets
+          super easy to manage and way more profitable with a solid shopping
+          cart and a clever product management system.
+        </p>
+
+        <h6>SEO-Friendly Development</h6>
+        <p>
+          Having an online store is cool, but it won’t do much good if nobody
+          can find it. That's why we always think about SEO when we're building
+          your ecommerce site. We’ll get your store up in the Google ranks and
+          attract more visitors with top-notch SEO practices.
         </p>
 
         <p>
-          Don't worry—your SEO rankings, order history, and the way people use
-          your site will remain the same or perhaps grow better. The new store
-          will be quicker, safer, and able to expand with your company. We can
-          make your web company better without getting rid of what you've
-          previously done.
-        </p>
-
-        <h5>Post-Launch Support & Maintenance</h5>
-        <p>
-          Putting up your online store is not the end. Our work doesn't stop
-          after the start either. We'll help get the store up and running and
-          make sure it always works well after it starts. We back up your data,
-          fix bugs, and make sure all of your tools are up to date.
-        </p>
-        <p>
-          We can help you add a new feature, fix a tech problem, or deal with a
-          sudden surge in traffic. We can also check your site for speed and
-          security to make sure it is safe and works quickly.
-        </p>
-        <p>
-          Need help adding new items or making changes to the content? Write us
-          a message. When you work with us, you don't have to worry about
-          downtime or old features.
-        </p>
-        <p>
-          Our team works hard to make sure that your online store grows along
-          with your business. When an app comes out, support shouldn't end. It
-          should last as long as you need it.
-        </p>
-
-        <h5>Why Choose Us as Your E-Commerce Development Company in Delhi? </h5>
-        <p>
-          Setting up an online store that looks pleasing is not enough to
-          generate sales. It's about making it fast, responsive, secure, keeping
-          the user interested, and turning viewers into customers. That's where
-          we come in. We help Delhi businesses build custom-designed websites
-          that are responsive, secure, mobile-friendly, SEO optimized, and easy
-          to navigate, resulting in higher conversion rates.
-        </p>
-        <p>
-          As you build a new store, improve an old one, or move to a better
-          platform, we'll be there for you every step of the way. We make sure
-          that your ecommerce site is ready to fight and do well in the digital
-          world. This includes everything from design to development to SEO to
-          security.
-        </p>
-        <p>
-          Everything we do is clear, honest, and based on a deep knowledge of
-          your goals. If you want to do the right thing, work with us:
-        </p>
-        <h5>Tailored E-Commerce Solutions</h5>
-        <p>
-          We know that every business is different. That's the reason we don't
-          always answer everyone the same way. When we build an ecommerce site
-          for you, we make sure it fits your goods, your brand's style, and what
-          your customers want.
-        </p>
-        <p>
-          It doesn't matter if you're trying to reach a niche market or work in
-          a busy field—your online store should show who you are and what you
-          want to do. We take the time to learn about your company, what makes
-          it unique, and how your clients act.
-        </p>
-        <p>
-          It doesn't matter if you're trying to reach a niche market or work in
-          a busy field—your online store should show who you are and what you
-          want to do. We take the time to learn about your company, what makes
-          it unique, and how your clients act.
-        </p>
-        <p>
-          Then we use what we've learnt to create an online store that works for
-          you. From the unique UI/UX designs to the powerful server features,
-          everything is built with a purpose in mind.
-        </p>
-        <p>
-          We want you to stay ahead of the rest, sell more, and grow quickly.
-        </p>
-        <h5>Mobile-First, Fast & Responsive Design</h5>
-        <p>
-          More than 70% of shoppers look at things on their phones. That's why
-          we make ecommerce sites that work quickly and correctly on all devices
-          by putting mobile users first. Your buyers will have a smooth,
-          stress-free shopping experience on any device, like a phone, tablet,
-          or computer.
-        </p>
-        <p>
-          We improve everything, from how fast the page loads to where the
-          buttons are placed, to keep people interested and moving them towards
-          the checkout. As a result? More sales and fewer "bounces."
+          We update up product pages with neat URLs, awesome meta tags, and
+          designs that load in a flash. We make sure your website is super easy
+          for search engines to check out, so Google can easily crawl and index
+          your store. We've got some cool stuff like XML sitemaps, schema
+          markup, and keyword optimization to help you stand out more.
         </p>
 
         <p>
-          Our plans are clean and current, making them easy to use. They were
-          made with your audience in mind. We test on a range of browsers and
-          screen sizes to make sure that everything works the same way every
-          time.
+          Mobile optimization and page speed are super important for SEO. That's
+          why we keep your store quick and easy to use for smoother browsing.
+          Getting better rankings means your website can attract more organic
+          traffic without shelling out a ton on ads. An SEO-friendly ecommerce
+          store helps you grow over time and keeps you ahead of the competition.
+        </p>
+
+        <h5>Ongoing Support & Maintenance</h5>
+        <p>
+          Launching your ecommerce website is just the beginning. To keep
+          everything running smoothly, you really need to stay on top of updates
+          and support. That's why we provide complete maintenance services once
+          your store is up and running.
+        </p>
+        <p>
+          We watch over your website to make sure it’s safe, fast, and working
+          well. We handle software updates, fix bugs, and make little tweaks to
+          keep your store running without a hitch. If you hit any tech snags,
+          we're here to help you out quickly so you can keep your business
+          running smoothly. We check out performance reports to see where we can
+          improve. We've got your back, whether it's launching new features,
+          updating products, or stepping up security.
+        </p>
+        <p>
+          Don't worry about the tech stuff; we've got ongoing support and
+          maintenance covered. Just concentrate on building your business, and
+          we’ll take care of making sure your ecommerce store runs without a
+          hitch.
+        </p>
+
+        <h5>What E-Commerce Development Services Do We Offer? </h5>
+        <p>
+          We love making online stores for businesses that are easy for
+          customers to use, work well, and are ready to grow at Kushel Digi
+          Solutions. The things a business needs to do for online shopping are
+          unique to that business.
+        </p>
+        <p>
+          We don't just make websites; we also make great shopping experiences
+          that make it easy for your customers to look around, buy, and keep
+          coming back for more. Some of the things we have planned are custom
+          ecommerce sites and safe ways to pay.
+        </p>
+        <p>
+          We want to help you sell things online and make sure your customers
+          have a great time. We can help you make your online business look
+          great, have cool tools, and have great customer service. We have
+          services that can make your business stand out on the web. Check them
+          out.
+        </p>
+        <h6>Custom E-Commerce Website Development</h6>
+        <p>
+          Each business has a unique story, and your ecommerce site should show
+          that. If you work with Kushel Digi Solutions, we can make an online
+          store that fits your brand's style and goals. We don't use the same
+          themes for everyone.
+        </p>
+        <p>
+          Instead, we make websites that are unique in how they look and how
+          they work for your business. Your customers are thought of in every
+          part of the website, from the home page to the checkout.
+        </p>
+        <p>
+          Our team makes websites that are safe to use, quick to load, and easy
+          to find your way around. We also make sure that your store works well
+          on phones, since most people prefer to shop on their phones these
+          days. We also add important ecommerce tools like product searches,
+          wish lists, and different payment methods to make the user experience
+          better.
+        </p>
+        <p>
+          We don't just make websites; we also make online shops that get people
+          to visit, earn their trust, and make them want to buy again.
+        </p>
+
+        <h6>
+          E-Commerce Platform Development (Shopify, Magento, WooCommerce & More)
+        </h6>
+        <p>
+          There are tons of tools out there that can make your store run
+          smoother. That's why we help businesses choose a platform like
+          Shopify, Magento, WooCommerce, BigCommerce, or something else and get
+          started with it. We’ll help you pick the platform that fits your
+          business best, taking into account its size, products, and growth
+          plans.
+        </p>
+        <p>
+          Kushel Digi Solutions has a team of skilled workers who’ve got
+          experience with all the big platforms. We can help you get your
+          Shopify store up and running in no time, create a super customizable
+          Magento site, or set up a WooCommerce store that you can tweak to fit
+          your needs. We get the site up and running, plus we throw in cool
+          stuff like payment options, third-party apps, and product management.
         </p>
 
         <p>
-          Not only does a flexible design make things easier for users, but it
-          also helps with SEO and builds trust in your brand.
-        </p>
-        <h5>SEO-Optimized and Sales-Focused</h5>
-        <p>
-          If no one can find your website, it doesn't matter how nice it looks.
-          That's why we build SEO from the start. Every part is made with search
-          engines in mind, from URLs and meta tags that are easy for search
-          engines to read to pages that load quickly and styles that work well
-          on phones.
+          We want your store to run smoothly. Feel free to add more space if you
+          need it, and let’s make shopping enjoyable for you.
         </p>
 
         <p>
-          But we won't stop there. We focus on design that gets people to buy.
-          This means having clear calls to action, a good user flow, easy
-          navigation, and quick and easy checkout processes.
+          If we lend a hand with your platform, you'll be able to kick things
+          off quicker and grow without the stress.
         </p>
+        <h6>Payment Gateway Integration & Security</h6>
         <p>
-          To help you make sales, we want to help you get people to your site.
-          We make shopping fun and easy by using smart filters, categorizing
-          products, and adding personal touches. This builds trust and increases
-          sales.
+          When you're shopping online, it's really important to feel safe and
+          secure. People just want to feel like their payments are safe and
+          super easy to manage. At Kushel Digi Solutions, we set up secure
+          payment gateways like PayPal, Razorpay, Stripe, and more to make
+          transactions smooth and hassle-free.
         </p>
-        <h5>Safe, Scalable & Future-Ready</h5>
 
         <p>
-          We care most about your safety. We use SSL security, secure payment
-          methods, and technologies that hunt for fraud directly in the code to
-          safeguard every site we develop. You may rest easy knowing that your
-          clients' information is secure with us. Your website should grow as
-          your company does.
+          We keep your ecommerce site fresh with all the latest security
+          features, like SSL certificates and data encryption. We've got all
+          kinds of payment options for you, like debit/credit cards, UPI,
+          wallets, and net banking. Your customers can pay however they like,
+          which is pretty cool. We've got some cool fraud detection tools ready
+          to keep your business and your buyers safe.
         </p>
         <p>
-          That's why we build ecommerce systems that can grow with your business
-          and handle more consumers, more products, and additional features in
-          the future. Whether you want to add extra connections, go worldwide,
-          or operate more than one shop, we make sure you have the proper tools
-          and platforms from the start. Your website is ready for tomorrow as
-          well as now.
+          We make checkouts easy and keep your transactions safe, helping you
+          build trust and cut down on cart abandonment. We make sure your
+          ecommerce store is safe, reliable, and super easy for customers to
+          handle payments.
         </p>
-        <h5> Transparent Process & Long-Term Support</h5>
+        <h6>E-Commerce SEO & Digital Marketing</h6>
+
         <p>
-          Everything should be clear and easy to understand. From the first
-          meeting to the last release of the project, we keep you informed and
-          active at all times. Do not say anything. Not a surprise.
-          Communication that is easy to understand and results you can count on.
-        </p>
-        <p>
-          We're not done with our work when your site goes live. We can help you
-          with bug fixes, changes, speed tests, platform upgrades, and more. To
-          help your business stay competitive and adapt to change, we're here.
+          Starting an ecommerce store is just the first step; the tough part is
+          actually getting folks to visit it. That's where our ecommerce SEO and
+          digital marketing services come into play. At Kushel Digi Solutions,
+          we’re all about helping your online store get noticed on Google and
+          linking you up with the right people. We take care of everything from
+          finding the right keywords to sprucing up your product pages, making
+          sure your website grabs the attention of potential buyers.
         </p>
         <p>
-          As a trusted ecommerce development company in Delhi, we'll work on
-          your online store for as long as you need us to, whether it's to add
-          marketing tools, data, or a new look in the future. We might be more
-          to you than just a service company.
+          But wait, there’s more—we also get into digital marketing things like
+          Google Ads, Facebook Ads, Instagram promos, and email marketing. These
+          strategies help attract more visitors and convert them into customers.
+          We’re always checking out the results and breaking them down to step
+          up our game as we move forward. It's simple: attract more people to
+          your stuff, increase those sales, and see your online store thrive. We
+          mix SEO and marketing just right to ensure your brand isn’t just
+          chilling online but actually stands out.
+        </p>
+        <h6>Support and Maintenance Services</h6>
+        <p>
+          Opening your online store is just the beginning of your journey.
+          Websites need a bunch of updates every day to stay secure and run
+          smoothly.
+        </p>
+        <p>
+          The Kushel Digi Solutions crew is ready to assist you with all your
+          computer stuff. No need to stress about anything. We will keep your
+          program up to date, fix bugs, make changes to make it safer, and test
+          its speed.
+        </p>
+        <p>
+          Watch out for any downtime in your store, and make sure everything
+          works well on all of our devices. Our customer service team is here to
+          help you if you have any issues, such as slow speeds, trouble with
+          payments, or features that don't work right.
+        </p>
+        <p>
+          Keep in touch with us through regular updates to let you know how your
+          website is doing. As a leading ecommerce development company in India,
+          we got the tech covered, so you can just focus on growing your
+          business. Your online store will be secure, current, and operating
+          without a hitch.
         </p>
 
         <div className="detail-foot">
@@ -570,7 +577,6 @@ export default function DetailEcomIndia() {
             id="message"
             placeholder="How Can We Help You?"
             required
-
             value={formData?.message2}
             onChange={handleChange}
           ></textarea>

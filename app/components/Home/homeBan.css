@@ -852,6 +852,7 @@ body {
   width: 100%;
   height: auto;
   transition: transform 0.4s ease-in-out;
+  max-height: 329px;
 }
 
 .left-b2b-card:hover .b2b-logo img,

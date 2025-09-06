@@ -10,7 +10,7 @@ export default function IndiaStatsService() {
       // sub: "eCommerce",
       title: "E-Commerce Development Company in India",
       discp:
-        "We make custom e-commerce sites that are easy for people to use and help your business grow by getting more customers and more online sales.",
+        "Get ecommerce solutions tailored to your company's needs. Make it simple for customers to remember your online store, make more purchases, and have a better overall experience.",
       className: "card-blue",
       route: "/india/ecommerce-development-company-in-india",
     },
@@ -19,7 +19,7 @@ export default function IndiaStatsService() {
       // sub: "BigCommerce",
       title: "BigCommerce Development Company in India",
       discp:
-        "You can customize BigCommerce solutions to meet the needs of your business. These solutions are built to help you sell more online and grow faster.",
+        "BigCommerce solutions may be tailored to your company's requirements. These solutions are designed to help you expand more quickly and sell more online.",
       className: "card-yellow",
       route: "/india/bigcommerce-development-company-in-india",
     },
@@ -39,7 +39,11 @@ export default function IndiaStatsService() {
         <h3 className="service-heading">Our Services</h3>
         <section className="stats-section-india">
           {stats.map((stat, index) => (
-            <Link href={`${stat.route}`} key={index} className={`stat-card-noida ${stat.className}`}>
+            <Link
+              href={`${stat.route}`}
+              key={index}
+              className={`stat-card-noida ${stat.className}`}
+            >
               <div className="stat-icon">
                 <img src={stat.icon} alt="icon" />
               </div>
@@ -57,18 +61,19 @@ export default function IndiaStatsService() {
         </section>
 
         <section className="service-sec2">
-          <h4>How Do We Specialize in E-Commerce Development Services?</h4>
+          <h4>What Makes Our E-Commerce Development Services Special?</h4>
           <p>
-            In today's digital world, a great e-commerce website is no longer a
-            luxury; it's a need. An online shop may help you get more consumers
-            and expand quicker, whether you're a little company or a well-known
-            brand. That's when Kushel Digi Solutions comes in. We don't simply
-            make websites; we help your business develop online. We can create
-            unique web storefronts for your company using platforms like
-            Shopify, WooCommerce, and BigCommerce. We want our website to be
-            easy to use, load quickly, have a safe checkout, and make buying
-            easy. Kushel Digi gives you more than just a website; it gives you a
-            robust e-commerce solution that can help your company grow.
+            A strong ecommerce website is now a need rather than a luxury in the
+            modern digital environment. Whether you are a small business or a
+            well-known brand, an online store may help you attract more
+            customers and grow more quickly. Kushel Digi Solutions can help with
+            it. We help your company grow online, not just create websites. We
+            can use Shopify, WooCommerce, and BigCommerce to build distinctive
+            online storefronts for your business. Our website will be simple to
+            use, load fast, have a secure checkout process, and facilitate easy
+            purchasing. Kushel Digi offers you a comprehensive ecommerce
+            solution that can support the expansion of your business, in
+            addition to a website.
           </p>
         </section>
       </section>

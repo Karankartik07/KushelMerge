@@ -851,6 +851,42 @@ const nextConfig = {
         destination: "/noida/bigcommerce-development-company-in-noida",
         permanent: true,
       },
+      {
+        source: "/Ai",
+         destination: "/portfolio/aipartscenter",
+        permanent: true,
+      },
+      {
+        source: "/contact-us1",
+        destination: "/contact-us",
+        permanent: true,
+      },
+       {
+        source: "/headless-commerce1",
+        destination: "/service/headless-commerce",
+        permanent: true,
+      },
+      {
+        source: "/bigcommerce-development1",
+        destination: "/service/bigcommerce-development",
+        permanent: true,
+      },
+      {
+        source: "/about2",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/ecommerce-development-in-Qatar",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/ecommerce-development-in-qatar",
+        destination: "/",
+        permanent: true,
+      },
+
     ];
   },
 };
