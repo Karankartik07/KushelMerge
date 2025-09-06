@@ -80,7 +80,7 @@ export default function Homeslidernew() {
 
       <div className="services-grid">
         {services.map((service, index) => (
-          <div className="service-card" key={index}>
+          <div className="service-cardN" key={index}>
             <img
               src={service.icon}
               alt={service.title}

@@ -29880,6 +29880,11 @@ form button:hover {}
   margin: 0;
 }
 
+@media (max-width: 770px) {
+.footer-btn button {
+    margin-bottom: 10px;
+  }
+}
 @media (max-width: 600px) {
   .footer-btn button {
     width: 145px;
@@ -77922,12 +77927,20 @@ input::-webkit-inner-spin-button {
 .foot1 {
   align-items: flex-start !important;
 }
+@media screen and (max-width: 780px) {
 
+
+  .navbar {
+    padding: 33px 30px 12px 30px !important;
+  }
+}
 @media screen and (max-width: 600px) {
   .testiTopDetails {
     padding: 0px 14px;
   }
-
+ 
+}
+@media screen and (max-width: 525px) {
   .navbar {
     padding: 20px 30px 12px 30px !important;
   }
