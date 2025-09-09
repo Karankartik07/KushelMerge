@@ -23,15 +23,15 @@ export default function IndiaStatsService() {
       className: "card-yellow",
       route: "/india/bigcommerce-development-company-in-india",
     },
-    // {
-    //     icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
-    //     // sub: "Shopify",
-    //     title: "Shopify Development in Noida",
-    //     discp:
-    //         "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
-    //     className: "card-green center-item-noida ",
-    //     route: "/shopify-development-company-in-delhi",
-    // },
+    {
+        icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281753_eqcabi.png",
+        // sub: "Shopify",
+        title: "Shopify Development Company in India",
+        discp:
+            "Launch a stunning Shopify store tailored to your brand and goals. From custom themes to smart integrations, we turn clicks into customers.",
+        className: "card-green center-item-noida ",
+        route: "/india/shopify-development-company-in-india",
+    },
   ];
   return (
     <>

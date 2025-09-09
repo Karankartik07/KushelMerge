@@ -241,6 +241,20 @@ const data = [
         ],
       },
       {
+        title: "North America",
+        // navigate: "/",
+        subpart: [
+          {
+            title: "North Carolina",
+            navigate: "/carolina",
+          },
+          {
+            title: "Raleigh",
+            navigate: "/raleigh",
+          },
+        ],
+      },
+      {
         title: "United Kingdom",
         // navigate: "/",
         subpart: [
@@ -843,13 +857,42 @@ const Navbar = () => {
                                     </span>
                                   </Link>
                                 </div>
-                                <div className="dummy ">
+                                <div className="dummy1 ">
                                   <Link href="/abu-dhabi">
                                     <span className="hover-country-ext">
                                       Abu dhabi
                                     </span>
                                   </Link>
                                 </div>
+                              </div>
+                            </div>
+                            <div className="">
+                              <div className="dummy ">
+                                <div className="ext-flagD">
+                                  <img
+                                    className="img-flag-con"
+                                    src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1757417157/united-states-of-america_lmrh4o.png"
+                                    alt="UAE_Flag"
+                                  />{" "}
+                                  <strong className="ext-dummy">North America</strong>
+                                </div>
+                              </div>
+                              <div className="loc-left">
+                                 <div className="dummy ">
+                                  <Link href="/raleigh">
+                                    <span className="hover-country-ext">
+                                      Raleigh
+                                    </span>
+                                  </Link>
+                                </div>
+                                <div className="dummy1 ">
+                                  <Link href="/north-carolina">
+                                    <span className="hover-country-ext">
+                                     North Carolina
+                                    </span>
+                                  </Link>
+                                </div>
+                               
                               </div>
                             </div>
                             <div className="">
