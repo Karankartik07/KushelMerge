@@ -1,27 +1,26 @@
 // app/page.js (Simplified version to work with layout.js)
 
+
 "use client";
-import Lenis from "lenis";
-import "lenis/dist/lenis.css";
 import Image from "next/image";
 import Script from "next/script";
 import { useEffect } from "react";
 import dynamic from "next/dynamic";
-import Navbar from "./COMMON/Navbar";
-import HomeNewBanner from "./components/Home/HomeNewBanner";
-import HomeTech from "./components/Home/HomeTech";
-import Homeslidernew from "./components/Home/HomeSliderNew";
+const Navbar = dynamic(() => import("./COMMON/Navbar"), { ssr: false });
+const HomeNewBanner = dynamic(() => import("./components/Home/HomeNewBanner"), { ssr: false });
+const HomeTech = dynamic(() => import("./components/Home/HomeTech"), { ssr: false });
+const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), { ssr: false });
 
-const Footer = dynamic(() => import("./COMMON/Footer"));
-const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"));
-const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"));
-const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"));
-const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"));
-const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"));
-const HomeForm = dynamic(() => import("./components/Home/HomeForm"));
-const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"));
-const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"));
-const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"));
+const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false });
+const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"), { ssr: false });
+const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"), { ssr: false });
+const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"), { ssr: false });
+const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"), { ssr: false });
+const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"), { ssr: false });
+const HomeForm = dynamic(() => import("./components/Home/HomeForm"), { ssr: false });
+const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"), { ssr: false });
+const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"), { ssr: false });
+const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"), { ssr: false });
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";
@@ -37,14 +36,49 @@ const callHandler = () => {
 };
 
   useEffect(() => {
-    const lenis = new Lenis();
+    // Dynamically load Lenis for smooth scrolling
+    const initLenis = async () => {
+      try {
+        const LenisModule = await import("lenis");
+        const Lenis = LenisModule.default;
+        
+        // Import CSS dynamically
+        await import("lenis/dist/lenis.css");
+        
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          direction: 'vertical',
+          gestureDirection: 'vertical',
+          smooth: true,
+          mouseMultiplier: 1,
+          smoothTouch: false,
+          touchMultiplier: 2,
+          infinite: false,
+        });
 
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
 
-    requestAnimationFrame(raf);
+        requestAnimationFrame(raf);
+
+        // Cleanup function
+        return () => {
+          lenis.destroy();
+        };
+      } catch (error) {
+        console.warn('Failed to load Lenis:', error);
+      }
+    };
+
+    // Initialize Lenis after a short delay
+    const timer = setTimeout(initLenis, 100);
+    
+    return () => {
+      clearTimeout(timer);
+    };
   }, []);
 
   return (
