@@ -1,8 +1,8 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 @import "animate.css";
-
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 * {
@@ -10,20 +10,21 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  overflow-x: none !important;
+  /* Removed invalid overflow-x: none */
 }
+
 
 html,
 body {
   scroll-behavior: smooth;
 }
 
+
 .contanier-box {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 0 100px;
-  padding-bottom: 150px;
+  padding: 0 100px 150px 100px;
 }
 
 .contanier-first {
@@ -60,12 +61,12 @@ body {
   line-height: 49px;
 }
 
+
 .paragraph {
   color: #33475b;
   font-size: 18.5px;
   font-style: normal;
   font-weight: 400;
-  line-height: 24px;
   margin-top: 9px;
   line-height: 26px;
 }
@@ -667,10 +668,11 @@ body {
 .incheingh1 {
   height: 535px;
 }
+
 @media screen and (max-width:1024px) {
   .incheingh {
-  height: 680px;
-}
+    height: 680px;
+  }
 }
 
 .incheingh11 {
@@ -78033,10 +78035,15 @@ input::-webkit-inner-spin-button {
   }
 }
 
-@media screen and (max-width: 430px) {
+@media screen and (max-width: 470px) {
   .industries-services-container {
-    display: none;
+  grid-template-columns: repeat(1, 1fr);
   }
+}
+@media screen and (max-width: 430px) {
+  /* .industries-services-container {
+    display: none;
+  } */
   /* .swiper{
     display: block;
   } */

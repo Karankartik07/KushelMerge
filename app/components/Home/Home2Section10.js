@@ -1,9 +1,5 @@
-import "./askques.css"; // Using CSS Modules
-import Image from "next/image"; // Import Next.js Image component
-import { Splide, SplideSlide } from "@splidejs/react-splide";
-import "@splidejs/react-splide/css";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay } from "swiper/modules";
+import Image from "next/image";
+import "./askques.css";
 
 const data = [
   {
@@ -115,24 +111,6 @@ function Home2Section10({ heading, heading1, para }) {
             <IndustryCard key={i} {...d} />
           ))}
         </div>
-        <Swiper
-          modules={[Autoplay]}
-          spaceBetween={20}
-          slidesPerView={1}
-          centeredSlides={true}
-          loop={true}
-          autoplay={{
-            delay: 3000,
-            disableOnInteraction: false,
-          }}
-          className="mobile-industries-container extraclasHide"
-        >
-          {data.map((d, i) => (
-            <SwiperSlide key={i}>
-              <IndustryCard {...d} />
-            </SwiperSlide>
-          ))}
-        </Swiper>
       </div>
     </section>
   );

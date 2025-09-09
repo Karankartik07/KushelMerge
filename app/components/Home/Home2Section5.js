@@ -37,11 +37,11 @@ function Home2Section5() {
             </p>
           </div>
 
-          <Link href="/contact-us">
-            <button name="connect">
-              <span>Let's connect</span>
-            </button>
-          </Link>
+         <a href="/contact-us">
+                  <div className="indus-button-group">
+                    <button type="button">Let's Connect</button>
+                  </div>
+                </a>
         </div>
 
         <div

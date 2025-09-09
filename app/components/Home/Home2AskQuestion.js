@@ -33,11 +33,6 @@ const FaqData = [
     answer:
       "Absolutely. We specialize in creating bespoke solutions tailored to your specific business requirements and goals.",
   },
-  {
-    question: "How do you ensure the quality of your work?",
-    answer:
-      "Our team follows rigorous quality assurance processes, including comprehensive testing and user feedback, to ensure that our solutions meet the highest standards of performance and reliability.",
-  },
 ];
 
 const FAQ = () => {
@@ -59,7 +54,15 @@ const FAQ = () => {
                 {openIndex === i ? "−" : "+"}
               </button>
             </div>
-            <div className="faq-answer" style={{ display: openIndex === i ? 'block' : 'none' }}>{item.answer}</div>
+            <div
+              className={`faq-answer overflow-hidden transition-all duration-500 ease-in-out`}
+              style={{
+                maxHeight: openIndex === i ? "500px" : "0px",
+                opacity: openIndex === i ? 1 : 0,
+              }}
+            >
+              {item.answer}
+            </div>
           </div>
         ))}
       </div>
