@@ -6,20 +6,22 @@ import "lenis/dist/lenis.css";
 import Image from "next/image";
 import Script from "next/script";
 import { useEffect } from "react";
-import Footer from "./COMMON/Footer";
+import dynamic from "next/dynamic";
 import Navbar from "./COMMON/Navbar";
-import Home2AskQuestion from "./components/Home/Home2AskQuestion";
-import Home2Section10 from "./components/Home/Home2Section10";
-import Home2Section5 from "./components/Home/Home2Section5";
-import Home2Testimonial from "./components/Home/Home2Testimonial";
-import HomeCardSection from "./components/Home/HomeCardSection";
-import HomeForm from "./components/Home/HomeForm";
 import HomeNewBanner from "./components/Home/HomeNewBanner";
-import HomeSecCard from "./components/Home/HomeSecCard";
-import Homeslidernew from "./components/Home/HomeSliderNew";
 import HomeTech from "./components/Home/HomeTech";
-import PopUp from "./components/Home/PopUp/PopUp";
-import CompaniesSlider from "./components/Home/slider/CompaniesSlider";
+import Homeslidernew from "./components/Home/HomeSliderNew";
+
+const Footer = dynamic(() => import("./COMMON/Footer"));
+const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"));
+const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"));
+const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"));
+const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"));
+const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"));
+const HomeForm = dynamic(() => import("./components/Home/HomeForm"));
+const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"));
+const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"));
+const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"));
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";

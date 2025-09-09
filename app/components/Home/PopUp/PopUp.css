@@ -687,8 +687,8 @@ input::-webkit-inner-spin-button {
 
 @media only screen and (max-width:600px) {
   .cross-icon {
-    right: -8px;
-    top: -48px;
+    right: -8px !important;
+    top: -48px !important;
   }
 }
 
