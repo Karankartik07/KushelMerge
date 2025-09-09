@@ -60,6 +60,7 @@
 .growth-story-image {
   width: 580px;
   border-radius: 10px;
+  height: auto;
 }
 
 .growth-story-text {
@@ -119,6 +120,7 @@
   .growth-story-image {
     width: 100%;
     max-width: 500px;
+    height: auto;
   }
 
   .growth-story-text {

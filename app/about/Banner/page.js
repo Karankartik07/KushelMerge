@@ -1,12 +1,8 @@
 "use client"
-import React from 'react'
-import { FaArrowRight } from "react-icons/fa";
-import './Banner.css'
-import Link from 'next/link';
-import '../../components/Home/HomeNewBanner.css'
-import { FaArrowRightLong } from 'react-icons/fa6';
-import { Router } from 'react-router-dom';
 import { useRouter } from 'next/navigation';
+import { FaArrowRightLong } from 'react-icons/fa6';
+import '../../components/Home/HomeNewBanner.css';
+import './Banner.css';
 
 const Banner = () => {
     const router = useRouter();
@@ -34,9 +30,7 @@ const Banner = () => {
                                 eCommerce development and data-driven marketing strategies. With us, you can rest assured that you
                                 will gain a superior competitive edge in this fast-paced world.</p>
                         </div>
-                        {/* <div className='Kushabouparbtn'>
-                            <Link href="/contact-us"> <button>Get in touch <FaArrowRight/></button></Link>
-                        </div> */}
+                       
                         <div className='flex-new-banner-btns'>
 
                             <button onClick={scrollToForm} className='new-banner-btn colored'>Talk to a Consultant</button>
