@@ -162,6 +162,7 @@
 
 /* ======= Mobile View - Enable Swiper Slider ======= */
 @media (max-width: 768px) {
+
   .tech-section {
     padding: 45px 30px;
     height: auto;
@@ -182,10 +183,6 @@
     margin-top:10px;
   }
 
-  /* Desktop grid hide (only for mobile) */
-  .containers {
-    display: none;
-  }
 
 
   .swiper-container {
@@ -221,7 +218,12 @@
     display: none;
   }
 }
-
+@media (max-width: 625px) {
+  .containers {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
 #swiperss>.swiper-wrapper>.swiper-slide {
   display: block !important;
 }
@@ -231,7 +233,12 @@
   width: 207px !important;
 
 }
-
+@media (max-width: 440px) {
+  .containers {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+  }
+}
 @media screen and (max-width: 430px) {
 
   .swiper{

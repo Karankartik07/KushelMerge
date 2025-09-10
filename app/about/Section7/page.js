@@ -90,6 +90,8 @@ const Section7 = () => {
           <hr className="growthHr" />
           <div className="growth-story-content">
             <img loading='lazy'
+            width="580" 
+  height="326" 
               src={data[activeYear].image}
               alt={data[activeYear].title}
               className="growth-story-image"
