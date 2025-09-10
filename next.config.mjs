@@ -34,19 +34,18 @@ const nextConfig = {
       'swiper',
       'react-slick'
     ],
-    optimizeCss: true,
-    scrollRestoration: true,
-    optimizeServerReact: true,
-    // Enable critical CSS inlining for faster first paint
-    criticalCss: true,
-    turbo: {
-      rules: {
-        '*.svg': {
-          loaders: ['@svgr/webpack'],
-          as: '*.js',
-        },
-      },
-    },
+    // Temporarily disable problematic features
+    // optimizeCss: true,
+    // scrollRestoration: true,
+    // optimizeServerReact: true,
+    // turbo: {
+    //   rules: {
+    //     '*.svg': {
+    //       loaders: ['@svgr/webpack'],
+    //       as: '*.js',
+    //     },
+    //   },
+    // },
   },
 
   // Webpack optimization for production
