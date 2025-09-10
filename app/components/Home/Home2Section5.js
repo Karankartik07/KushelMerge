@@ -26,7 +26,7 @@ function Home2Section5() {
         <div className="s5cont">
           <div className="s5content">
             <h3 className="primary-heading">
-             We Build with the Best to Ensure Your Success 
+             We Build with the Best to Ensure Your Success
             </h3>
             <p className='secondary-heading'>
               Our expert minds at Kushel Digi leverage top-tier technologies to
@@ -36,11 +36,7 @@ function Home2Section5() {
               CMS, and object modeling.
             </p>
           </div>
-          <Link href="/contact-us">   
-            <button name="connect">
-              <span>Let's connect</span>
-            </button>
-          </Link>
+
          <a href="/contact-us">
                   <div className="indus-button-group">
                     <button type="button">Let's Connect</button>
