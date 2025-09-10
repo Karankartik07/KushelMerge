@@ -9,9 +9,129 @@
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  swcMinify: true,
+  // Advanced optimization settings
+  compress: true,
+  poweredByHeader: false,
+  generateEtags: false,
+  
+  // Image optimization
   images: {
     domains: ["res.cloudinary.com"],
+    formats: ['image/webp', 'image/avif'],
+    minimumCacheTTL: 31536000,
+    dangerouslyAllowSVG: true,
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+  },
+
+  // Experimental features for better performance
+  experimental: {
+    optimizePackageImports: [
+      'react-icons',
+      'framer-motion', 
+      'gsap',
+      'swiper',
+      'react-slick'
+    ],
+    optimizeCss: true,
+    scrollRestoration: true,
+    optimizeServerReact: true,
+    // Enable critical CSS inlining for faster first paint
+    criticalCss: true,
+    turbo: {
+      rules: {
+        '*.svg': {
+          loaders: ['@svgr/webpack'],
+          as: '*.js',
+        },
+      },
+    },
+  },
+
+  // Webpack optimization for production
+  webpack: (config, { dev, isServer }) => {
+    if (!dev && !isServer) {
+      // Advanced code splitting
+      config.optimization.splitChunks = {
+        chunks: 'all',
+        maxInitialRequests: 30,
+        maxAsyncRequests: 30,
+        minSize: 10000,
+        maxSize: 200000,
+        cacheGroups: {
+          // Mobile-specific chunks
+          mobile: {
+            test: /[\\/]node_modules[\\/](swiper|react-slick)[\\/]/,
+            name: 'mobile',
+            chunks: 'all',
+            priority: 20,
+            maxSize: 100000,
+          },
+          // React ecosystem - highest priority for critical components
+          react: {
+            test: /[\\/]node_modules[\\/](react|react-dom)[\\/]/,
+            name: 'react',
+            chunks: 'all',
+            priority: 40,
+            maxSize: 150000,
+          },
+          // Critical components - load first
+          critical: {
+            test: /[\\/]app[\\/](COMMON|components[\\/]Home[\\/](HomeNewBanner|HomeTech))[\\/]/,
+            name: 'critical',
+            chunks: 'all',
+            priority: 35,
+            maxSize: 100000,
+          },
+          // Icons and UI libraries
+          icons: {
+            test: /[\\/]node_modules[\\/](react-icons|@heroicons)[\\/]/,
+            name: 'icons',
+            chunks: 'all',
+            priority: 25,
+            maxSize: 50000,
+          },
+          // Animation libraries
+          animations: {
+            test: /[\\/]node_modules[\\/](framer-motion|gsap|lenis)[\\/]/,
+            name: 'animations',
+            chunks: 'all',
+            priority: 15,
+            maxSize: 100000,
+          },
+          // Vendor libraries
+          vendor: {
+            test: /[\\/]node_modules[\\/]/,
+            name: 'vendors',
+            chunks: 'all',
+            priority: 10,
+            maxSize: 200000,
+          },
+          // Common chunks
+          common: {
+            name: 'common',
+            minChunks: 2,
+            chunks: 'all',
+            priority: 5,
+            maxSize: 100000,
+          },
+        },
+      };
+
+      // Tree shaking optimizations
+      config.optimization.usedExports = true;
+      config.optimization.sideEffects = false;
+      config.optimization.concatenateModules = true;
+      
+      // CSS optimization
+      config.optimization.minimize = true;
+      
+      // Module concatenation for better performance
+      config.optimization.concatenateModules = true;
+    }
+
+    return config;
   },
 
   async redirects() {

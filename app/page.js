@@ -6,10 +6,23 @@ import Image from "next/image";
 import Script from "next/script";
 import { useEffect } from "react";
 import dynamic from "next/dynamic";
-const Navbar = dynamic(() => import("./COMMON/Navbar"), { ssr: false });
-const HomeNewBanner = dynamic(() => import("./components/Home/HomeNewBanner"), { ssr: false });
-const HomeTech = dynamic(() => import("./components/Home/HomeTech"), { ssr: false });
-const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), { ssr: false });
+// Critical above-the-fold components - load with SSR for faster initial render
+const Navbar = dynamic(() => import("./COMMON/Navbar"), { 
+  ssr: true,
+  loading: () => <div className="h-16 bg-white"></div>
+});
+const HomeNewBanner = dynamic(() => import("./components/Home/HomeNewBanner"), { 
+  ssr: true,
+  loading: () => <div className="h-96 bg-gray-100 animate-pulse"></div>
+});
+const HomeTech = dynamic(() => import("./components/Home/HomeTech"), { 
+  ssr: true,
+  loading: () => <div className="h-32 bg-gray-50 animate-pulse"></div>
+});
+const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), { 
+  ssr: true,
+  loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>
+});
 
 const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false });
 const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"), { ssr: false });
@@ -73,8 +86,8 @@ const callHandler = () => {
       }
     };
 
-    // Initialize Lenis after a short delay
-    const timer = setTimeout(initLenis, 100);
+    // Initialize Lenis after page is fully loaded to not block initial render
+    const timer = setTimeout(initLenis, 1000);
     
     return () => {
       clearTimeout(timer);

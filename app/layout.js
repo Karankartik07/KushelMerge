@@ -253,6 +253,12 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        
+        {/* Critical Resource Preloading for First Section */}
+        <link rel="preload" href="/app/COMMON/Navbar/Navbar.js" as="script" />
+        <link rel="preload" href="/app/components/Home/HomeNewBanner/HomeNewBanner.jsx" as="script" />
+        <link rel="preload" href="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230407/whatsapp_ztk2oe.png" as="image" />
+        <link rel="preload" href="https://res.cloudinary.com/dbpqjxox7/image/upload/v1738230446/telephone_wnquao.png" as="image" />
 
         {/* Favicon */}
         <link rel="icon" href="/favicon.ico" />
