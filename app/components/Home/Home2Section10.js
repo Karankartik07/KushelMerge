@@ -1,25 +1,34 @@
-import Image from "next/image";
-import "./askques.css";
+import "./askques.css"; // Using CSS Modules
+import Image from "next/image"; // Import Next.js Image component
+import { Splide, SplideSlide } from "@splidejs/react-splide";
+import "@splidejs/react-splide/css";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay } from "swiper/modules";
+import { useEffect, useState } from "react";
 
 const data = [
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229461/s10item1_ridh3n.webp",
     title: "E-commerce",
     desc: "We deliver custom-built eCommerce solutions tailored for performance and growth.",
     alt: "ecommerce website product detail page icon",
   },
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229525/hospital1_lui9s4.webp",
     title: "Hospitality",
     desc: "Our hospitality tech solutions come with seamless, personalized guest journeys.",
     alt: "ecommerce website development for Hospitality industry",
   },
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229568/real1_haeopa.webp",
     title: "Real Estate",
     desc: "Explore our real estate platforms that accelerate property deals and virtual experiences.",
     alt: "Real estate ecommerce website development project image",
   },
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229590/healthcare_j4bcto.webp",
     title: "Healthcare",
@@ -77,6 +86,8 @@ const data = [
 ];
 
 function IndustryCard({ img, alt, title, desc }) {
+
+
   return (
     <div className="industries-services">
       <Image
@@ -98,6 +109,26 @@ function IndustryCard({ img, alt, title, desc }) {
 }
 
 function Home2Section10({ heading, heading1, para }) {
+
+  
+  const [showSlider, setShowSlider] = useState(true);
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth <= 480) {
+        setShowSlider(false);
+      } else {
+        setShowSlider(true);
+      }
+    };
+
+    // run once on mount
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   return (
     <section className="h2s10wrap">
       <div className="h2s10cont">
@@ -106,11 +137,33 @@ function Home2Section10({ heading, heading1, para }) {
           <h3>{heading1}</h3>
           <p className="secondary-heading">{para}</p>
         </div>
-        <div className="industries-services-container">
+        {
+          showSlider && <div className="industries-services-container">
+            {data.map((d, i) => (
+              <IndustryCard key={i} {...d} />
+            ))}
+          </div>
+        }
+        {
+          !showSlider && <Swiper
+          modules={[Autoplay]}
+          spaceBetween={20}
+          slidesPerView={1}
+          centeredSlides={true}
+          loop={true}
+          autoplay={{
+            delay: 3000,
+            disableOnInteraction: false,
+          }}
+          className="mobile-industries-container extraclasHide"
+        >
           {data.map((d, i) => (
-            <IndustryCard key={i} {...d} />
+            <SwiperSlide key={i}>
+              <IndustryCard {...d} />
+            </SwiperSlide>
           ))}
-        </div>
+        </Swiper>
+        }
       </div>
     </section>
   );
