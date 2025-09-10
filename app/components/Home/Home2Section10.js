@@ -4,6 +4,7 @@ import { Splide, SplideSlide } from "@splidejs/react-splide";
 import "@splidejs/react-splide/css";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
+import { useEffect, useState } from "react";
 
 const data = [
 
@@ -27,7 +28,7 @@ const data = [
     desc: "Explore our real estate platforms that accelerate property deals and virtual experiences.",
     alt: "Real estate ecommerce website development project image",
   },
-  
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229590/healthcare_j4bcto.webp",
     title: "Healthcare",
@@ -85,6 +86,8 @@ const data = [
 ];
 
 function IndustryCard({ img, alt, title, desc }) {
+
+
   return (
     <div className="industries-services">
       <Image
@@ -106,6 +109,26 @@ function IndustryCard({ img, alt, title, desc }) {
 }
 
 function Home2Section10({ heading, heading1, para }) {
+
+  
+  const [showSlider, setShowSlider] = useState(true);
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth <= 480) {
+        setShowSlider(false);
+      } else {
+        setShowSlider(true);
+      }
+    };
+
+    // run once on mount
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   return (
     <section className="h2s10wrap">
       <div className="h2s10cont">
@@ -114,12 +137,15 @@ function Home2Section10({ heading, heading1, para }) {
           <h3>{heading1}</h3>
           <p className="secondary-heading">{para}</p>
         </div>
-        <div className="industries-services-container">
-          {data.map((d, i) => (
-            <IndustryCard key={i} {...d} />
-          ))}
-        </div>
-        <Swiper
+        {
+          showSlider && <div className="industries-services-container">
+            {data.map((d, i) => (
+              <IndustryCard key={i} {...d} />
+            ))}
+          </div>
+        }
+        {
+          !showSlider && <Swiper
           modules={[Autoplay]}
           spaceBetween={20}
           slidesPerView={1}
@@ -137,6 +163,7 @@ function Home2Section10({ heading, heading1, para }) {
             </SwiperSlide>
           ))}
         </Swiper>
+        }
       </div>
     </section>
   );

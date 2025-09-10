@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
@@ -67,6 +67,25 @@ const partners = [
 // };
 
 const Our = () => {
+
+  const [showSlider, setShowSlider] = useState(true);
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth <= 480) {
+        setShowSlider(false); 
+      } else {
+        setShowSlider(true); 
+      }
+    };
+
+    // run once on mount
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   useEffect(() => {
     const handleHashChange = () => {
       const section = document.getElementById("form-section");
@@ -96,7 +115,8 @@ const Our = () => {
         </p>
       </div>
       {/* Desktop Grid */}
-      <div className="containers">
+      {
+        showSlider && <div className="containers" >
         {partners.map((partner, index) => (
           <div className="card-1" key={index}>
             <Image
@@ -120,8 +140,10 @@ const Our = () => {
           </div>
         ))}
       </div>
+      }
       {/* Swiper Slider (Only Mobile) */}
-      <Swiper
+      {
+        !showSlider && <Swiper
         slidesPerView={1}
         spaceBetween={10}
         loop={true}
@@ -129,7 +151,6 @@ const Our = () => {
         pagination={{ clickable: true }}
         modules={[Pagination, Autoplay]}
         className="swiper-container "
-        style={{ display: "none" }}
       >
         {partners.map((partner, index) => (
           <SwiperSlide key={index}>
@@ -156,6 +177,7 @@ const Our = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+      }
     </section>
   );
 };

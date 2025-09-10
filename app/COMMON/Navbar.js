@@ -246,7 +246,7 @@ const data = [
         subpart: [
           {
             title: "North Carolina",
-            navigate: "/carolina",
+            navigate: "/north-carolina",
           },
           {
             title: "Raleigh",
