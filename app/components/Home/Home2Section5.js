@@ -37,7 +37,7 @@ function Home2Section5() {
             </p>
           </div>
 
-          <Link href="/contact-us">
+          <Link href="/contact-us">   
             <button name="connect">
               <span>Let's connect</span>
             </button>
