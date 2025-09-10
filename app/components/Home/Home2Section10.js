@@ -6,24 +6,28 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 
 const data = [
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229461/s10item1_ridh3n.webp",
     title: "E-commerce",
     desc: "We deliver custom-built eCommerce solutions tailored for performance and growth.",
     alt: "ecommerce website product detail page icon",
   },
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229525/hospital1_lui9s4.webp",
     title: "Hospitality",
     desc: "Our hospitality tech solutions come with seamless, personalized guest journeys.",
     alt: "ecommerce website development for Hospitality industry",
   },
+
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229568/real1_haeopa.webp",
     title: "Real Estate",
     desc: "Explore our real estate platforms that accelerate property deals and virtual experiences.",
     alt: "Real estate ecommerce website development project image",
   },
+  
   {
     img: "https://res.cloudinary.com/dbpqjxox7/image/upload/v1738229590/healthcare_j4bcto.webp",
     title: "Healthcare",
