@@ -2,14 +2,14 @@ import RaleighComponent from "./RaleighComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/abu-dhabi",
+    canonical: "/raleigh",
   },
-  title: " Website Development Company In Abu Dhabi, UAE | Kushel Digi ",
-  description: "As a top website development company in Abu Dhabi, UAE, Kushel Digi offers creative, SEO-ready, and scalable websites designed to grow your digital presence.",
+  title: " Trusted Web Development Company in Raleigh for Businesses",
+  description: "Kushel Digi Solutions is a trusted web development company in Raleigh for businesses, creating modern, result-driven websites that boost growth.",
   openGraph: {
-      title: "Website Development Company In Abu Dhabi, UAE | Kushel Digi ",
-  description: "As a top website development company in Abu Dhabi, UAE, Kushel Digi offers creative, SEO-ready, and scalable websites designed to grow your digital presence.",
-    url: "https://www.kusheldigi.com/abu-dhabi",
+      title: "Trusted Web Development Company in Raleigh for Businesses",
+  description: "Kushel Digi Solutions is a trusted web development company in Raleigh for businesses, creating modern, result-driven websites that boost growth.",
+    url: "https://www.kusheldigi.com/raleigh",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",

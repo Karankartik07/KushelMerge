@@ -241,7 +241,7 @@ const data = [
         ],
       },
       {
-        title: "North America",
+        title: "USA",
         // navigate: "/",
         subpart: [
           {
@@ -874,7 +874,7 @@ const Navbar = () => {
                                     src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1757417157/united-states-of-america_lmrh4o.png"
                                     alt="UAE_Flag"
                                   />{" "}
-                                  <strong className="ext-dummy">North America</strong>
+                                  <strong className="ext-dummy">USA</strong>
                                 </div>
                               </div>
                               <div className="loc-left">

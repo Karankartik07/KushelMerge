@@ -3,14 +3,14 @@ import CarolinaWebComponent from "./CarolinaWebComponent";
 export const metadata = {
   metadataBase: new URL("https://www.kusheldigi.com"),
   alternates: {
-    canonical: "/abu-dhabi/web-development-company-in-abu-dhabi",
+    canonical: "/north-carolina/web-development-company-in-north-carolina",
   },
-  title: "Web Development Company In Abu Dhabi | Kushel Digi  ",
-  description: "Kushel Digi is a trusted web development company in Abu Dhabi. We design user-friendly, SEO-ready websites that help your business grow online",
+  title: "Get Best Web Development Company in North Carolina ",
+  description: "Need a web development company in North Carolina that not just hands over a site but delivers results? You've just landed in the perfect place. At Kushel Digi Solutions.",
   openGraph: {
-      title: "Web Development Company In Abu Dhabi | Kushel Digi  ",
-  description: "Kushel Digi is a trusted web development company in Abu Dhabi. We design user-friendly, SEO-ready websites that help your business grow online",
-    url: "https://www.kusheldigi.com/abu-dhabi/web-development-company-in-abu-dhabi",
+      title: "Get Best Web Development Company in North Carolina",
+  description: "Need a web development company in North Carolina that not just hands over a site but delivers results? You've just landed in the perfect place. At Kushel Digi Solutions.",
+    url: "https://www.kusheldigi.com/north-carolina/web-development-company-in-north-carolina",
     images: [
       {
         url: "https://res.cloudinary.com/dd9tagtiw/image/upload/v1739012691/logo_zckmvw.png",

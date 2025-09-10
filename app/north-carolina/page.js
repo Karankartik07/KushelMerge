@@ -4,11 +4,11 @@ export const metadata = {
   alternates: {
     canonical: "/north-carolina",
   },
-  title: " Website Development Company In Abu Dhabi, UAE | Kushel Digi ",
-  description: "As a top website development company in Abu Dhabi, UAE, Kushel Digi offers creative, SEO-ready, and scalable websites designed to grow your digital presence.",
+  title: " Top Web Development Company in North Carolina | Kushel Digi ",
+  description: "Your business deserves results, not just a website. Kushel Digi Solutions is the trusted web development company in North Carolina to bring your vision alive.",
   openGraph: {
-      title: "Website Development Company In Abu Dhabi, UAE | Kushel Digi ",
-  description: "As a top website development company in Abu Dhabi, UAE, Kushel Digi offers creative, SEO-ready, and scalable websites designed to grow your digital presence.",
+      title: "Top Web Development Company in North Carolina | Kushel Digi",
+  description: "Your business deserves results, not just a website. Kushel Digi Solutions is the trusted web development company in North Carolina to bring your vision alive.",
     url: "https://www.kusheldigi.com/north-carolina",
     images: [
       {
