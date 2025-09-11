@@ -24,16 +24,16 @@ const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), {
   loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>
 });
 
-const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false });
-const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"), { ssr: false });
-const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"), { ssr: false });
-const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"), { ssr: false });
-const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"), { ssr: false });
-const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"), { ssr: false });
-const HomeForm = dynamic(() => import("./components/Home/HomeForm"), { ssr: false });
-const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"), { ssr: false });
-const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"), { ssr: false });
-const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"), { ssr: false });
+const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"), { ssr: false , loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
+const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"), { ssr: false ,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
+const HomeForm = dynamic(() => import("./components/Home/HomeForm"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
+const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"), { ssr: false ,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
+const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";
