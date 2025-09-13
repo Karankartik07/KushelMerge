@@ -75,8 +75,8 @@ export default function Homeslidernew() {
 
   return (
     <section className="services-section">
-      <h2>Real Success, Real Impact</h2>
-      <p>Have a look on our stories of success</p>
+      <h2>Our Services</h2>
+      <p></p>
 
       <div className="services-grid">
         {services.map((service, index) => (

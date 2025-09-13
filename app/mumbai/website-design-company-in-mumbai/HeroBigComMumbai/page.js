@@ -186,7 +186,7 @@ export default function HeroWebMum() {
           right: 10,
           background: "transparent",
           border: "none",
-          fontSize: "2rem",
+          fontSize: "1.5rem",
           cursor: "pointer",
           zIndex: 10,
         }}
@@ -195,8 +195,8 @@ export default function HeroWebMum() {
         <RxCross2 />
       </button>
       <h2 style={{ fontSize: 22, fontWeight: 600, textAlign: "center" }}>
-        Are you ready to start{" "}
-        <span style={{ fontWeight: 700 }}>your project?</span>
+       Take the First Step Toward{" "}
+        <span style={{ fontWeight: 700 }}>your project</span>
       </h2>
       <p
         className="drop"
@@ -246,7 +246,6 @@ export default function HeroWebMum() {
           <span style={{ fontWeight: "bold" }}>(+91)</span>
           <input
             name="phone"
-            
             ref={phoneInputRef}
             onInput={(e) => {
               const digits = e.target.value.replace(/\D/g, "");
@@ -325,7 +324,7 @@ export default function HeroWebMum() {
         >
           {loading ? "Sending..." : "Submit"}
         </button>
-       
+
         <p
           className="terms"
           style={{
@@ -361,28 +360,31 @@ export default function HeroWebMum() {
         <div className="containerN">
           {/* Left Section */}
           <div className="leftN">
-            <h1>Website Design Company in Mumbai</h1>
+            <h1>Design That Builds Trust and Drives Growth</h1>
             <p>
-              A Full-Fledged website design company in Mumbai - Specializing in
-              offering expertly designed websites that resonates with your brand
-              identity to attract your right audience
+              A great website does more than look good — it makes people trust
+              your brand and take action. We create websites that are clean,
+              professional, and built to support your business goals.
             </p>
 
             <ul className="features">
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Expertise in E-commerce, Big-Commerce & Web Development
+                Modern, brand-focused designs that leave a lasting impression
+
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Premium Website Designing Tailored to Your Brand
+             Smooth, responsive experience across devices
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Delivering High-Performance & SEO-Friendly Responsive solutions 
+              	User-friendly layouts that turn visitors into customers
               </li>
             </ul>
 
@@ -418,21 +420,21 @@ export default function HeroWebMum() {
 
             <div className="buttons">
               <Link href={"/contact-us"}>
-                <button className="btnNew blue">Let’s Connect</button>
+                <button className="btnNew blue">Get a Free Consult Today</button>
               </Link>
               <Link
                 href="https://calendly.com/shubham-goq0/sales-discovery-call?month=2025-08&utm_source=Email&utm_medium=email&utm_campaign=Chalendly"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="btnNew white">Book a Call</button>
+                <button className="btnNew white">Schedule a Call</button>
               </Link>
               <button
                 className="btnNewhide blue"
                 onClick={() => setShowModal(true)}
                 // style={{ display: "block" }}
               >
-                Let’s Connect
+                Get a Free Consult Today
               </button>
             </div>
           </div>
@@ -440,7 +442,7 @@ export default function HeroWebMum() {
           {/* Right Section */}
           <div className="rightN">
             <h2>
-              Are you ready to start <span>your project?</span>
+             Take the First Step Toward <span>your project</span>
             </h2>
             <p className="drop">Drop your details below!</p>
 

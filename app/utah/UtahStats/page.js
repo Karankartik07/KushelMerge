@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function UtahStatsService() {
   const stats = [
     {
-      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1755856055/coding_1_ssl8nd.png",
+      icon: "https://res.cloudinary.com/dxlykgx6w/image/upload/v1752566045/Group_1171281752_as3wvy.png",
       // sub: "eCommerce",
       title: "Ecommerce Development Company in Utah",
       discp:
