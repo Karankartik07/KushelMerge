@@ -252,6 +252,14 @@ const data = [
             title: "Raleigh",
             navigate: "/raleigh",
           },
+          {
+            title: "Utah",
+            navigate: "/utah",
+          },
+          {
+            title: "Salt Lake City",
+            navigate: "/salt-lake-city",
+          },
         ],
       },
       {
@@ -878,6 +886,13 @@ const Navbar = () => {
                                 </div>
                               </div>
                               <div className="loc-left">
+                                   <div className="dummy ">
+                                  <Link href="/utah">
+                                    <span className="hover-country-ext">
+                                      Utah
+                                    </span>
+                                  </Link>
+                                </div>
                                  <div className="dummy ">
                                   <Link href="/raleigh">
                                     <span className="hover-country-ext">
@@ -885,6 +900,8 @@ const Navbar = () => {
                                     </span>
                                   </Link>
                                 </div>
+                                
+                                  
                                 <div className="dummy1 ">
                                   <Link href="/north-carolina">
                                     <span className="hover-country-ext">
@@ -892,7 +909,19 @@ const Navbar = () => {
                                     </span>
                                   </Link>
                                 </div>
-                               
+                             
+                                
+                              </div>
+                               <div className="loc-left">
+                                
+                                
+                               <div className="dummy1 ">
+                                  <Link href="/salt-lake-city">
+                                    <span className="hover-country-ext">
+                                      Salt Lake City
+                                    </span>
+                                  </Link>
+                                </div>
                               </div>
                             </div>
                             <div className="">

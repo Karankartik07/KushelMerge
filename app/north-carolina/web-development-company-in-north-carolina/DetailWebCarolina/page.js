@@ -53,12 +53,12 @@ export default function DetailCarolinaWeb() {
   useEffect(() => {
     if (phoneInputRef.current) {
       const iti = intlTelInput(phoneInputRef.current, {
-        initialCountry: "ae",
+        initialCountry: "us",
         geoIpLookup: (callback) => {
           fetch("https://ipapi.co/json")
             .then((res) => res.json())
             .then((data) => callback(data.country_code))
-            .catch(() => callback("ae"));
+            .catch(() => callback("us"));
         },
         utilsScript:
           "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
@@ -104,8 +104,8 @@ export default function DetailCarolinaWeb() {
       return;
     }
 
-    if (phoneDigitsOnly.length !== 9) {
-      toast.error("Phone number must be exactly 9 digits!");
+    if (phoneDigitsOnly.length !== 10) {
+      toast.error("Phone number must be exactly 10 digits!");
       return;
     }
 
@@ -494,11 +494,11 @@ export default function DetailCarolinaWeb() {
               ref={phoneInputRef}
               onInput={(e) => {
                 const digits = e.target.value.replace(/\D/g, "");
-                if (digits.length <= 9) {
+                if (digits.length <= 10) {
                   e.target.value = digits;
                 } else {
-                  e.target.value = digits.slice(0, 9);
-                  toast.error("Only 9 digit phone number allowed!");
+                  e.target.value = digits.slice(0, 10);
+                  toast.error("Only 10 digit phone number allowed!");
                 }
               }}
               required
