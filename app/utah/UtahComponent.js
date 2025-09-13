@@ -6,6 +6,7 @@ import Navbar from "../COMMON/Navbar";
 import Website from "../components/Home/HomeForm";
 import HeroSectionUtah from "./UtahHeroSec/page";
 import UtahStatsService from "./UtahStats/page";
+import { useEffect } from "react";
 
 
 const phoneNumber = "9045301702";
@@ -18,7 +19,12 @@ const callHandler = () => {
   const callUrl = `tel:${phoneNumber}`;
   window.open(callUrl, "_blank");
 };
+
+
 function UtahComponent() {
+    useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
   return (
     <div>
       <div className="ser-main"></div>

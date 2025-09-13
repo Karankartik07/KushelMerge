@@ -186,7 +186,7 @@ export default function HeroEcomMum() {
           right: 10,
           background: "transparent",
           border: "none",
-          fontSize: "2rem",
+          fontSize: "1.5rem",
           cursor: "pointer",
           zIndex: 10,
         }}
@@ -195,8 +195,8 @@ export default function HeroEcomMum() {
         <RxCross2 />
       </button>
       <h2 style={{ fontSize: 22, fontWeight: 600, textAlign: "center" }}>
-        Are you ready to start{" "}
-        <span style={{ fontWeight: 700 }}>your project?</span>
+        Take the First Step Toward{" "}
+        <span style={{ fontWeight: 700 }}>your project</span>
       </h2>
       <p
         className="drop"
@@ -361,30 +361,32 @@ export default function HeroEcomMum() {
           {/* Left Section */}
           <div className="leftN">
             <h1>
-             E-commerce Website Development Company in Mumbai
+            Choosing the Right E-Commerce Platform is Harder Than It Looks
             </h1>
             <p>
-              Expertly building custom Ecommerce website development that
-              elevates your brand and converts visitors into loyal customers.
+              
+Every option—BigCommerce, Shopify, and Magento—comes with hidden trade-offs. The wrong choice can stall your growth, while the right one can future-proof your brand.
+
             </p>
 
             <ul className="features">
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Specialized in Shopify, Magento, WooCommerce & BigCommerce
-                Development
+              	Honest insights into BigCommerce, Shopify & Magento platforms
+
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Tailor-Made eCommerce Solutions Aligned with Your Business Goals
+             Avoid costly rebuilds with the right platform decision
+
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                SEO-Optimized, Mobile-Responsive & High-Performance Online
-                Stores
+              	Future-proof your e-commerce growth with expert guidance
               </li>
             </ul>
 
@@ -420,21 +422,21 @@ export default function HeroEcomMum() {
 
             <div className="buttons">
               <Link href={"/contact-us"}>
-                <button className="btnNew blue">Let’s Connect</button>
+                <button className="btnNew blue">Get a Free Consult Today </button>
               </Link>
               <Link
                 href="https://calendly.com/shubham-goq0/sales-discovery-call?month=2025-08&utm_source=Email&utm_medium=email&utm_campaign=Chalendly"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="btnNew white">Book a Call</button>
+                <button className="btnNew white">Schedule a Call</button>
               </Link>
               <button
                 className="btnNewhide blue"
                 onClick={() => setShowModal(true)}
                 // style={{ display: "block" }}
               >
-                Let’s Connect
+                Get a Free Consult Today 
               </button>
             </div>
           </div>
@@ -442,7 +444,7 @@ export default function HeroEcomMum() {
           {/* Right Section */}
           <div className="rightN">
             <h2>
-              Are you ready to start <span>your project?</span>
+             Take the First Step Toward <span>your project</span>
             </h2>
             <p className="drop">Drop your details below!</p>
 

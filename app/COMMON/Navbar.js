@@ -331,7 +331,7 @@ const Navbar = () => {
       <header>
         <nav>
           <div id="foou">
-            <div id="header1" className="overflow-auto w-full">
+            {/* <div id="header1" className="overflow-auto w-full">
               <div className="header1-main">
                 <header className="header main-header-new">
                   <div className="first-header">
@@ -467,7 +467,7 @@ const Navbar = () => {
                   </div>
                 </header>
               </div>
-            </div>
+            </div> */}
 
             <div id="hand" className="navigation">
               <div className="navigation1-main">

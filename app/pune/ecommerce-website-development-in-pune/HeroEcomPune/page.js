@@ -186,7 +186,7 @@ export default function HeroEcomPune() {
           right: 10,
           background: "transparent",
           border: "none",
-          fontSize: "2rem",
+          fontSize: "1.5rem",
           cursor: "pointer",
           zIndex: 10,
         }}
@@ -195,8 +195,8 @@ export default function HeroEcomPune() {
         <RxCross2 />
       </button>
       <h2 style={{ fontSize: 22, fontWeight: 600, textAlign: "center" }}>
-        Are you ready to start{" "}
-        <span style={{ fontWeight: 700 }}>your project?</span>
+        Take the First Step Toward{" "}
+        <span style={{ fontWeight: 700 }}>your project</span>
       </h2>
       <p
         className="drop"
@@ -246,7 +246,6 @@ export default function HeroEcomPune() {
           <span style={{ fontWeight: "bold" }}>(+91)</span>
           <input
             name="phone"
-            
             ref={phoneInputRef}
             onInput={(e) => {
               const digits = e.target.value.replace(/\D/g, "");
@@ -325,7 +324,7 @@ export default function HeroEcomPune() {
         >
           {loading ? "Sending..." : "Submit"}
         </button>
-       
+
         <p
           className="terms"
           style={{
@@ -361,29 +360,29 @@ export default function HeroEcomPune() {
         <div className="containerN">
           {/* Left Section */}
           <div className="leftN">
-            <h1>Ecommerce Website Development in Pune</h1>
+            <h1>Crafting Websites That Inspire Trust and Action</h1>
             <p>
-              Creating strong digital storefronts that reflect your brand and increase customer interactions.
+              Your website should do more than just look appealing — it should
+              inspire confidence, guide visitors smoothly, and help your
+              business grow. We design websites that combine creativity with
+              strategy to deliver real results.
             </p>
 
             <ul className="features">
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-                Proficiency with Magento, Shopify, WooCommerce and BigCommerce Platforms
-
-
+                Tailored designs that truly represent your brand
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-             Planned, Customizable, Enterprise Solutions that fit your Business Aims
-
+                Seamless, responsive experience on every device
               </li>
               <li className="feat-icon">
                 {" "}
                 <img src="https://res.cloudinary.com/dxlykgx6w/image/upload/v1756447593/next_1_fmsl3r.png" />{" "}
-               Speed, Mobile Usability and Search Engine Visibility Optimized
+                Intuitive layouts that turn visitors into loyal customers
               </li>
             </ul>
 
@@ -419,21 +418,24 @@ export default function HeroEcomPune() {
 
             <div className="buttons">
               <Link href={"/contact-us"}>
-                <button className="btnNew blue">Let’s Connect</button>
+                <button className="btnNew blue">
+                  {" "}
+                  Get a Free Consult Today
+                </button>
               </Link>
               <Link
                 href="https://calendly.com/shubham-goq0/sales-discovery-call?month=2025-08&utm_source=Email&utm_medium=email&utm_campaign=Chalendly"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="btnNew white">Book a Call</button>
+                <button className="btnNew white">Schedule a Call</button>
               </Link>
               <button
                 className="btnNewhide blue"
                 onClick={() => setShowModal(true)}
                 // style={{ display: "block" }}
               >
-                Let’s Connect
+                Get a Free Consult Today
               </button>
             </div>
           </div>
@@ -441,7 +443,7 @@ export default function HeroEcomPune() {
           {/* Right Section */}
           <div className="rightN">
             <h2>
-              Are you ready to start <span>your project?</span>
+              Take the First Step Toward <span>your project</span>
             </h2>
             <p className="drop">Drop your details below!</p>
 

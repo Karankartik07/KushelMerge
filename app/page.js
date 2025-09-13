@@ -1,52 +1,70 @@
 // app/page.js (Simplified version to work with layout.js)
 
-
 "use client";
 import Image from "next/image";
 import Script from "next/script";
 import { useEffect } from "react";
 import dynamic from "next/dynamic";
 // Critical above-the-fold components - load with SSR for faster initial render
-const Navbar = dynamic(() => import("./COMMON/Navbar"), { 
+const Navbar = dynamic(() => import("./COMMON/Navbar"), {
   ssr: true,
-  loading: () => <div className="h-16 bg-white"></div>
 });
-const HomeNewBanner = dynamic(() => import("./components/Home/HomeNewBanner"), { 
+const HomeNewBanner = dynamic(() => import("./components/Home/HomeNewBanner"), {
   ssr: true,
-  loading: () => <div className="h-96 bg-gray-100 animate-pulse"></div>
 });
-const HomeTech = dynamic(() => import("./components/Home/HomeTech"), { 
+const HomeTech = dynamic(() => import("./components/Home/HomeTech"), {
   ssr: true,
-  loading: () => <div className="h-32 bg-gray-50 animate-pulse"></div>
 });
-const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), { 
+const Homeslidernew = dynamic(() => import("./components/Home/HomeSliderNew"), {
   ssr: true,
-  loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>
 });
 
-const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const Home2AskQuestion = dynamic(() => import("./components/Home/Home2AskQuestion"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const Home2Section10 = dynamic(() => import("./components/Home/Home2Section10"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const Home2Testimonial = dynamic(() => import("./components/Home/Home2Testimonial"), { ssr: false , loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
-const HomeCardSection = dynamic(() => import("./components/Home/HomeCardSection"), { ssr: false ,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
-const HomeForm = dynamic(() => import("./components/Home/HomeForm"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div> });
-const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"), { ssr: false ,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
-const CompaniesSlider = dynamic(() => import("./components/Home/slider/CompaniesSlider"), { ssr: false,loading: () => <div className="h-64 bg-gray-100 animate-pulse"></div>});
+const Footer = dynamic(() => import("./COMMON/Footer"), { ssr: false });
+const Home2AskQuestion = dynamic(
+  () => import("./components/Home/Home2AskQuestion"),
+  { ssr: false }
+);
+const Home2Section10 = dynamic(
+  () => import("./components/Home/Home2Section10"),
+  { ssr: false }
+);
+const Home2Section5 = dynamic(() => import("./components/Home/Home2Section5"), {
+  ssr: false,
+});
+const Home2Testimonial = dynamic(
+  () => import("./components/Home/Home2Testimonial"),
+  { ssr: false }
+);
+const HomeCardSection = dynamic(
+  () => import("./components/Home/HomeCardSection"),
+  { ssr: false }
+);
+const HomeForm = dynamic(() => import("./components/Home/HomeForm"), {
+  ssr: false,
+});
+const HomeSecCard = dynamic(() => import("./components/Home/HomeSecCard"), {
+  ssr: false,
+});
+const PopUp = dynamic(() => import("./components/Home/PopUp/PopUp"), {
+  ssr: false,
+});
+const CompaniesSlider = dynamic(
+  () => import("./components/Home/slider/CompaniesSlider"),
+  { ssr: false }
+);
 
 const HomePage = ({ props }) => {
   const phoneNumber = "9045301702";
 
-const whatAppHandler = () => {
-  const whatsappUrl = `https://wa.me/${phoneNumber}`;
-  window.open(whatsappUrl, "_blank");
-};
+  const whatAppHandler = () => {
+    const whatsappUrl = `https://wa.me/${phoneNumber}`;
+    window.open(whatsappUrl, "_blank");
+  };
 
-const callHandler = () => {
-  const callUrl = `tel:${phoneNumber}`;
-  window.open(callUrl, "_blank");
-};
+  const callHandler = () => {
+    const callUrl = `tel:${phoneNumber}`;
+    window.open(callUrl, "_blank");
+  };
 
   useEffect(() => {
     // Dynamically load Lenis for smooth scrolling
@@ -54,15 +72,15 @@ const callHandler = () => {
       try {
         const LenisModule = await import("lenis");
         const Lenis = LenisModule.default;
-        
+
         // Import CSS dynamically
         await import("lenis/dist/lenis.css");
-        
+
         const lenis = new Lenis({
           duration: 1.2,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          direction: 'vertical',
-          gestureDirection: 'vertical',
+          direction: "vertical",
+          gestureDirection: "vertical",
           smooth: true,
           mouseMultiplier: 1,
           smoothTouch: false,
@@ -82,13 +100,13 @@ const callHandler = () => {
           lenis.destroy();
         };
       } catch (error) {
-        console.warn('Failed to load Lenis:', error);
+        console.warn("Failed to load Lenis:", error);
       }
     };
 
     // Initialize Lenis after page is fully loaded to not block initial render
     const timer = setTimeout(initLenis, 1000);
-    
+
     return () => {
       clearTimeout(timer);
     };

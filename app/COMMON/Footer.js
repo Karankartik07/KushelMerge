@@ -167,14 +167,14 @@ const Footer = () => {
                       <h5>info@kusheldigi.com</h5>
                     </a>
 
-                    <p className="flex foot140 items-center marginnn">Mobile:</p>
+                    {/* <p className="flex foot140 items-center marginnn">Mobile:</p>
 
                     <a href="tel:+91 9045301702 " className="flex foot140 items-center">
                       <h5>+91 9045301702</h5>
                     </a>
                     <a href="tel:+1-585-566-2070 " className="flex foot140 items-center">
                       <h5>+1-585-566-2070</h5>
-                    </a>
+                    </a> */}
                   </div>
                 </div>
               </div>
@@ -303,21 +303,21 @@ const Footer = () => {
                     <h5>info@kusheldigi.com</h5>
                   </a>
 
-                  <p className="flex foot140 items-center marginnn">Mobile:</p>
+                  {/* <p className="flex foot140 items-center marginnn">Mobile:</p>
 
                   <a href="tel:+91 9045301702 " className="flex foot140 items-center">
                     <h5>+91 9045301702</h5>
                   </a>
                   <a href="tel:+1-585-566-2070 " className="flex foot140 items-center">
                     <h5>+1-585-566-2070</h5>
-                  </a>
+                  </a> */}
                 </div>
               </div>
 
               {/* Address & Map (unchanged UI; iframe lazily loaded for perf) */}
               <div className="foot14 footer144">
                 <div className="footer144-fle">
-                  <div className="footer144-flex">
+                  {/* <div className="footer144-flex">
                     <h5> Address</h5>
                     <div className="foot10">
                       <div className="flex foot140 items-center mt-2 foot-para">
@@ -327,15 +327,15 @@ const Footer = () => {
                         </p>
                       </div>
                     </div>
-                  </div>
-                  <div className="footer-map">
+                  </div> */}
+                  {/* <div className="footer-map">
                     <iframe
                       title="myframe"
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"
                       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.3954123429044!2d77.3860107742401!3d28.617908984746908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce49f5d8cdc4b%3A0xedb207949cd07d2b!2sKushel%20Digi%20Solutions%20-%20Web%20Design%20Company%20Noida%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sin!4v1681368789327!5m2!1sen!2sin"
                     ></iframe>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>

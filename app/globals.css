@@ -23035,7 +23035,7 @@ input[type="number"] {
 }
 
 .home-main {
-  padding-top: 8.8rem;
+  padding-top: 5.8rem;
 }
 
 .newAbout {
@@ -23801,7 +23801,7 @@ input[type="number"] {
   width: 100%;
   background: #fff;
   z-index: 113;
-  top: 43px;
+  top: 0;
 }
 
 .sotal-group {
@@ -27694,7 +27694,7 @@ form button {
 }
 
 .ser-main {
-  padding-top: 9rem;
+  padding-top: 6rem;
   position: relative;
   max-width: 1720px;
   margin: auto;
@@ -49672,7 +49672,7 @@ option {
 }
 
 #hemesh-services {
-  padding: 140px 0 0 0px !important;
+  padding: 100px 0 0 0px !important;
 }
 
 #hemesh-services .services-banner {
@@ -51119,7 +51119,7 @@ font-size: 16px !important;
   }
 
   .navbar {
-    padding: 30px 30px 12px 30px !important;
+    padding: 20px 30px 12px 30px !important;
   }
 }
 
@@ -63755,11 +63755,11 @@ font-size: 16px !important;
   }
 
   .home-main {
-    padding-top: 8rem;
+    padding-top: 6rem;
   }
 
   .ser-main {
-    padding-top: 8rem;
+    padding-top: 6rem;
   }
 
   .mob-nav {
@@ -66783,7 +66783,7 @@ font-size: 16px !important;
   }
 
   .navigation {
-    top: 30px;
+    top: 0;
   }
 
   .home1 {
@@ -77936,7 +77936,7 @@ input::-webkit-inner-spin-button {
 
 
   .navbar {
-    padding: 33px 30px 12px 30px !important;
+    padding: 20px 30px 12px 30px !important;
   }
 }
 @media screen and (max-width: 600px) {
